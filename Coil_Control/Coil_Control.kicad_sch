@@ -1,0 +1,10553 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "bef4bb8f-129a-4c07-a96b-889543ae3bfe")
+	(paper "A3")
+	(title_block
+		(title "Coil_Control")
+		(date "2026-07-18")
+		(rev "v1.0")
+		(company "KESSLER_DYNAMIC")
+	)
+	(lib_symbols
+		(symbol "power:+3V3"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+3V3"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3V3\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+3V3_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3V3_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text_box "Power_Flags"
+		(exclude_from_sim no)
+		(at 147.066 250.19 0)
+		(size 94.742 30.48)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "6af6a5df-e3a1-40de-80f3-bf933f265371")
+	)
+	(junction
+		(at 198.628 261.874)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "073bd129-304b-4417-83e2-828311f802d0")
+	)
+	(junction
+		(at 172.72 277.368)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f73a59b2-765d-49cf-ab42-5f12546bc8e4")
+	)
+	(wire
+		(pts
+			(xy 172.72 278.892) (xy 172.72 277.368)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01b419f8-309d-45e9-91ac-ca1f2fc7ff33")
+	)
+	(wire
+		(pts
+			(xy 21.844 22.352) (xy 24.13 22.352)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02fbeea3-27d9-4a86-b2b6-36568ef4ad6b")
+	)
+	(wire
+		(pts
+			(xy 21.59 151.638) (xy 23.876 151.638)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0429cb35-99af-4ae0-8e58-a4e26e726495")
+	)
+	(wire
+		(pts
+			(xy 163.068 29.972) (xy 164.592 29.972)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "053f5684-0c64-43ee-b1a8-5fa32f60df39")
+	)
+	(wire
+		(pts
+			(xy 219.202 24.892) (xy 217.678 24.892)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05cd394d-26f6-41c6-a3d5-1e7cde9d6958")
+	)
+	(wire
+		(pts
+			(xy 326.644 27.432) (xy 325.12 27.432)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "074608de-d723-48e9-803c-f55c4fc1517d")
+	)
+	(wire
+		(pts
+			(xy 217.424 138.684) (xy 218.948 138.684)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a391f7b-61d3-4cd5-b1f7-6b6e68d1a271")
+	)
+	(wire
+		(pts
+			(xy 270.764 138.684) (xy 272.288 138.684)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10002f2c-1365-4b8b-b916-5a672f74e136")
+	)
+	(wire
+		(pts
+			(xy 172.72 261.874) (xy 176.53 261.874)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "111c72b0-7964-44b5-8a4d-a3762a5bbe69")
+	)
+	(wire
+		(pts
+			(xy 110.744 131.064) (xy 109.22 131.064)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12a018c3-e2fd-4c55-9e84-a881d4717d8a")
+	)
+	(wire
+		(pts
+			(xy 21.59 75.692) (xy 23.876 75.692)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "146350ec-4cfe-4ae8-9888-e3bdf210fce7")
+	)
+	(wire
+		(pts
+			(xy 326.39 78.232) (xy 324.866 78.232)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16d5b310-013f-46cb-83c2-ed4020da49dd")
+	)
+	(wire
+		(pts
+			(xy 76.454 128.524) (xy 78.74 128.524)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "177f3d2a-0372-4cce-94fd-5fa86e0c79b9")
+	)
+	(wire
+		(pts
+			(xy 109.22 136.144) (xy 110.744 136.144)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "185be62b-dead-4a1c-ab74-a181b968b44c")
+	)
+	(wire
+		(pts
+			(xy 184.658 151.638) (xy 186.944 151.638)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1894931e-6b98-4954-904d-11bf749a02fe")
+	)
+	(wire
+		(pts
+			(xy 198.628 261.874) (xy 201.422 261.874)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1bfd08f0-6691-4fc2-bfbd-7a64ce054e2e")
+	)
+	(wire
+		(pts
+			(xy 162.814 138.684) (xy 164.338 138.684)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e75a5ab-4866-4967-82d6-1550a259317d")
+	)
+	(wire
+		(pts
+			(xy 21.59 98.806) (xy 23.876 98.806)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f184c92-6538-48ce-a524-6f040d702699")
+	)
+	(wire
+		(pts
+			(xy 164.338 80.772) (xy 162.814 80.772)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26f3eb0c-b700-4a38-b51f-7e00c4b7cdf7")
+	)
+	(wire
+		(pts
+			(xy 109.22 138.684) (xy 110.744 138.684)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27a6bc7b-0fac-48fd-9e46-5a3a287c387d")
+	)
+	(wire
+		(pts
+			(xy 378.714 29.972) (xy 380.238 29.972)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a3ad9ed-79a9-4bc2-b790-3aa4f5128779")
+	)
+	(wire
+		(pts
+			(xy 184.912 45.466) (xy 187.198 45.466)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c9bdffb-4c92-480b-93b8-102cac75660f")
+	)
+	(wire
+		(pts
+			(xy 324.866 83.312) (xy 326.39 83.312)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d6090aa-3c06-4c4a-9043-8a8cfbfadc90")
+	)
+	(wire
+		(pts
+			(xy 271.018 32.512) (xy 272.542 32.512)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ef60b64-b61f-4234-bed0-0a97084a63c5")
+	)
+	(wire
+		(pts
+			(xy 76.454 75.692) (xy 78.74 75.692)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f804351-7757-48a7-8b09-af642b8b64c9")
+	)
+	(wire
+		(pts
+			(xy 76.708 45.466) (xy 78.994 45.466)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2fae0947-5c34-4a4c-9e91-12f0d2e7d81c")
+	)
+	(wire
+		(pts
+			(xy 164.338 78.232) (xy 162.814 78.232)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31d39f08-62ff-4f04-87f3-2e232e75604a")
+	)
+	(wire
+		(pts
+			(xy 130.048 128.524) (xy 132.334 128.524)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3400fc40-5d66-44fc-a834-085f03243b41")
+	)
+	(wire
+		(pts
+			(xy 130.048 98.806) (xy 132.334 98.806)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36c81019-e583-4ee3-83ad-3f6a5b7020eb")
+	)
+	(wire
+		(pts
+			(xy 164.592 24.892) (xy 163.068 24.892)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36f6a40c-13dd-4849-ac4d-2a621d1240f0")
+	)
+	(wire
+		(pts
+			(xy 271.018 29.972) (xy 272.542 29.972)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d0033f3-26a5-4f24-8998-63f10b1af934")
+	)
+	(wire
+		(pts
+			(xy 272.288 80.772) (xy 270.764 80.772)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e48e770-24ca-4d9f-bc64-347304b3d2b4")
+	)
+	(wire
+		(pts
+			(xy 292.354 22.352) (xy 294.64 22.352)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40aeda1a-03f9-4c21-bfc7-40a9a3adf6d3")
+	)
+	(wire
+		(pts
+			(xy 218.948 80.772) (xy 217.424 80.772)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "430d8288-1539-4175-a9e2-0cfe0c3600b0")
+	)
+	(wire
+		(pts
+			(xy 326.644 24.892) (xy 325.12 24.892)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4513be09-1f50-4e8e-9ef3-de7f73657a52")
+	)
+	(wire
+		(pts
+			(xy 326.39 80.772) (xy 324.866 80.772)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45a5fd5b-f0df-47a5-b16d-a2a3192be4ea")
+	)
+	(wire
+		(pts
+			(xy 56.134 24.892) (xy 54.61 24.892)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45cabc70-515a-48ab-8791-98d2658ef1a3")
+	)
+	(wire
+		(pts
+			(xy 76.454 98.806) (xy 78.74 98.806)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "471a5b74-ed1c-4896-a7fc-f097d9880e6d")
+	)
+	(wire
+		(pts
+			(xy 109.474 32.512) (xy 110.998 32.512)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fb12218-e634-4d24-9630-06f13b0ec770")
+	)
+	(wire
+		(pts
+			(xy 270.764 136.144) (xy 272.288 136.144)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "510aa14f-d643-490e-ace2-9c4405fe672a")
+	)
+	(wire
+		(pts
+			(xy 164.338 133.604) (xy 162.814 133.604)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53741702-18ed-4b68-abf7-d7f5b98f9885")
+	)
+	(wire
+		(pts
+			(xy 378.714 32.512) (xy 380.238 32.512)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b859d28-6b1d-4c3f-a3e7-bf194a0b7b2f")
+	)
+	(wire
+		(pts
+			(xy 325.12 32.512) (xy 326.644 32.512)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b8b2520-2853-4c0e-9c43-a9eba10e265e")
+	)
+	(wire
+		(pts
+			(xy 162.814 85.852) (xy 164.338 85.852)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5fcf93b1-459d-4fb0-a1cc-873dafd6037e")
+	)
+	(wire
+		(pts
+			(xy 238.252 22.352) (xy 240.538 22.352)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "615816ca-e0fb-4edf-93f5-74c63c4c9d2c")
+	)
+	(wire
+		(pts
+			(xy 21.844 45.466) (xy 24.13 45.466)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62355125-7e29-4139-a3c3-311f519c53b5")
+	)
+	(wire
+		(pts
+			(xy 270.764 83.312) (xy 272.288 83.312)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64233394-a2a7-4296-9503-f79c01fe0f1b")
+	)
+	(wire
+		(pts
+			(xy 55.88 131.064) (xy 54.356 131.064)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6906ed49-9d21-4b37-b38b-e31dc84304ec")
+	)
+	(wire
+		(pts
+			(xy 55.88 133.604) (xy 54.356 133.604)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6aef5743-7317-40a9-8c9c-48f70449fec8")
+	)
+	(wire
+		(pts
+			(xy 172.72 277.368) (xy 172.72 275.844)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bffc06e-d1d9-4043-a591-97ea4fc660ad")
+	)
+	(wire
+		(pts
+			(xy 272.288 133.604) (xy 270.764 133.604)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d35d478-43e2-4cc5-ac27-ee2117e71ace")
+	)
+	(wire
+		(pts
+			(xy 162.814 136.144) (xy 164.338 136.144)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e913623-03be-45e1-b210-3501a043e8c0")
+	)
+	(wire
+		(pts
+			(xy 378.46 83.312) (xy 379.984 83.312)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ed32f99-68e2-48c4-b827-1c26b4ed519f")
+	)
+	(wire
+		(pts
+			(xy 163.068 32.512) (xy 164.592 32.512)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "724a05ba-9fa1-4408-bd32-8e4de8d6e4aa")
+	)
+	(wire
+		(pts
+			(xy 345.948 22.352) (xy 348.234 22.352)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75b92890-e3a4-4f38-a8f7-bbfd9906cd88")
+	)
+	(wire
+		(pts
+			(xy 130.048 151.638) (xy 132.334 151.638)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "770d131e-f0c5-431f-8162-7007b0efaad7")
+	)
+	(wire
+		(pts
+			(xy 272.542 27.432) (xy 271.018 27.432)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79b72881-e73b-4dff-80b6-da949f70d522")
+	)
+	(wire
+		(pts
+			(xy 237.998 151.638) (xy 240.284 151.638)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7aa54efe-f4d8-4816-a24b-13818a07d126")
+	)
+	(wire
+		(pts
+			(xy 162.814 83.312) (xy 164.338 83.312)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b413d06-0c26-4537-aad4-fd392da83fa3")
+	)
+	(wire
+		(pts
+			(xy 379.984 80.772) (xy 378.46 80.772)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d2b2518-7855-40f3-9c15-5b7e750bd57a")
+	)
+	(wire
+		(pts
+			(xy 184.658 128.524) (xy 186.944 128.524)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d37b6d3-cbe9-4bb1-bd83-a73667e663cd")
+	)
+	(wire
+		(pts
+			(xy 130.048 75.692) (xy 132.334 75.692)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e992d1b-91a1-4242-8d27-c2cf7056834c")
+	)
+	(wire
+		(pts
+			(xy 54.61 29.972) (xy 56.134 29.972)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80329ef4-68d0-4032-83ea-ecf79186f00d")
+	)
+	(wire
+		(pts
+			(xy 164.592 27.432) (xy 163.068 27.432)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "815e84ad-9659-454c-9351-3b41903a3015")
+	)
+	(wire
+		(pts
+			(xy 379.984 78.232) (xy 378.46 78.232)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85627869-e4bc-4e31-959a-616fd3178489")
+	)
+	(wire
+		(pts
+			(xy 237.998 75.692) (xy 240.284 75.692)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85a4cd53-7e4a-45a6-9eaa-ccceedc5438c")
+	)
+	(wire
+		(pts
+			(xy 345.694 75.692) (xy 347.98 75.692)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "874cd8dc-f894-4b20-8b0c-5b25efda9c96")
+	)
+	(wire
+		(pts
+			(xy 110.744 133.604) (xy 109.22 133.604)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88b23329-b53e-4f8d-a492-28b74f57972e")
+	)
+	(wire
+		(pts
+			(xy 378.46 85.852) (xy 379.984 85.852)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a1da511-418b-4787-9996-d4d308756f47")
+	)
+	(wire
+		(pts
+			(xy 109.22 85.852) (xy 110.744 85.852)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d4fb412-67d7-4391-af85-839611e6c046")
+	)
+	(wire
+		(pts
+			(xy 164.338 131.064) (xy 162.814 131.064)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d59ecd6-b278-4951-a0ba-963ead2046a0")
+	)
+	(wire
+		(pts
+			(xy 237.998 128.524) (xy 240.284 128.524)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92e3a2ca-15f5-4666-97fd-2cd8000f1fec")
+	)
+	(wire
+		(pts
+			(xy 172.72 277.368) (xy 175.006 277.368)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94136a1a-ab37-47d7-87d3-535157e763b5")
+	)
+	(wire
+		(pts
+			(xy 54.356 85.852) (xy 55.88 85.852)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94214a7b-a61b-49d9-8c97-17306f343385")
+	)
+	(wire
+		(pts
+			(xy 292.1 98.806) (xy 294.386 98.806)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94dfbd17-71ea-40ed-b94a-ad10718f2e2b")
+	)
+	(wire
+		(pts
+			(xy 270.764 85.852) (xy 272.288 85.852)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96395817-d959-4133-9c8d-2b53baf66ee5")
+	)
+	(wire
+		(pts
+			(xy 110.744 80.772) (xy 109.22 80.772)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ecd7afb-f735-4a8b-943e-7e0583485150")
+	)
+	(wire
+		(pts
+			(xy 130.302 22.352) (xy 132.588 22.352)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2f0b738-ffd6-4547-89ab-d73890e6a329")
+	)
+	(wire
+		(pts
+			(xy 272.542 24.892) (xy 271.018 24.892)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a38cd067-69b0-4392-94d9-c5cc871ba738")
+	)
+	(wire
+		(pts
+			(xy 55.88 78.232) (xy 54.356 78.232)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a43a3d49-e31f-4c2c-9fbf-a29d8dae008a")
+	)
+	(wire
+		(pts
+			(xy 168.148 277.368) (xy 172.72 277.368)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6ad19d2-3d85-4bfe-bba9-114021b02e99")
+	)
+	(wire
+		(pts
+			(xy 184.658 75.692) (xy 186.944 75.692)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7999f5d-7ff4-465d-850d-1f0391e2d3ec")
+	)
+	(wire
+		(pts
+			(xy 54.356 83.312) (xy 55.88 83.312)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a93a5172-faa1-4687-90c2-3e81868d7819")
+	)
+	(wire
+		(pts
+			(xy 130.302 45.466) (xy 132.588 45.466)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa984d3b-770f-42b3-a2fc-84e1fa25a04b")
+	)
+	(wire
+		(pts
+			(xy 56.134 27.432) (xy 54.61 27.432)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab244212-0820-4f2c-bbce-d8b918e10e60")
+	)
+	(wire
+		(pts
+			(xy 184.912 22.352) (xy 187.198 22.352)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac64efa1-29dd-47bc-acd5-6f98ce0a041d")
+	)
+	(wire
+		(pts
+			(xy 272.288 78.232) (xy 270.764 78.232)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0cf05b2-f7e1-46e3-8262-8007e6598ff3")
+	)
+	(wire
+		(pts
+			(xy 219.202 27.432) (xy 217.678 27.432)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b46e4ed9-7cb9-4d66-b6d5-29b2edd1d852")
+	)
+	(wire
+		(pts
+			(xy 238.252 45.466) (xy 240.538 45.466)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6483e31-c419-43c7-97d9-eb7a07ac903d")
+	)
+	(wire
+		(pts
+			(xy 325.12 29.972) (xy 326.644 29.972)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b655eb73-84f7-413d-b205-35c978429246")
+	)
+	(wire
+		(pts
+			(xy 345.948 45.466) (xy 348.234 45.466)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9b98919-c36a-49d5-b948-7b7b498543a5")
+	)
+	(wire
+		(pts
+			(xy 109.474 29.972) (xy 110.998 29.972)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb41381d-f204-4b4c-ba61-bf81a0001c63")
+	)
+	(wire
+		(pts
+			(xy 188.468 261.874) (xy 198.628 261.874)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bbb6f7bd-3a44-4e03-a0f6-f009257e3740")
+	)
+	(wire
+		(pts
+			(xy 76.708 22.352) (xy 78.994 22.352)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0b89ed5-db03-43cc-b04d-a656b5c8bfd8")
+	)
+	(wire
+		(pts
+			(xy 54.61 32.512) (xy 56.134 32.512)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c137b317-d0ac-42fc-940d-b2ce3ba0483d")
+	)
+	(wire
+		(pts
+			(xy 324.866 85.852) (xy 326.39 85.852)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3fc108d-4cbf-4ed4-a3b7-5a9dbf8edecb")
+	)
+	(wire
+		(pts
+			(xy 217.678 32.512) (xy 219.202 32.512)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c827b32f-8f3d-4f52-811b-7fe66000745f")
+	)
+	(wire
+		(pts
+			(xy 272.288 131.064) (xy 270.764 131.064)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c88de34d-bf5b-42d3-9219-f1d085f16aa0")
+	)
+	(wire
+		(pts
+			(xy 76.454 151.638) (xy 78.74 151.638)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c92fa0b5-fde4-4508-a52a-b865d108f9e7")
+	)
+	(wire
+		(pts
+			(xy 218.948 78.232) (xy 217.424 78.232)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb082700-6751-43ed-b2d0-1b7e20026f0f")
+	)
+	(wire
+		(pts
+			(xy 55.88 80.772) (xy 54.356 80.772)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc5f9de5-1c6d-43e2-bf3c-407d0fa65831")
+	)
+	(wire
+		(pts
+			(xy 110.744 78.232) (xy 109.22 78.232)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd08ceb9-8e1a-4154-b411-eb9f65e268ff")
+	)
+	(wire
+		(pts
+			(xy 237.998 98.806) (xy 240.284 98.806)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d147d910-6bf6-44eb-9834-9a2839b2b01a")
+	)
+	(wire
+		(pts
+			(xy 184.658 98.806) (xy 186.944 98.806)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9a53a42-84d7-4ebc-8cb7-08de63f46111")
+	)
+	(wire
+		(pts
+			(xy 380.238 24.892) (xy 378.714 24.892)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc1585dd-f36c-40c5-9f0e-edf4d42e8b00")
+	)
+	(wire
+		(pts
+			(xy 217.424 136.144) (xy 218.948 136.144)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd0ccddf-74f3-4b2d-b46c-da7c8e27335c")
+	)
+	(wire
+		(pts
+			(xy 218.948 133.604) (xy 217.424 133.604)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd8dd22b-8371-4666-a737-c7f857adb062")
+	)
+	(wire
+		(pts
+			(xy 21.59 128.524) (xy 23.876 128.524)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dec1e515-4c3f-42e1-857e-ae7aad7d6791")
+	)
+	(wire
+		(pts
+			(xy 217.424 85.852) (xy 218.948 85.852)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e38ba9ad-6db5-49fb-8659-f2f128d306a1")
+	)
+	(wire
+		(pts
+			(xy 54.356 138.684) (xy 55.88 138.684)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6250e55-9398-4433-9c76-1af68c57bb00")
+	)
+	(wire
+		(pts
+			(xy 218.948 131.064) (xy 217.424 131.064)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e731f94a-9c1d-4e4c-8899-9b8f39e7fa59")
+	)
+	(wire
+		(pts
+			(xy 217.424 83.312) (xy 218.948 83.312)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ebb0c4e5-0a3f-4a14-9fa1-1711e724def6")
+	)
+	(wire
+		(pts
+			(xy 110.998 24.892) (xy 109.474 24.892)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ebc1e04d-8e3c-435a-966c-98743a325dc6")
+	)
+	(wire
+		(pts
+			(xy 214.376 261.874) (xy 221.234 261.874)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ebc6b08e-0b40-4ce6-9853-99f01f2cef47")
+	)
+	(wire
+		(pts
+			(xy 380.238 27.432) (xy 378.714 27.432)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed4f6274-8471-4533-9d81-1390032c1de1")
+	)
+	(wire
+		(pts
+			(xy 345.694 98.806) (xy 347.98 98.806)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eec4aec9-d2cd-40cb-95b3-53fb49c918ff")
+	)
+	(wire
+		(pts
+			(xy 217.678 29.972) (xy 219.202 29.972)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef23e4a2-1358-43f9-8085-948cdf753930")
+	)
+	(wire
+		(pts
+			(xy 110.998 27.432) (xy 109.474 27.432)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f22f1712-e5d4-4557-81d7-bee7fb474625")
+	)
+	(wire
+		(pts
+			(xy 292.1 75.692) (xy 294.386 75.692)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f74076a2-2516-40b3-9999-fd3133396bb3")
+	)
+	(wire
+		(pts
+			(xy 54.356 136.144) (xy 55.88 136.144)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa260ed4-2eef-40ae-9a99-8337213e75ad")
+	)
+	(wire
+		(pts
+			(xy 292.354 45.466) (xy 294.64 45.466)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc1207ad-3cb0-47b6-b0ad-dbd0958c6b91")
+	)
+	(wire
+		(pts
+			(xy 109.22 83.312) (xy 110.744 83.312)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc3017ac-f512-408f-ab7e-bb358b0eab57")
+	)
+	(global_label "COIL_15+"
+		(shape input)
+		(at 55.88 131.064 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "01e42c00-1a5c-4502-b67d-ea16156f8439")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 62.7889 131.064 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_6_RPWM"
+		(shape input)
+		(at 325.12 35.052 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "03b23c76-91a8-4330-8999-c532d1c496ec")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 335.0765 35.052 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_17-"
+		(shape input)
+		(at 164.338 133.604 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "03f2a151-557f-469a-9e3c-c04ae8055572")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 171.2469 133.604 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_7_RPWM"
+		(shape input)
+		(at 378.714 35.052 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "060945fd-db3d-4d02-b317-725735daf8c0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 394.5201 35.052 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_15-"
+		(shape input)
+		(at 55.88 133.604 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "07190dc5-e805-47ad-9302-f90f104a61bd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 62.7889 133.604 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+12V_COIL_OUT"
+		(shape input)
+		(at 186.944 83.566 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "071e62b8-2527-49e3-ab8c-6cb7e0fd2b80")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 175.6923 83.566 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COIL_2_RPWM"
+		(shape input)
+		(at 109.474 35.052 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "07c127dd-5727-4fc6-be52-48905a84c1cd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 125.2801 35.052 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_4+"
+		(shape input)
+		(at 219.202 24.892 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "0be03863-c4d0-4d60-9f5c-126fc45a64fe")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 226.1109 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+5V"
+		(shape input)
+		(at 184.912 22.352 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "0c6b2738-db75-4a14-b394-386dd3d309aa")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 180.5936 22.352 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COIL_9+"
+		(shape input)
+		(at 110.744 78.232 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "0dad1d47-804f-4bb8-9d89-72ccd40018e5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 117.6529 78.232 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SDA"
+		(shape input)
+		(at 110.744 138.684 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "0ff9aaf3-8a8e-40c6-8919-4f5deeff20bd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 114.8719 138.684 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_18_LPWM"
+		(shape input)
+		(at 217.424 143.764 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "10124a65-da91-452c-8530-d1ed8e406586")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 234.1977 143.764 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "Coil_15_Current_Sense"
+		(shape input)
+		(at 54.356 146.304 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "112b7e48-22ed-4abc-b213-a27452e51c67")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 69.7979 146.304 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+12V_COIL_IN"
+		(shape input)
+		(at 186.944 80.772 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "1531afc2-113f-4ded-ae9c-b0b91834c1a2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 176.7589 80.772 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 130.048 151.638 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "15a603fb-b1e4-4779-a9a2-215e3b425b67")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 125.7296 151.638 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COIL_5_LPWM"
+		(shape input)
+		(at 271.018 37.592 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "174629bd-ebff-4c0f-b0c2-5c923b5a0d25")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 286.5822 37.592 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+12V_COIL_IN"
+		(shape input)
+		(at 132.588 27.432 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "187933bd-d5af-453b-98e2-f684b3e9ed6d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 122.4029 27.432 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 237.998 98.806 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "1aedc005-0858-408c-b2f9-dce262b4ac4e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 233.6796 98.806 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SCL"
+		(shape input)
+		(at 272.542 29.972 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "1b233165-a13b-4f02-9c82-a875fc643611")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 276.6318 29.972 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_14_LPWM"
+		(shape input)
+		(at 378.46 90.932 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "1e26120b-91ba-469c-82a2-75c6e952e73c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 395.2337 90.932 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+5V"
+		(shape input)
+		(at 21.59 128.524 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "20864937-50a6-490d-844e-b7fae9b132e3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 17.2716 128.524 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+12V_COIL_IN"
+		(shape input)
+		(at 187.198 27.432 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "2188780a-90f4-4c2f-9360-f6e32746e946")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 177.0129 27.432 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COIL_16_RPWM"
+		(shape input)
+		(at 109.22 141.224 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "21997178-9d71-47bf-9792-61d13a29a2a8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 126.2356 141.224 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SCL"
+		(shape input)
+		(at 164.592 29.972 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "21a75958-2ffb-422c-a659-6550e6904ac2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 168.6818 29.972 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+12V_COIL_OUT"
+		(shape input)
+		(at 23.876 83.566 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "23480faf-0172-49af-99f3-7f3828eb4029")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 12.6243 83.566 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SCL"
+		(shape input)
+		(at 110.744 83.312 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "25a346da-c2f5-43cf-9842-f57004a529d2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 114.8338 83.312 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "Coil_17_Current_Sense"
+		(shape input)
+		(at 162.814 146.304 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "276d6cce-bb38-452a-8ff7-11f9e897ff46")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 187.3285 146.304 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SCL1"
+		(shape input)
+		(at 164.338 136.144 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "27a0797a-e43b-46b1-b7b4-7cabca853587")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 169.1897 136.144 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+12V_COIL_IN"
+		(shape input)
+		(at 221.234 261.874 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "27e10d99-68f8-4219-a70e-5ec318aeb0f5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 237.4031 261.874 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "Coil_9_Current_Sense"
+		(shape input)
+		(at 109.22 93.472 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "2ad64f30-863a-497b-8ffb-0e0f11a47453")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 123.9 93.472 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_18_RPWM"
+		(shape input)
+		(at 217.424 141.224 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "2e7cd087-57e8-49c9-b0b0-6b7a87e1ed31")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 234.4396 141.224 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "Coil_6_Current_Sense"
+		(shape input)
+		(at 325.12 40.132 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "2ec0728b-c3df-47f5-a215-634410a7a5c0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 339.8 40.132 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_9_LPWM"
+		(shape input)
+		(at 109.22 90.932 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "2f67d7fe-3a37-4187-8d20-ea90e71aa298")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 124.7842 90.932 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 292.354 45.466 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "2fa4b2ad-9494-461a-a144-c41495345af8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 288.0356 45.466 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COIL_4_LPWM"
+		(shape input)
+		(at 217.678 37.592 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "30329474-739f-41b1-84ce-13a1734097bc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 233.2422 37.592 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_1-"
+		(shape input)
+		(at 56.134 27.432 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "30c82aca-527a-4e94-a5cb-fd379517cb03")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 63.0429 27.432 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 130.048 98.806 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "3278205c-5b2b-4bf2-9559-5adc1f56936a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 125.7296 98.806 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COIL_7_LPWM"
+		(shape input)
+		(at 378.714 37.592 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "3400e963-2e28-4505-9307-d8a1f91ea351")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 394.2782 37.592 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_12+"
+		(shape input)
+		(at 272.288 78.232 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "3449844e-9131-42d2-8c12-e2d63ce18995")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 279.1969 78.232 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_12_LPWM"
+		(shape input)
+		(at 270.764 90.932 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "3987b283-bca1-4f92-aee1-55f761fc7f1a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 287.5377 90.932 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 168.148 277.368 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "3f270504-f6d4-45dd-9518-a8a5d86918d3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 163.8296 277.368 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+5V"
+		(shape input)
+		(at 292.354 22.352 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "3f47406c-e0d0-4470-b25f-ab5efc8176cd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 288.0356 22.352 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 184.912 45.466 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "408f4eda-ed4e-4e07-944f-fc3d76c11326")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 180.5936 45.466 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SCL"
+		(shape input)
+		(at 272.288 83.312 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "451ef1c5-35e3-4cb0-b054-fdf67ded0125")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 276.3778 83.312 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 184.658 98.806 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "46ab2d2a-cd6e-4b8b-bada-9e214c1b358f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 180.3396 98.806 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+12V_COIL_OUT"
+		(shape input)
+		(at 348.234 30.226 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "46c8b12c-9d46-4462-9bda-0497ffad092d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 336.9823 30.226 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COIL_12_RPWM"
+		(shape input)
+		(at 270.764 88.392 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "47e0cec1-05ae-4613-ab43-834fd0b3af41")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 287.7796 88.392 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+5V"
+		(shape input)
+		(at 184.658 75.692 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "48e1c0bf-7d70-4b77-9520-b6c447c46527")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 180.3396 75.692 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 76.454 151.638 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "4c0c8119-571c-41e0-9b1e-8d8f61bcd749")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 72.1356 151.638 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SDA1"
+		(shape input)
+		(at 164.338 138.684 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "4c3b3a75-6890-4a50-8689-218b572dbce6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 169.2278 138.684 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+12V_COIL_OUT"
+		(shape input)
+		(at 240.284 136.398 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "4d31a8ac-057a-4378-bb72-6aaf88a24ec9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 229.0323 136.398 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+5V"
+		(shape input)
+		(at 345.694 75.692 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "4d961687-e5f6-48fc-875d-f73d2871dcbc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 341.3756 75.692 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "Coil_14_Current_Sense"
+		(shape input)
+		(at 378.46 93.472 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "4dca69e4-de49-46b8-8c09-510e7a294206")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 393.9019 93.472 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_3+"
+		(shape input)
+		(at 164.592 24.892 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "4e3b834a-404b-444f-9a77-60c05caec388")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 171.5009 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_3_LPWM"
+		(shape input)
+		(at 163.068 37.592 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "4fc5bfa7-7fd8-43b3-a10d-8bd8baef5863")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 178.6322 37.592 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SDA"
+		(shape input)
+		(at 55.88 85.852 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "501fb08a-f0fd-48f5-8656-503ff4df62ee")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 60.0079 85.852 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 237.998 151.638 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "508be083-150f-4824-855d-0f4b7ff2aec4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 233.6796 151.638 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SDA"
+		(shape input)
+		(at 56.134 32.512 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "52de524b-3b8e-4ed6-95e6-41f1fbf0e8c8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 60.2619 32.512 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "Coil_18_Current_Sense"
+		(shape input)
+		(at 217.424 146.304 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "52fe758d-bccc-45fd-9538-5e75f5d97cca")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 241.9385 146.304 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_3_RPWM"
+		(shape input)
+		(at 163.068 35.052 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "549ebbd7-99c4-4d16-9a2b-5b2874428f07")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 178.8741 35.052 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "Coil_10_Current_Sense"
+		(shape input)
+		(at 162.814 93.472 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "55070758-4b59-4cb6-9b44-07c26b8b51a7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 178.2559 93.472 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_4-"
+		(shape input)
+		(at 219.202 27.432 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "55d24ca2-8e09-4131-8fab-f4f17bc8be32")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 226.1109 27.432 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+12V_COIL_OUT"
+		(shape input)
+		(at 347.98 83.566 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "565b7cfb-1d02-46c1-a7d1-53bb69ebaa8b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 336.7283 83.566 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COIL_11_RPWM"
+		(shape input)
+		(at 217.424 88.392 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "567d5ddf-3cc7-477c-97f2-3c5aff2f08d2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 234.4396 88.392 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SDA"
+		(shape input)
+		(at 380.238 32.512 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "56e077a5-a1c4-47f4-a0ac-c1f34c6b3cce")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 384.3659 32.512 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_11-"
+		(shape input)
+		(at 218.948 80.772 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "56ed07a8-d546-4d8c-895c-1cf65bebace4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 225.8569 80.772 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+5V"
+		(shape input)
+		(at 176.53 261.874 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "589a1c6b-a188-43aa-a50d-0557b524e73c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 183.3857 261.874 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_12-"
+		(shape input)
+		(at 272.288 80.772 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "598cfc0a-eb7d-4d99-8eeb-6e8a903ab383")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 279.1969 80.772 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+5V"
+		(shape input)
+		(at 130.048 75.692 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "59c3da9d-c29a-4704-be2a-b5dba8200050")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 125.7296 75.692 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COIL_2-"
+		(shape input)
+		(at 110.998 27.432 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "5a01a99a-7817-43e9-86e7-fb1d3451b1fc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 117.9069 27.432 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+12V_COIL_IN"
+		(shape input)
+		(at 132.334 80.772 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "5a814a1d-8e2d-4ba1-80a6-596182d3ac1b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 122.1489 80.772 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COIL_6_LPWM"
+		(shape input)
+		(at 325.12 37.592 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "5a858e5c-3f08-416c-827d-35403d9c6cb8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 334.9241 37.592 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_8_LPWM"
+		(shape input)
+		(at 54.356 90.932 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "5aacaa47-1818-4ef3-98f8-ae7a229963e3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 69.9202 90.932 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+12V_COIL_IN"
+		(shape input)
+		(at 132.334 133.604 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "5b188f26-cdef-43dd-b76c-197b08f5c86d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 122.1489 133.604 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SDA"
+		(shape input)
+		(at 379.984 85.852 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "5b66f97d-a622-4449-8b9b-ecc0fadc93be")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 384.1119 85.852 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "Coil_19_Current_Sense"
+		(shape input)
+		(at 270.764 146.304 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "5d768e6a-bf22-4108-826f-83bf9bab5a8a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 295.2785 146.304 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_17+"
+		(shape input)
+		(at 164.338 131.064 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "5e41bf43-17e1-4fb0-bb0e-fdb5f25724e4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 171.2469 131.064 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+12V_COIL_OUT"
+		(shape input)
+		(at 175.006 277.368 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5fc07591-4d6e-4565-9f48-fd70429cd869")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 192.8684 277.368 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_7-"
+		(shape input)
+		(at 380.238 27.432 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "5ff1227c-07f2-4283-95a7-f74620e87c69")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 387.1469 27.432 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_13_LPWM"
+		(shape input)
+		(at 324.866 90.932 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "61930a73-645f-480c-87a3-702d370591c6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 341.6397 90.932 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+5V"
+		(shape input)
+		(at 184.658 128.524 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "619fd0aa-b024-412f-a9de-96d3742c192d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 180.3396 128.524 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SDA1"
+		(shape input)
+		(at 218.948 138.684 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "63bd0793-a4a8-4982-8ad9-f2663a70652e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 223.8378 138.684 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+5V"
+		(shape input)
+		(at 76.454 128.524 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "63f5c66f-5426-4585-8e04-bb8f60e771bc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 72.1356 128.524 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COIL_19-"
+		(shape input)
+		(at 272.288 133.604 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "64b2aecb-248e-4c6d-87a2-315260276eef")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 279.1969 133.604 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SCL1"
+		(shape input)
+		(at 218.948 136.144 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "656368b9-a964-4ac4-8a0c-7182a56a7d11")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 223.7997 136.144 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_16+"
+		(shape input)
+		(at 110.744 131.064 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "667fc7a5-9607-4f0e-a122-4b23987627ad")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 117.6529 131.064 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+5V"
+		(shape input)
+		(at 76.708 22.352 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "681ee3c5-e528-4287-ba32-c828a58cd02f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 72.3896 22.352 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SDA"
+		(shape input)
+		(at 55.88 138.684 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "6a977ca2-1839-4174-83df-eea40c0f9bfb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 60.0079 138.684 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+5V"
+		(shape input)
+		(at 237.998 128.524 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "6bbf2a08-a8c1-4a43-a769-3c8f8daaf0ee")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 233.6796 128.524 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COIL_19_LPWM"
+		(shape input)
+		(at 270.764 143.764 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "6c50d0a3-937d-407e-b38e-f37a33c695e3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 287.5377 143.764 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+12V_COIL_IN"
+		(shape input)
+		(at 240.284 133.604 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "6cf9b9cb-0176-4021-8248-4612a36fb90d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 230.0989 133.604 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+12V_COIL_IN"
+		(shape input)
+		(at 348.234 27.432 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "6ec887ee-834f-445d-ae91-2f42e31a8662")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 338.0489 27.432 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COIL_10_RPWM"
+		(shape input)
+		(at 162.814 88.392 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "6ee51231-7b22-4a99-a258-657e17d066ad")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 179.8296 88.392 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+5V"
+		(shape input)
+		(at 21.844 22.352 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "6f70537d-1380-4123-926e-4990a3de4479")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 17.5256 22.352 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COIL_10_LPWM"
+		(shape input)
+		(at 162.814 90.932 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "6fce92dc-60be-4067-9d11-cdbed3a8dffe")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 179.5877 90.932 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+5V"
+		(shape input)
+		(at 292.1 75.692 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "70bbc5b1-90fc-4037-8d22-2b4f378d9648")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 287.7816 75.692 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COIL_4_RPWM"
+		(shape input)
+		(at 217.678 35.052 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "7131b7bc-0de3-46ca-8f42-a777417cbf12")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 233.4841 35.052 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+5V"
+		(shape input)
+		(at 130.048 128.524 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "72200791-dfa9-408c-b40f-faac73647c7d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 125.7296 128.524 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+12V_COIL_IN"
+		(shape input)
+		(at 294.386 80.772 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "72c45853-0bd3-4900-b9f2-29e03a215d17")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 284.2009 80.772 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "Coil_4_Current_Sense"
+		(shape input)
+		(at 217.678 40.132 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "74ad14cb-bf20-49f0-bb99-beda968ef02f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 232.358 40.132 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_3-"
+		(shape input)
+		(at 164.592 27.432 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "756f87f3-2560-48e6-b3d0-f2efa30ab55d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 171.5009 27.432 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SCL"
+		(shape input)
+		(at 164.338 83.312 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "763ccfd7-72d0-4d6f-8e5b-b5faffb06a0d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 168.4278 83.312 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SCL"
+		(shape input)
+		(at 55.88 83.312 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "77f34162-af8e-4b08-9c33-81d1371b00a8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 59.9698 83.312 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_8_RPWM"
+		(shape input)
+		(at 54.356 88.392 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "789105cc-e039-4efe-8842-92a13f519df4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 70.1621 88.392 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+12V_COIL_OUT"
+		(shape input)
+		(at 78.74 83.566 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "793b4d76-92ad-44e6-854f-40a98fce99c9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 67.4883 83.566 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COIL_13+"
+		(shape input)
+		(at 326.39 78.232 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "795c8309-7519-4352-8817-14d72c9e96e4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 333.2989 78.232 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SCL"
+		(shape input)
+		(at 326.39 83.312 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "79bd7a41-5057-4c71-b43f-9401349c6589")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 330.4798 83.312 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+12V_COIL_OUT"
+		(shape input)
+		(at 132.334 83.566 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "7f435745-3e28-4612-87e4-b5300dbcad05")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 121.0823 83.566 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SDA"
+		(shape input)
+		(at 110.998 32.512 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "7f5b16cc-7534-4df7-8ad3-0ba9e3b7596e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 115.1259 32.512 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SCL"
+		(shape input)
+		(at 110.744 136.144 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "8020f134-aa63-4599-8c2b-55b9707bc8a3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 114.8338 136.144 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_5-"
+		(shape input)
+		(at 272.542 27.432 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "8128de90-b850-4b44-8fd5-bd67eb052d95")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 279.4509 27.432 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 21.59 98.806 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "824e4e21-9c2c-41e9-b13c-d22232ee80bf")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 17.2716 98.806 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+12V_COIL_IN"
+		(shape input)
+		(at 23.876 133.604 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "82c75b51-3d24-41ef-97ad-c23c62c2fb64")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 13.6909 133.604 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+12V_COIL_IN"
+		(shape input)
+		(at 347.98 80.772 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "85d0c793-879f-4dfb-b7e8-574bf26ded50")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 337.7949 80.772 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SDA1"
+		(shape input)
+		(at 272.288 138.684 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "85dcafdf-6d96-44f9-a269-b9b6c80935e6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 277.1778 138.684 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SDA"
+		(shape input)
+		(at 219.202 32.512 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "85f74420-894e-4eb2-ba0f-44232f893a1c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 223.3299 32.512 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "Coil_3_Current_Sense"
+		(shape input)
+		(at 163.068 40.132 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "87c0c44b-0038-4f2f-96b6-7550d5ddebed")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 177.748 40.132 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+12V_COIL_OUT"
+		(shape input)
+		(at 186.944 136.398 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "894408ba-15a9-422e-8d2b-d0a4f4d9361b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 175.6923 136.398 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 76.454 98.806 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "8ae2ccf6-75ed-4395-b951-97318913217b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 72.1356 98.806 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+5V"
+		(shape input)
+		(at 238.252 22.352 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "8c437b3f-d792-47d6-8300-0b917791d063")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 233.9336 22.352 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 292.1 98.806 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "8ca6c758-3934-462e-b1b7-b68b0ed34192")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 287.7816 98.806 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SDA"
+		(shape input)
+		(at 218.948 85.852 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "8f44a4f7-9404-4d05-a5e4-230446040e93")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 223.0759 85.852 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_6-"
+		(shape input)
+		(at 326.644 27.432 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "90882f8f-c54e-44f7-ae5a-cd02551f8138")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 333.5529 27.432 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+12V_COIL_OUT"
+		(shape input)
+		(at 187.198 30.226 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "90a73164-540e-4d5a-8493-ede780a09d82")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 175.9463 30.226 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "Coil_5_Current_Sense"
+		(shape input)
+		(at 271.018 40.132 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "91eb9937-dc17-4900-93e1-60141f890c78")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 285.698 40.132 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_16-"
+		(shape input)
+		(at 110.744 133.604 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "933e161c-9f7b-44cf-a3fb-dfea7d4032de")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 117.6529 133.604 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+12V_COIL_OUT"
+		(shape input)
+		(at 78.994 30.226 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "97b9b4ea-4b09-4f3a-8f19-1e1cec695e2b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 67.7423 30.226 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COIL_2+"
+		(shape input)
+		(at 110.998 24.892 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "97c63fa9-b31b-4318-ade4-5571de1696b8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 117.9069 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SDA"
+		(shape input)
+		(at 272.542 32.512 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "980aacd7-f5cb-46f1-9e77-6cd6ebd7833f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 276.6699 32.512 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_17_RPWM"
+		(shape input)
+		(at 162.814 141.224 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "98867811-733e-47fc-a9e2-38628e4ed466")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 179.8296 141.224 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SCL1"
+		(shape input)
+		(at 272.288 136.144 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "9c5ce012-bc5e-4e96-8ae2-265a4b346f57")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 277.1397 136.144 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+12V_COIL_IN"
+		(shape input)
+		(at 78.74 133.604 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "9ce2491c-91bb-45ff-91f2-dda2a2e5d90b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 68.5549 133.604 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COIL_10+"
+		(shape input)
+		(at 164.338 78.232 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "9dc7e44a-e53f-4366-adcd-6518b8e7f896")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 171.2469 78.232 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_16_LPWM"
+		(shape input)
+		(at 109.22 143.764 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "a060a41b-7028-4dde-b376-31fbc3247f3e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 125.9937 143.764 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_6+"
+		(shape input)
+		(at 326.644 24.892 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "a183dc28-b3f1-4663-9b95-dc0acedbcef1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 333.5529 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SDA"
+		(shape input)
+		(at 164.338 85.852 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "a19c12be-94f9-4f8e-8bb2-352c1f89bde3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 168.4659 85.852 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "Coil_16_Current_Sense"
+		(shape input)
+		(at 109.22 146.304 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "a2066e9f-fc06-4115-a955-2d66175b8902")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 124.6619 146.304 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_1+"
+		(shape input)
+		(at 56.134 24.892 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "a475fa2d-4e31-4dd1-8b53-d2fef70fdf01")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 63.0429 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SCL"
+		(shape input)
+		(at 219.202 29.972 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "a4a996fe-5223-425e-bb1c-ce395515e99b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 223.2918 29.972 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SDA"
+		(shape input)
+		(at 326.39 85.852 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "a5aa19cf-2289-4eb6-aa7a-a2cff919e338")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 330.5179 85.852 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+12V_COIL_OUT"
+		(shape input)
+		(at 132.334 136.398 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "a68554e5-aa1b-4ace-8b1b-e1be0e1d16fb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 121.0823 136.398 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SDA"
+		(shape input)
+		(at 110.744 85.852 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "a956268a-d419-49ac-a0dc-fb4d9294cf5d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 114.8719 85.852 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+12V_COIL_OUT"
+		(shape input)
+		(at 294.386 83.566 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "a9ea33fd-77f5-4077-b9a3-37fe87b6e1a0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 283.1343 83.566 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SCL"
+		(shape input)
+		(at 110.998 29.972 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "ae517b31-78c4-4f92-97a1-8e8ed4ab9845")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 115.0878 29.972 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+5V"
+		(shape input)
+		(at 76.454 75.692 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "b025bf10-0773-40c6-9007-50e3c3632596")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 72.1356 75.692 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 130.302 45.466 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "b0c4dac8-ca99-4182-958d-5f4ee91e765a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 125.9836 45.466 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+12V_COIL_OUT"
+		(shape input)
+		(at 78.74 136.398 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "b1057850-4443-410a-aecf-4ac3d3c7e6a7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 67.4883 136.398 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COIL_17_LPWM"
+		(shape input)
+		(at 162.814 143.764 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "b1565eb8-1046-48d8-a867-a1c258497c5b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 179.5877 143.764 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_9-"
+		(shape input)
+		(at 110.744 80.772 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "b2203a6b-5367-404d-9c93-0d6ad8d79fc7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 117.6529 80.772 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "Coil_12_Current_Sense"
+		(shape input)
+		(at 270.764 93.472 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "b4bfe125-b39b-42b4-b44d-46e5ceab0c47")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 286.2059 93.472 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_15_RPWM"
+		(shape input)
+		(at 54.356 141.224 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "b5b89145-97e8-49d8-b9ea-ffd869205d4e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 71.3716 141.224 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SCL"
+		(shape input)
+		(at 55.88 136.144 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "b5f4f305-afb3-4af8-bdf6-65c6f404b735")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 59.9698 136.144 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+5V"
+		(shape input)
+		(at 237.998 75.692 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "b727eb32-30ef-479c-8aa7-dcf623902825")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 233.6796 75.692 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COIL_19_RPWM"
+		(shape input)
+		(at 270.764 141.224 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "b7e77ba8-f9fe-4432-912f-600234c702d2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 287.7796 141.224 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+3V3"
+		(shape input)
+		(at 201.422 261.874 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b8d6e028-2c72-43b3-baaf-d943d39f8fc5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 209.4872 261.874 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SCL"
+		(shape input)
+		(at 379.984 83.312 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "bb4b1de1-44fd-44c5-ba3b-89fd70845f9b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 384.0738 83.312 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 76.708 45.466 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "bbdefa1c-8fac-4623-bfeb-d934a7f0c53e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 72.3896 45.466 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SCL"
+		(shape input)
+		(at 56.134 29.972 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "bd93e19c-a333-4e6c-b946-d5b4efe96886")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 60.2238 29.972 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+12V_COIL_IN"
+		(shape input)
+		(at 240.284 80.772 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "c051fb56-3687-476f-bf63-329a1b576119")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 230.0989 80.772 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 21.844 45.466 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "c08ccf3e-ae54-483e-b1e6-1ccf5b7cdf51")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 17.5256 45.466 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SCL"
+		(shape input)
+		(at 218.948 83.312 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "c15dcfb8-ec8a-43d7-82ae-d1a86618b6a8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 223.0378 83.312 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_10-"
+		(shape input)
+		(at 164.338 80.772 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "c235f462-4fea-487a-ada4-3e36be475f98")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 171.2469 80.772 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 238.252 45.466 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "c3d2923b-fdce-47dd-a571-9e8f21287948")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 233.9336 45.466 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COIL_5_RPWM"
+		(shape input)
+		(at 271.018 35.052 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "c53c26f3-d4a8-43d7-82b1-234f5f4fcf32")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 286.8241 35.052 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+12V_COIL_IN"
+		(shape input)
+		(at 78.994 27.432 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "c7820033-615f-42d3-bfd3-792b4eb4bf98")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 68.8089 27.432 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 21.59 151.638 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "cc90aac4-6465-4620-aef0-1f20f0de8dff")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 17.2716 151.638 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+12V_COIL_OUT"
+		(shape input)
+		(at 240.538 30.226 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "cdccb1d6-595e-4f02-afd5-0ec33ee46cd8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 229.2863 30.226 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "Coil_11_Current_Sense"
+		(shape input)
+		(at 217.424 93.472 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "ce9c1da6-850e-4c41-8266-2e2de6ce1919")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 232.8659 93.472 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 184.658 151.638 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "cecdf340-94c5-421e-afb0-b42abace27f4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 180.3396 151.638 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+12V_COIL_IN"
+		(shape input)
+		(at 186.944 133.604 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "cf3c30cd-facc-4c6e-9989-5eedc69c9836")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 176.7589 133.604 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COIL_5+"
+		(shape input)
+		(at 272.542 24.892 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "d11308c6-f1bf-4b9f-b598-3a553ede9cad")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 279.4509 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_19+"
+		(shape input)
+		(at 272.288 131.064 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "d29b183c-f795-487f-8347-434b0c2b30df")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 279.1969 131.064 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_9_RPWM"
+		(shape input)
+		(at 109.22 88.392 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "d3d39d9d-d5f5-40b8-bc2b-f486dd5af93c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 125.0261 88.392 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_18+"
+		(shape input)
+		(at 218.948 131.064 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "d3f8a7a1-70a0-45ce-bde2-166dc9b76a48")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 225.8569 131.064 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_14-"
+		(shape input)
+		(at 379.984 80.772 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "d530c45a-0652-4223-93c4-cae4cedd7668")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 386.8929 80.772 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+12V_COIL_IN"
+		(shape input)
+		(at 240.538 27.432 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "d61caecb-c924-4fee-aee7-a6cd6a69dd52")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 230.3529 27.432 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "Coil_1_Current_Sense"
+		(shape input)
+		(at 54.61 40.132 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "d6228ef8-86f3-436a-a5d1-4e0d13b23a04")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 69.29 40.132 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+5V"
+		(shape input)
+		(at 345.948 22.352 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "d722bdc5-0185-495b-9a48-7bb3bb125f27")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 341.6296 22.352 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COIL_2_LPWM"
+		(shape input)
+		(at 109.474 37.592 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "d8822da8-526d-4902-8f88-018d1bc0aad9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 125.0382 37.592 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+5V"
+		(shape input)
+		(at 130.302 22.352 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "d8c9399f-4eb1-496c-83d8-5165a3bb480c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 125.9836 22.352 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+12V_COIL_OUT"
+		(shape input)
+		(at 24.13 30.226 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "d9d92cb9-57c6-431b-9064-9a095848261d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 12.8783 30.226 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SDA"
+		(shape input)
+		(at 326.644 32.512 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "da1e08fc-e7f7-4f18-97f7-dea45dee5a74")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 330.7719 32.512 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 345.948 45.466 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "dac7eef7-a61b-4ac5-b494-0a840712ca04")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 341.6296 45.466 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "Coil_7_Current_Sense"
+		(shape input)
+		(at 378.714 40.132 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "db958272-744a-4891-af26-4c2cc2adb029")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 393.394 40.132 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+12V_COIL_OUT"
+		(shape input)
+		(at 240.284 83.566 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "db9973f4-e395-4fdf-bacb-40dd078b857a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 229.0323 83.566 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+12V_COIL_IN"
+		(shape input)
+		(at 294.64 27.432 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "ddb1ede8-25f3-4c47-ac63-dbc3b5afc0b4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 284.4549 27.432 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+12V_COIL_IN"
+		(shape input)
+		(at 24.13 27.432 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "ddfe6412-bcd9-427d-b61b-39f711fcda02")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 13.9449 27.432 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COIL_13-"
+		(shape input)
+		(at 326.39 80.772 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "df085f42-6870-484b-8558-f5fe3f153224")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 333.2989 80.772 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+5V"
+		(shape input)
+		(at 21.59 75.692 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "e122e42e-9924-45e9-b98c-0e529f80d6ff")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 17.2716 75.692 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COIL_1_LPWM"
+		(shape input)
+		(at 54.61 37.592 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "e1f60897-e222-42d4-9792-ad0f0fdfa127")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 70.1742 37.592 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+12V_COIL_OUT"
+		(shape input)
+		(at 23.876 136.398 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "e3cd4074-9fd8-4dd2-ad71-8031b4cc788d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 12.6243 136.398 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COIL_15_LPWM"
+		(shape input)
+		(at 54.356 143.764 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "e7588908-e02d-486a-b7ec-c2b4e972dd55")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 71.1297 143.764 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_14+"
+		(shape input)
+		(at 379.984 78.232 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "e9e11952-11a9-483a-b870-45ba7d1614f3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 386.8929 78.232 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SCL"
+		(shape input)
+		(at 380.238 29.972 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "eab76d4d-91b9-40c0-ab44-177f7b2977f8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 384.3278 29.972 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SDA"
+		(shape input)
+		(at 272.288 85.852 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "eac7ae1c-0f6f-4f7e-9b7b-cb96c5d7896c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 276.4159 85.852 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+12V_COIL_IN"
+		(shape input)
+		(at 23.876 80.772 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "eb4a4fd1-6c8d-4ca1-8ee8-6d1a16169985")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 13.6909 80.772 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SDA"
+		(shape input)
+		(at 164.592 32.512 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "ed2dab81-c693-469c-b097-45401ced6695")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 168.7199 32.512 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SCL"
+		(shape input)
+		(at 326.644 29.972 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "ed4db0c5-1a86-4f90-87a9-8dc9e9f8f0f2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 330.7338 29.972 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+12V_COIL_OUT"
+		(shape input)
+		(at 132.588 30.226 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "ed5eda90-c028-414a-8ee0-4f60fddbc932")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 121.3363 30.226 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 345.694 98.806 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "eddc2bbe-0916-4235-8be5-fef04cf1839e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 341.3756 98.806 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COIL_7+"
+		(shape input)
+		(at 380.238 24.892 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "eed8ea5c-35eb-4198-944b-8489f0a043e3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 387.1469 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_11+"
+		(shape input)
+		(at 218.948 78.232 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "ef85c208-fafb-4971-8002-43f1443313fc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 225.8569 78.232 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_8-"
+		(shape input)
+		(at 55.88 80.772 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "f2bf2f40-67cf-46b7-9f20-c4b74122710e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 62.7889 80.772 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_11_LPWM"
+		(shape input)
+		(at 217.424 90.932 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "f5462199-a9f2-4048-af58-848587ebf9a5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 234.1977 90.932 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "Coil_2_Current_Sense"
+		(shape input)
+		(at 109.474 40.132 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "f6af64d9-0fb8-4b11-98a4-ceb2f50a9d28")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 124.154 40.132 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_8+"
+		(shape input)
+		(at 55.88 78.232 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "f7515079-5f4b-46ca-bf34-17688a60c387")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 62.7889 78.232 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+12V_COIL_OUT"
+		(shape input)
+		(at 294.64 30.226 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "f78fa193-4559-43ba-a339-d6360e16d7b4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 283.3883 30.226 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+12V_COIL_IN"
+		(shape input)
+		(at 78.74 80.772 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right)
+		)
+		(uuid "f7d6bd86-fe38-4d7b-ac74-4af44227591a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 68.5549 80.772 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COIL_14_RPWM"
+		(shape input)
+		(at 378.46 88.392 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "f892b8fb-7a2c-4863-a2ba-b40d50ee691e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 395.4756 88.392 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_13_RPWM"
+		(shape input)
+		(at 324.866 88.392 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "fafba23b-42d8-46d7-b57f-ca58a7f9377f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 341.8816 88.392 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "Coil_8_Current_Sense"
+		(shape input)
+		(at 54.356 93.472 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "fea0e144-e1f1-433f-aae1-52a159f6beaa")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 69.036 93.472 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "Coil_13_Current_Sense"
+		(shape input)
+		(at 324.866 93.472 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "fedbbc80-24cc-4d5f-b8ea-ff912a56fb5a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 340.3079 93.472 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_18-"
+		(shape input)
+		(at 218.948 133.604 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "ffa2476d-50e9-468c-af60-a5bd7be29026")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 225.8569 133.604 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_1_RPWM"
+		(shape input)
+		(at 54.61 35.052 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "ffaddf2b-423f-47e7-8bf8-284e4ada55dc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 70.4161 35.052 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 198.628 261.874 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "80c2b677-a766-4df2-b7f7-4f934d59a1c3")
+		(property "Reference" "#PWR02"
+			(at 198.628 265.684 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 198.628 256.794 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 198.628 261.874 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.628 261.874 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 198.628 261.874 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "34ddbedf-fdf4-46bc-898d-c47a2277c5a0")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe"
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 188.468 261.874 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "810303d3-67aa-4645-9da8-d2acd60678df")
+		(property "Reference" "#FLG03"
+			(at 188.468 259.969 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 188.468 256.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 188.468 261.874 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 188.468 261.874 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 188.468 261.874 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "46aaf13b-822f-47df-b2a7-0a76cbbbdbec")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 172.72 261.874 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8b01d8a1-1d41-4945-96b4-5fa28fb336a1")
+		(property "Reference" "#FLG01"
+			(at 172.72 259.969 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 172.72 256.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 172.72 261.874 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 172.72 261.874 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 172.72 261.874 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "305ff399-649b-4a8a-ad8d-d860c6003e37")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 172.72 275.844 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ab18874c-9914-4a5f-ae3a-30a14101b8c7")
+		(property "Reference" "#FLG02"
+			(at 172.72 273.939 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 172.72 270.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 172.72 275.844 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 172.72 275.844 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 172.72 275.844 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fc1a809b-debf-45a8-8b14-29a0145be111")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe"
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 214.376 261.874 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c05df1ba-62e4-4e81-a77f-356165cf95f9")
+		(property "Reference" "#FLG04"
+			(at 214.376 259.969 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 214.376 256.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 214.376 261.874 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 214.376 261.874 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 214.376 261.874 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1caf262f-f082-4211-a3ae-704e9c69cb79")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe"
+					(reference "#FLG04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 172.72 278.892 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cdb3b22b-7a57-4a8b-91c4-7bd1cd258c91")
+		(property "Reference" "#PWR01"
+			(at 172.72 285.242 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 172.72 283.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 172.72 278.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 172.72 278.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 172.72 278.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "462253ff-7450-4069-bae6-e7a0988d2787")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 294.386 73.406)
+		(size 30.48 27.432)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "19596b26-848c-43a5-be3d-d726d0fb6efe")
+		(property "Sheetname" "Coil_13"
+			(at 294.386 72.6944 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Coil_interface.kicad_sch"
+			(at 294.386 101.4226 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+5V" input
+			(at 294.386 75.692 180)
+			(uuid "899dbdca-5468-4384-81c7-5d8a3088db79")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_COIL_IN" input
+			(at 294.386 80.772 180)
+			(uuid "38c2d1b6-6947-4f61-8ef1-d8b59c1eb117")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_COIL_OUT" input
+			(at 294.386 83.566 180)
+			(uuid "c79aaeba-4d6a-488d-8a83-f42ca5a66073")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "COIL+" input
+			(at 324.866 78.232 0)
+			(uuid "8d56c672-29c9-4f64-9650-5b06bb714abf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "COIL-" input
+			(at 324.866 80.772 0)
+			(uuid "891cab9a-5902-46cd-9495-c58d74b12fc9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Coil_1_FRW_PWM" input
+			(at 324.866 88.392 0)
+			(uuid "9d20a5b9-da2b-4a53-8018-b838be9daf51")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Coil_1_Rev_PWM" input
+			(at 324.866 90.932 0)
+			(uuid "0c72e1f0-ae08-497b-a613-caaf2623befe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Current_Sense_COIL_Driver" input
+			(at 324.866 93.472 0)
+			(uuid "168fb927-20fc-4c1f-89ec-91aa26e65d3a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" input
+			(at 294.386 98.806 180)
+			(uuid "78487d3d-cb5b-417f-8c16-25b5652d4de4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCL" input
+			(at 324.866 83.312 0)
+			(uuid "3cf6077c-ea18-44cb-aef9-ec6b664a87b9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDA" input
+			(at 324.866 85.852 0)
+			(uuid "e6efd3b9-3a73-4ec5-9ef1-99bc2d8162c7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe"
+					(page "18")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 23.876 73.406)
+		(size 30.48 27.432)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "24f93891-1337-491c-967c-4eb9bcfb1b42")
+		(property "Sheetname" "Coil_8"
+			(at 23.876 72.6944 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Coil_interface.kicad_sch"
+			(at 23.876 101.4226 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+5V" input
+			(at 23.876 75.692 180)
+			(uuid "442d6edd-a642-4be1-84bc-71a19926fa4f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_COIL_IN" input
+			(at 23.876 80.772 180)
+			(uuid "6dd011f3-6813-475c-92c9-5665cf045375")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_COIL_OUT" input
+			(at 23.876 83.566 180)
+			(uuid "10639e36-a7a1-4a71-8c1c-2f9f8d80d1b1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "COIL+" input
+			(at 54.356 78.232 0)
+			(uuid "a505c997-6e44-4373-813d-c8f16b732043")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "COIL-" input
+			(at 54.356 80.772 0)
+			(uuid "bac500ba-713b-4786-a095-14dd73e0d6b7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Coil_1_FRW_PWM" input
+			(at 54.356 88.392 0)
+			(uuid "19a2d5fa-b971-49c7-8808-4677683d00dc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Coil_1_Rev_PWM" input
+			(at 54.356 90.932 0)
+			(uuid "1b44768a-a6cc-46d3-8544-c0a862975ddb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Current_Sense_COIL_Driver" input
+			(at 54.356 93.472 0)
+			(uuid "d475b44e-19af-4ae3-a01e-1d4470de8dad")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" input
+			(at 23.876 98.806 180)
+			(uuid "ceb5d137-fa3e-48b2-bca9-99a3eae796d9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCL" input
+			(at 54.356 83.312 0)
+			(uuid "c1362a27-1e09-49aa-9787-81afdacd6c7c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDA" input
+			(at 54.356 85.852 0)
+			(uuid "ba2b7829-8036-47f6-a2dc-0510c508ed36")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe"
+					(page "13")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 348.234 20.066)
+		(size 30.48 27.432)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "26bc61d2-b3eb-4419-a78e-e79552d05c30")
+		(property "Sheetname" "Coil_7"
+			(at 348.234 19.3544 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Coil_interface.kicad_sch"
+			(at 348.234 48.0826 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+5V" input
+			(at 348.234 22.352 180)
+			(uuid "c80eb59b-549c-4b7d-8d6e-567fc1ebd5fc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_COIL_IN" input
+			(at 348.234 27.432 180)
+			(uuid "8c74deb6-e403-4270-8b6c-343957c4f40b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_COIL_OUT" input
+			(at 348.234 30.226 180)
+			(uuid "2292ee23-4806-4720-8ac0-121a40550763")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "COIL+" input
+			(at 378.714 24.892 0)
+			(uuid "7c254492-d8d6-435e-a848-ba23e8abf9e3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "COIL-" input
+			(at 378.714 27.432 0)
+			(uuid "bbb16027-c897-4988-8dd9-880adee7c0cf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Coil_1_FRW_PWM" input
+			(at 378.714 35.052 0)
+			(uuid "aa4ee206-9961-4aa0-b7d1-772b83490f29")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Coil_1_Rev_PWM" input
+			(at 378.714 37.592 0)
+			(uuid "44b02dcc-48ab-4ac3-b944-2f5302a36e75")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Current_Sense_COIL_Driver" input
+			(at 378.714 40.132 0)
+			(uuid "ddfd4cfd-f14e-4625-8229-7edc976b3afe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" input
+			(at 348.234 45.466 180)
+			(uuid "8ce71cb6-9767-4f1c-94b9-eaa328cc99d2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCL" input
+			(at 378.714 29.972 0)
+			(uuid "07cecca5-3e08-4dbe-9470-24180c97bb45")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDA" input
+			(at 378.714 32.512 0)
+			(uuid "1034a49f-5e2b-455f-8f4c-83719cb1a578")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe"
+					(page "12")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 132.588 20.066)
+		(size 30.48 27.432)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "27fbd0e2-994d-4311-8142-09f696694e9d")
+		(property "Sheetname" "Coil_3"
+			(at 132.588 19.3544 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Coil_interface.kicad_sch"
+			(at 132.588 48.0826 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+5V" input
+			(at 132.588 22.352 180)
+			(uuid "6f049f29-b35f-41c5-81f4-363d3fd5392b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_COIL_IN" input
+			(at 132.588 27.432 180)
+			(uuid "bf0a60fc-76c2-4aaf-b73d-aeb0426f5a28")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_COIL_OUT" input
+			(at 132.588 30.226 180)
+			(uuid "6ba37ddc-6f53-4874-9b39-c40fdd6ecaed")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "COIL+" input
+			(at 163.068 24.892 0)
+			(uuid "b0998b33-01fb-4624-8b07-ab88f9602236")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "COIL-" input
+			(at 163.068 27.432 0)
+			(uuid "66cf0d34-c856-4ef0-901e-8387ee5b5253")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Coil_1_FRW_PWM" input
+			(at 163.068 35.052 0)
+			(uuid "e284d8b5-6aab-434f-b765-37996309dbbc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Coil_1_Rev_PWM" input
+			(at 163.068 37.592 0)
+			(uuid "e59b4458-2c22-4258-804f-515dc6c5c885")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Current_Sense_COIL_Driver" input
+			(at 163.068 40.132 0)
+			(uuid "96100ebf-479c-4c89-b832-48c687d6d7a1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" input
+			(at 132.588 45.466 180)
+			(uuid "2fd2f56c-dbed-4341-a4eb-e233fe110942")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCL" input
+			(at 163.068 29.972 0)
+			(uuid "4e5e2f76-8999-453f-9df8-1ae2a3b158fe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDA" input
+			(at 163.068 32.512 0)
+			(uuid "ac925448-f01f-46e5-af3a-c4ef968d53ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 240.284 126.238)
+		(size 30.48 27.432)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "280a5573-9626-4112-a9c0-4e05e79c5ed3")
+		(property "Sheetname" "Coil_19"
+			(at 240.284 125.5264 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Coil_interface.kicad_sch"
+			(at 240.284 154.2546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+5V" input
+			(at 240.284 128.524 180)
+			(uuid "5f631da7-2bfb-41e2-82a1-f2e034453123")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_COIL_IN" input
+			(at 240.284 133.604 180)
+			(uuid "0de0bae5-8ae1-4d36-8fa6-b232e049b4e2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_COIL_OUT" input
+			(at 240.284 136.398 180)
+			(uuid "e44d841c-ca79-443b-8b45-9eed47898440")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "COIL+" input
+			(at 270.764 131.064 0)
+			(uuid "60b9e06b-d64d-47a5-8744-5d271191acaf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "COIL-" input
+			(at 270.764 133.604 0)
+			(uuid "73e98d0e-ffc2-4068-9903-e4fe33e0adb4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Coil_1_FRW_PWM" input
+			(at 270.764 141.224 0)
+			(uuid "7e0556e1-19a6-4368-be15-082f8cd72170")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Coil_1_Rev_PWM" input
+			(at 270.764 143.764 0)
+			(uuid "72898dfa-ab16-4fdf-b7e0-5bc9894f96a6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Current_Sense_COIL_Driver" input
+			(at 270.764 146.304 0)
+			(uuid "813105a7-2544-4439-a24c-88c3580dc0e1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" input
+			(at 240.284 151.638 180)
+			(uuid "8d4bcb4a-d2af-4dc0-b072-20a048c5a91f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCL" input
+			(at 270.764 136.144 0)
+			(uuid "f49ad2e4-4b18-4026-8f15-d430b704ab13")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDA" input
+			(at 270.764 138.684 0)
+			(uuid "c1d4284c-b74d-427c-92e6-3d479a1fd5f5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe"
+					(page "24")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 347.98 73.406)
+		(size 30.48 27.432)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2efa4135-f7cc-4de6-9da8-cc124985cda1")
+		(property "Sheetname" "Coil_14"
+			(at 347.98 72.6944 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Coil_interface.kicad_sch"
+			(at 347.98 101.4226 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+5V" input
+			(at 347.98 75.692 180)
+			(uuid "bfc75190-ae7f-42cf-a216-b96bb7664c5c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_COIL_IN" input
+			(at 347.98 80.772 180)
+			(uuid "f75c269d-9088-44a0-b509-22cec28a0baf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_COIL_OUT" input
+			(at 347.98 83.566 180)
+			(uuid "3b0e7464-fd95-4b78-b60c-e7da1a8b9213")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "COIL+" input
+			(at 378.46 78.232 0)
+			(uuid "8b822a43-4402-428b-ad24-7a38c2dee4ab")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "COIL-" input
+			(at 378.46 80.772 0)
+			(uuid "c8448807-19c7-406d-8ce0-21372d2490ec")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Coil_1_FRW_PWM" input
+			(at 378.46 88.392 0)
+			(uuid "520ba857-f7d3-419b-a6b3-60b11ed720a1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Coil_1_Rev_PWM" input
+			(at 378.46 90.932 0)
+			(uuid "cfaf58e2-ab96-44e0-9035-b422e07ab710")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Current_Sense_COIL_Driver" input
+			(at 378.46 93.472 0)
+			(uuid "ca8ecdcd-c9a4-477b-ae53-6e8cfc898dd6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" input
+			(at 347.98 98.806 180)
+			(uuid "5e80ccfa-395f-44b9-870a-7520418fc425")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCL" input
+			(at 378.46 83.312 0)
+			(uuid "b0790cc2-01f9-47a5-b755-d54e3daf486f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDA" input
+			(at 378.46 85.852 0)
+			(uuid "13b945e4-6ea9-45f3-8435-7ffe43a7d1d9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe"
+					(page "19")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 15.748 220.98)
+		(size 32.004 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3395c86e-73ca-4e39-8764-ee1bbd32245b")
+		(property "Sheetname" "LDO_3.3V"
+			(at 15.748 220.2684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "LDO_3.3V.kicad_sch"
+			(at 15.748 245.6946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 24.13 20.066)
+		(size 30.48 27.432)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3b4c54e0-0e6f-4856-9926-ea502087607f")
+		(property "Sheetname" "Coil_1"
+			(at 24.13 19.3544 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Coil_interface.kicad_sch"
+			(at 24.13 48.0826 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+5V" input
+			(at 24.13 22.352 180)
+			(uuid "4abdb8eb-db1a-4064-97da-74c667ff4eb5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_COIL_IN" input
+			(at 24.13 27.432 180)
+			(uuid "c2ba48bf-1e11-4e82-9b2d-13065a5572cb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_COIL_OUT" input
+			(at 24.13 30.226 180)
+			(uuid "63210f37-9c46-4003-9817-74da76947e8e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "COIL+" input
+			(at 54.61 24.892 0)
+			(uuid "08519859-edf3-4d9f-a979-8bf66bcf5423")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "COIL-" input
+			(at 54.61 27.432 0)
+			(uuid "ec9f77c0-8714-4fa4-82b7-7ec638b07c5a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Coil_1_FRW_PWM" input
+			(at 54.61 35.052 0)
+			(uuid "6b528e73-5213-42cf-bbb5-e1a485700dc2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Coil_1_Rev_PWM" input
+			(at 54.61 37.592 0)
+			(uuid "fea27380-8956-40e8-9294-5019ad50b8f3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Current_Sense_COIL_Driver" input
+			(at 54.61 40.132 0)
+			(uuid "ed7ff986-f9cc-41f0-92b7-376bf5bf64bc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" input
+			(at 24.13 45.466 180)
+			(uuid "a5fd8e70-cb37-4fe2-a722-7d204f8d6169")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCL" input
+			(at 54.61 29.972 0)
+			(uuid "b7453436-e185-47fd-9150-0c1694747489")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDA" input
+			(at 54.61 32.512 0)
+			(uuid "74769d1a-591f-48b6-ba73-2c22d4e7aa16")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 15.748 250.19)
+		(size 32.004 29.972)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4f894f1a-1a4a-43dc-9087-16b2f46fc9d0")
+		(property "Sheetname" "Connector"
+			(at 15.748 249.4784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Connector.kicad_sch"
+			(at 15.748 280.7466 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 294.64 20.066)
+		(size 30.48 27.432)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "653cc9a4-4eae-4fe2-a468-d404dbb277ca")
+		(property "Sheetname" "Coil_6"
+			(at 294.64 19.3544 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Coil_interface.kicad_sch"
+			(at 294.64 48.0826 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+5V" input
+			(at 294.64 22.352 180)
+			(uuid "22007979-6ef6-49a5-a994-52ba3f354e60")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_COIL_IN" input
+			(at 294.64 27.432 180)
+			(uuid "83504418-dd44-455e-9d05-ab709ae68cfe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_COIL_OUT" input
+			(at 294.64 30.226 180)
+			(uuid "7bcfbed2-72c0-44af-8231-3a7624974639")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "COIL+" input
+			(at 325.12 24.892 0)
+			(uuid "ef935266-bf7b-4f27-aec2-9ad2754531bd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "COIL-" input
+			(at 325.12 27.432 0)
+			(uuid "915747aa-bc51-4169-83cd-cdf961f9b6b4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Coil_1_FRW_PWM" input
+			(at 325.12 35.052 0)
+			(uuid "4601bf31-11fd-4bae-b528-cdf8a99bbdd0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Coil_1_Rev_PWM" input
+			(at 325.12 37.592 0)
+			(uuid "40bb75e9-a1e5-4b7f-98fd-a4db504b2682")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Current_Sense_COIL_Driver" input
+			(at 325.12 40.132 0)
+			(uuid "c479a4ac-b919-47e9-9753-77119b17e05a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" input
+			(at 294.64 45.466 180)
+			(uuid "9045f089-5e10-45f4-83e5-203cce901d2c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCL" input
+			(at 325.12 29.972 0)
+			(uuid "de2ea890-8caa-42da-9ac6-2c064640fe99")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDA" input
+			(at 325.12 32.512 0)
+			(uuid "d3303ac7-e0e3-4227-b581-1c1716ee564f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 78.994 20.066)
+		(size 30.48 27.432)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "80f358b7-2097-4323-85bb-11d18c3f4a75")
+		(property "Sheetname" "Coil_2"
+			(at 78.994 19.3544 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Coil_interface.kicad_sch"
+			(at 78.994 48.0826 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+5V" input
+			(at 78.994 22.352 180)
+			(uuid "37d6eb91-cd19-4bef-874e-6dc24fc30d6e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_COIL_IN" input
+			(at 78.994 27.432 180)
+			(uuid "a7c3ec25-6f66-493f-abe7-68facec83060")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_COIL_OUT" input
+			(at 78.994 30.226 180)
+			(uuid "abbbcd44-a159-41b6-88d8-44c1dcf5c5f8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "COIL+" input
+			(at 109.474 24.892 0)
+			(uuid "ff4f2f5f-79de-435a-9a04-f4b3cb7313e0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "COIL-" input
+			(at 109.474 27.432 0)
+			(uuid "4bf2e7af-95a4-4d51-9a14-019718d37531")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Coil_1_FRW_PWM" input
+			(at 109.474 35.052 0)
+			(uuid "2dd1da17-af01-4098-a899-492cf70381b0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Coil_1_Rev_PWM" input
+			(at 109.474 37.592 0)
+			(uuid "00c2e3cd-cb11-4c22-aacc-2981ca0ad548")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Current_Sense_COIL_Driver" input
+			(at 109.474 40.132 0)
+			(uuid "2d2fb109-86f2-4eaa-8139-0562ffcde597")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" input
+			(at 78.994 45.466 180)
+			(uuid "dbbb69b3-023c-43ee-ba25-aa696201c8e0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCL" input
+			(at 109.474 29.972 0)
+			(uuid "29445ea8-34e6-41a9-bdb8-067cf4c4e718")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDA" input
+			(at 109.474 32.512 0)
+			(uuid "19561266-5473-4886-9af7-ea3546adb08a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 186.944 126.238)
+		(size 30.48 27.432)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "8307f906-2a3a-4afd-88ac-99dcdb070e19")
+		(property "Sheetname" "Coil_18"
+			(at 186.944 125.5264 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Coil_interface.kicad_sch"
+			(at 186.944 154.2546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+5V" input
+			(at 186.944 128.524 180)
+			(uuid "a91aa00c-a093-4ae8-a12e-c389411be1b6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_COIL_IN" input
+			(at 186.944 133.604 180)
+			(uuid "fa89bf28-b93f-477f-9108-86747ad9c7b2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_COIL_OUT" input
+			(at 186.944 136.398 180)
+			(uuid "307ef1ae-4e04-4301-b5cb-b09385ec88c7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "COIL+" input
+			(at 217.424 131.064 0)
+			(uuid "744dacf2-0f71-489f-8426-264c65586689")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "COIL-" input
+			(at 217.424 133.604 0)
+			(uuid "69725451-2bc7-4ca4-ac45-730a61d555a1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Coil_1_FRW_PWM" input
+			(at 217.424 141.224 0)
+			(uuid "998fbaa3-7508-475d-a779-47c03ca690e9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Coil_1_Rev_PWM" input
+			(at 217.424 143.764 0)
+			(uuid "65e0541a-097d-405f-8f71-c829d35b7385")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Current_Sense_COIL_Driver" input
+			(at 217.424 146.304 0)
+			(uuid "09f20c01-0411-4d66-87d0-e88f77592d65")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" input
+			(at 186.944 151.638 180)
+			(uuid "f63fc383-b71d-4f98-b5fe-c3a70fdb9f32")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCL" input
+			(at 217.424 136.144 0)
+			(uuid "cb352088-df89-43af-b87f-ec8d439dddf2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDA" input
+			(at 217.424 138.684 0)
+			(uuid "bff5c6ee-ba30-4955-9e8a-20758b5b1448")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe"
+					(page "23")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 62.992 250.19)
+		(size 84.074 30.226)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "91866975-525c-4996-bfa6-7407f7acc2bf")
+		(property "Sheetname" "uC"
+			(at 62.992 249.4784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "uC.kicad_sch"
+			(at 62.992 281.0006 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 78.74 126.238)
+		(size 30.48 27.432)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "93aa81f9-2a47-47be-a6fb-cbcd6b59dda4")
+		(property "Sheetname" "Coil_16"
+			(at 78.74 125.5264 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Coil_interface.kicad_sch"
+			(at 78.74 154.2546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+5V" input
+			(at 78.74 128.524 180)
+			(uuid "74dbc12d-a1eb-4e37-9e7f-28a28d788be1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_COIL_IN" input
+			(at 78.74 133.604 180)
+			(uuid "4a442669-9f48-454f-a6ad-4b6dde7571cb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_COIL_OUT" input
+			(at 78.74 136.398 180)
+			(uuid "a73f77b3-adcd-4eb0-bd3c-be3a6449e5f5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "COIL+" input
+			(at 109.22 131.064 0)
+			(uuid "87bc9104-7b7d-47fa-a709-fdaaacff94af")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "COIL-" input
+			(at 109.22 133.604 0)
+			(uuid "6b436704-ae3e-4348-9928-61a407b49546")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Coil_1_FRW_PWM" input
+			(at 109.22 141.224 0)
+			(uuid "b5d81d07-d202-4484-bdfc-f67fafa82992")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Coil_1_Rev_PWM" input
+			(at 109.22 143.764 0)
+			(uuid "7d7bcdec-7729-45ae-96b2-5fd68efa92ba")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Current_Sense_COIL_Driver" input
+			(at 109.22 146.304 0)
+			(uuid "cf22fa09-fbc5-4b12-a79d-ee4940f7c694")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" input
+			(at 78.74 151.638 180)
+			(uuid "ac8de383-bd0f-42af-b869-d19c7ec125ac")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCL" input
+			(at 109.22 136.144 0)
+			(uuid "f47ad04c-0b01-4a6e-9ae0-dacdf123936b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDA" input
+			(at 109.22 138.684 0)
+			(uuid "07db99b8-8613-4d67-af0c-fd61bdc9ed31")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe"
+					(page "21")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 186.944 73.406)
+		(size 30.48 27.432)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a2c5cf3d-8318-40e8-856b-949537b41ee9")
+		(property "Sheetname" "Coil_11"
+			(at 186.944 72.6944 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Coil_interface.kicad_sch"
+			(at 186.944 101.4226 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+5V" input
+			(at 186.944 75.692 180)
+			(uuid "d8b73e0c-df1a-4ca1-af4e-a5cef1cf12f9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_COIL_IN" input
+			(at 186.944 80.772 180)
+			(uuid "8c6b3fbf-0493-4c54-a5e4-fef4e12e1c35")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_COIL_OUT" input
+			(at 186.944 83.566 180)
+			(uuid "7c88be7c-9b8d-4a44-ae8d-eadad281d914")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "COIL+" input
+			(at 217.424 78.232 0)
+			(uuid "9f3ca122-de7b-46b3-b678-cadd2bc5552c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "COIL-" input
+			(at 217.424 80.772 0)
+			(uuid "66940b96-6dda-4a00-8820-6257de51a8cc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Coil_1_FRW_PWM" input
+			(at 217.424 88.392 0)
+			(uuid "92bb9ae0-e841-4180-852d-b510523470d9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Coil_1_Rev_PWM" input
+			(at 217.424 90.932 0)
+			(uuid "911a9178-12ca-4ee2-8744-2817a63d4b2d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Current_Sense_COIL_Driver" input
+			(at 217.424 93.472 0)
+			(uuid "317d7fa7-b77f-4b24-bde5-1c7f3c9d94dc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" input
+			(at 186.944 98.806 180)
+			(uuid "b67dcf81-0114-4c81-ae01-10defb21f3e8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCL" input
+			(at 217.424 83.312 0)
+			(uuid "afe5b131-344e-4f87-a25e-33ec2b94aea3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDA" input
+			(at 217.424 85.852 0)
+			(uuid "aebb3c3d-75a9-4819-a92c-b1902d9a754e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe"
+					(page "16")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 240.538 20.066)
+		(size 30.48 27.432)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a67cf97b-db37-496d-ab23-4382d3a826eb")
+		(property "Sheetname" "Coil_5"
+			(at 240.538 19.3544 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Coil_interface.kicad_sch"
+			(at 240.538 48.0826 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+5V" input
+			(at 240.538 22.352 180)
+			(uuid "93eeb4f3-2444-45b4-813e-0a9182a50b01")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_COIL_IN" input
+			(at 240.538 27.432 180)
+			(uuid "ba967a3f-0795-4ef2-b6d7-0cf74a796295")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_COIL_OUT" input
+			(at 240.538 30.226 180)
+			(uuid "2f24bd70-edb3-467c-b9f7-25443e6d954d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "COIL+" input
+			(at 271.018 24.892 0)
+			(uuid "4e4594fb-bcb4-4736-b729-3558be79f456")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "COIL-" input
+			(at 271.018 27.432 0)
+			(uuid "a90dc56d-e0a3-4534-b45d-1ad50a34215b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Coil_1_FRW_PWM" input
+			(at 271.018 35.052 0)
+			(uuid "81c1332d-66e0-4c65-b8fb-e058d10e1588")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Coil_1_Rev_PWM" input
+			(at 271.018 37.592 0)
+			(uuid "93f96c99-4a85-496c-9058-defb62344ef0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Current_Sense_COIL_Driver" input
+			(at 271.018 40.132 0)
+			(uuid "56a38e01-64ca-47d9-a218-0cd0039fd6f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" input
+			(at 240.538 45.466 180)
+			(uuid "b7ecec07-5e62-41d3-aac4-59f383d7a564")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCL" input
+			(at 271.018 29.972 0)
+			(uuid "38b6fdf2-9d76-44e8-a9a4-0caf327fad8a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDA" input
+			(at 271.018 32.512 0)
+			(uuid "0d04eeb4-253f-42fa-9c72-a9949bc3dd14")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 23.876 126.238)
+		(size 30.48 27.432)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ae75788a-cf19-47d0-94c7-9033dfef00d1")
+		(property "Sheetname" "Coil_15"
+			(at 23.876 125.5264 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Coil_interface.kicad_sch"
+			(at 23.876 154.2546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+5V" input
+			(at 23.876 128.524 180)
+			(uuid "4e14bc4b-d46a-4d58-87a7-d35b901aa3e4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_COIL_IN" input
+			(at 23.876 133.604 180)
+			(uuid "d25cfc35-f80e-4c15-a82b-cc923e294358")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_COIL_OUT" input
+			(at 23.876 136.398 180)
+			(uuid "a24d8ef5-78ef-4adb-a6cf-42b83a9d0b1f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "COIL+" input
+			(at 54.356 131.064 0)
+			(uuid "608afe56-0e43-4036-b2d7-deb58922f026")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "COIL-" input
+			(at 54.356 133.604 0)
+			(uuid "409c3d92-4bcb-413e-bdfa-3320f87ef107")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Coil_1_FRW_PWM" input
+			(at 54.356 141.224 0)
+			(uuid "ad932294-2db8-4585-b7c3-1c631762006b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Coil_1_Rev_PWM" input
+			(at 54.356 143.764 0)
+			(uuid "96032267-1636-47b8-92a6-3715a3c67f69")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Current_Sense_COIL_Driver" input
+			(at 54.356 146.304 0)
+			(uuid "14189a11-6516-498a-b908-08ebb220eb19")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" input
+			(at 23.876 151.638 180)
+			(uuid "27eb1b32-eeed-46c6-9e1f-93d174f322af")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCL" input
+			(at 54.356 136.144 0)
+			(uuid "2895150f-58a0-48dc-a135-b51b43b90bc4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDA" input
+			(at 54.356 138.684 0)
+			(uuid "2a68981f-2cb7-46f6-b591-b2eb0c850afc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe"
+					(page "20")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 78.74 73.406)
+		(size 30.48 27.432)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b2e89d79-1892-4018-879b-1edd5cae47b6")
+		(property "Sheetname" "Coil_9"
+			(at 78.74 72.6944 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Coil_interface.kicad_sch"
+			(at 78.74 101.4226 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+5V" input
+			(at 78.74 75.692 180)
+			(uuid "c4122415-4fae-4f94-807f-b2a6913968d8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_COIL_IN" input
+			(at 78.74 80.772 180)
+			(uuid "01fe1252-5d1d-48bc-b594-da6c81135d06")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_COIL_OUT" input
+			(at 78.74 83.566 180)
+			(uuid "7f2f9cfa-a990-4615-b3c2-1937d82d1a07")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "COIL+" input
+			(at 109.22 78.232 0)
+			(uuid "8f5ce888-4b66-4b2e-ab61-71aa1c0041ba")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "COIL-" input
+			(at 109.22 80.772 0)
+			(uuid "ce5fc9f6-f80e-4acc-831d-69be10f2e2b2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Coil_1_FRW_PWM" input
+			(at 109.22 88.392 0)
+			(uuid "96248eaf-78d4-41da-b9d8-0cbaed54d47c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Coil_1_Rev_PWM" input
+			(at 109.22 90.932 0)
+			(uuid "deca3b7c-93ac-4f80-82e0-a3a50fa6c774")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Current_Sense_COIL_Driver" input
+			(at 109.22 93.472 0)
+			(uuid "b1820fc4-3d7d-4ca1-b403-9d58691c439b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" input
+			(at 78.74 98.806 180)
+			(uuid "b2562c09-1e6f-4573-b0d3-cc95ab9cbeb9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCL" input
+			(at 109.22 83.312 0)
+			(uuid "f94258ff-026b-46b5-bb00-46976445dd62")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDA" input
+			(at 109.22 85.852 0)
+			(uuid "e737f975-7533-46a5-b33b-81a1b561d6d3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe"
+					(page "14")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 62.992 221.234)
+		(size 36.322 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c7393149-267a-482b-a816-e24b5108ec19")
+		(property "Sheetname" "Current_Sense_ADC_OUT"
+			(at 62.992 220.5224 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Current_Sense_ADC_OUT.kicad_sch"
+			(at 62.992 245.9486 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 107.95 221.234)
+		(size 39.116 24.384)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d58d0107-2845-4b60-908e-a0a6fadf4096")
+		(property "Sheetname" "DCDC_+5V"
+			(at 107.95 220.5224 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "DCDC_+5V.kicad_sch"
+			(at 107.95 246.2026 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe"
+					(page "25")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 132.334 73.406)
+		(size 30.48 27.432)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d5cc96cf-27f0-4a6c-bf90-26f719817469")
+		(property "Sheetname" "Coil_10"
+			(at 132.334 72.6944 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Coil_interface.kicad_sch"
+			(at 132.334 101.4226 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+5V" input
+			(at 132.334 75.692 180)
+			(uuid "913bcb7c-0a92-4b9d-b54a-2c0af8c3d74b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_COIL_IN" input
+			(at 132.334 80.772 180)
+			(uuid "7f3ba756-2459-4ba1-98fe-97b30b4f36ad")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_COIL_OUT" input
+			(at 132.334 83.566 180)
+			(uuid "9c05f304-40e4-457f-bcdd-0f2fb0518013")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "COIL+" input
+			(at 162.814 78.232 0)
+			(uuid "e2e06193-35c2-4c7c-b090-0ffde62ce1bc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "COIL-" input
+			(at 162.814 80.772 0)
+			(uuid "c464534c-3fdd-4691-91e5-ee89e4c75fe6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Coil_1_FRW_PWM" input
+			(at 162.814 88.392 0)
+			(uuid "690f1676-2c0f-4821-a951-0f08a04a962a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Coil_1_Rev_PWM" input
+			(at 162.814 90.932 0)
+			(uuid "e7ad1125-8fc4-4497-b1a6-1290827ff16b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Current_Sense_COIL_Driver" input
+			(at 162.814 93.472 0)
+			(uuid "18fd9e41-cd68-4f31-8e61-a7b643ed735c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" input
+			(at 132.334 98.806 180)
+			(uuid "62e55640-188f-46fc-a69c-87e873326155")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCL" input
+			(at 162.814 83.312 0)
+			(uuid "db6b4bc2-808f-4b43-a6cd-f5ce77a66341")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDA" input
+			(at 162.814 85.852 0)
+			(uuid "f6c2279c-7e17-4a8d-9156-dfaa38b8e7d6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe"
+					(page "15")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 187.198 20.066)
+		(size 30.48 27.432)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e93ad79a-47be-43ee-871d-ec80ea16fbc7")
+		(property "Sheetname" "Coil_4"
+			(at 187.198 19.3544 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Coil_interface.kicad_sch"
+			(at 187.198 48.0826 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+5V" input
+			(at 187.198 22.352 180)
+			(uuid "7a9fad9f-c352-4c8a-8fc3-6671c728c612")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_COIL_IN" input
+			(at 187.198 27.432 180)
+			(uuid "a2e4da27-bb7a-4db8-9e2e-4f4b0680ccb2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_COIL_OUT" input
+			(at 187.198 30.226 180)
+			(uuid "4dde5045-6ce7-45f4-b218-a505782b38e4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "COIL+" input
+			(at 217.678 24.892 0)
+			(uuid "d04cbb08-cef2-48d0-aa24-f1b97f69d878")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "COIL-" input
+			(at 217.678 27.432 0)
+			(uuid "7d984db6-6d65-49b1-a910-562baab43ae7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Coil_1_FRW_PWM" input
+			(at 217.678 35.052 0)
+			(uuid "28c65ce7-705b-4244-bbdb-794300ccffd4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Coil_1_Rev_PWM" input
+			(at 217.678 37.592 0)
+			(uuid "d90632b2-97f5-4cfd-8962-d85f8ee58907")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Current_Sense_COIL_Driver" input
+			(at 217.678 40.132 0)
+			(uuid "cf6b75af-2730-42f2-ba3b-d0788105dff4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" input
+			(at 187.198 45.466 180)
+			(uuid "4ba885eb-e96c-4d08-a1f8-aa563321ff2a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCL" input
+			(at 217.678 29.972 0)
+			(uuid "3c65c697-2a28-42bd-9a2d-54f30e7c393a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDA" input
+			(at 217.678 32.512 0)
+			(uuid "da6bc5c8-99e8-478a-ac95-725bdeb9e1f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 132.334 126.238)
+		(size 30.48 27.432)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f1a5a093-25b2-4db1-b464-9049aaef7c62")
+		(property "Sheetname" "Coil_17"
+			(at 132.334 125.5264 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Coil_interface.kicad_sch"
+			(at 132.334 154.2546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+5V" input
+			(at 132.334 128.524 180)
+			(uuid "d401ffbe-c59a-4039-b2be-d3ced130dcfe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_COIL_IN" input
+			(at 132.334 133.604 180)
+			(uuid "98436069-075a-4bd8-a6de-6c65f5171fd8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_COIL_OUT" input
+			(at 132.334 136.398 180)
+			(uuid "2603bfab-8771-49cb-b978-294837060d40")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "COIL+" input
+			(at 162.814 131.064 0)
+			(uuid "5378c1b1-f369-4a36-b350-ddddd67f918e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "COIL-" input
+			(at 162.814 133.604 0)
+			(uuid "6ca04588-4f1b-4b0c-9f1e-a7204e43d53b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Coil_1_FRW_PWM" input
+			(at 162.814 141.224 0)
+			(uuid "5c8351ce-17cc-4ecc-885f-ffb611a51789")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Coil_1_Rev_PWM" input
+			(at 162.814 143.764 0)
+			(uuid "5446f1e5-8b91-4403-aa5e-5e3ee97b73ee")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Current_Sense_COIL_Driver" input
+			(at 162.814 146.304 0)
+			(uuid "f0349d57-608e-4369-8db1-f664eae341ea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" input
+			(at 132.334 151.638 180)
+			(uuid "90c5cc7c-dd5d-428b-b221-887e33bd728e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCL" input
+			(at 162.814 136.144 0)
+			(uuid "08f716f5-2e96-42dd-8fbb-b7455d879287")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDA" input
+			(at 162.814 138.684 0)
+			(uuid "c7aaec25-6edf-4fb4-b020-71ec655049e0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe"
+					(page "22")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 240.284 73.406)
+		(size 30.48 27.432)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "fb0103cb-cd67-47b1-aed7-f6bc06d8033e")
+		(property "Sheetname" "Coil_12"
+			(at 240.284 72.6944 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Coil_interface.kicad_sch"
+			(at 240.284 101.4226 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+5V" input
+			(at 240.284 75.692 180)
+			(uuid "1c4c0b17-4dcb-4d45-8743-c3d0dd5c3524")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_COIL_IN" input
+			(at 240.284 80.772 180)
+			(uuid "dd69fb81-b6e4-46bc-af13-73d0b6e7700f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_COIL_OUT" input
+			(at 240.284 83.566 180)
+			(uuid "e4d03057-5bc1-40d9-b01a-bc3ce19c8197")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "COIL+" input
+			(at 270.764 78.232 0)
+			(uuid "3ce00e13-be25-4316-b3cd-64a7f245ca03")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "COIL-" input
+			(at 270.764 80.772 0)
+			(uuid "2a76bd65-49e3-44e8-a403-a09d13c64647")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Coil_1_FRW_PWM" input
+			(at 270.764 88.392 0)
+			(uuid "cb1229fe-5559-42b0-abb0-b80837b06347")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Coil_1_Rev_PWM" input
+			(at 270.764 90.932 0)
+			(uuid "bedfec33-a53d-4bb0-809b-b44b7013dc1d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Current_Sense_COIL_Driver" input
+			(at 270.764 93.472 0)
+			(uuid "8786e2dd-cd87-4b98-bd61-73bbd6a17e25")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" input
+			(at 240.284 98.806 180)
+			(uuid "36ad96a9-eb2d-4cb3-a0b4-8f87adaa4d92")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCL" input
+			(at 270.764 83.312 0)
+			(uuid "ac0ba083-eb60-4d22-8a94-fdfb04269541")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDA" input
+			(at 270.764 85.852 0)
+			(uuid "b6539d9b-62ea-475a-9d35-c962d7eb5ab0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe"
+					(page "17")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+	(embedded_files
+		(file
+			(name "KESDYN.kicad_wks")
+			(type worksheet)
+			(data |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
+				3+L/1un3B/blD+wrKGuHfxymXD8=|
+			)
+			(checksum "87EF4167632660A86864909C52FA2C6C")
+		)
+	)
+)

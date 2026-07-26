@@ -1,0 +1,1881 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "2554bb12-b933-462b-886e-605044cf9e7f")
+	(paper "A4")
+	(lib_symbols
+		(symbol "Kessler_Dyanmic_uC_Coil_Control:ESP32-DEVKIT-V1"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -10.16 30.48 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "ESP32-DEVKIT-V1"
+				(at -10.16 -30.48 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "Kessler_Dynamic_uC_Coil_Control:MODULE_ESP32_DEVKIT_V1"
+				(at -0.254 31.242 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Dual core, Wi-Fi: 2.4 GHz up to 150 Mbits/s,BLE (Bluetooth Low Energy) and legacy Bluetooth, 32 bits, Up to 240 MHz"
+				(at -1.27 33.528 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MF" "Do it"
+				(at -1.27 33.274 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MAXIMUM_PACKAGE_HEIGHT" "6.8 mm"
+				(at -0.762 33.528 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Package" "None"
+				(at -0.762 33.782 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Price" "None"
+				(at -0.508 33.528 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Check_prices" "https://www.snapeda.com/parts/ESP32-DEVKIT-V1/Do+it/view-part/?ref=eda"
+				(at -1.27 33.528 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "STANDARD" "Manufacturer Recommendations"
+				(at 0.762 33.528 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "PARTREV" "N/A"
+				(at -0.254 33.528 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "SnapEDA_Link" "https://www.snapeda.com/parts/ESP32-DEVKIT-V1/Do+it/view-part/?ref=snap"
+				(at -1.524 33.528 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MP" "ESP32-DEVKIT-V1"
+				(at 0 33.274 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Availability" "Not in stock"
+				(at -0.254 33.528 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "DOIT"
+				(at -0.762 33.528 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "ESP32-DEVKIT-V1_0_0"
+				(rectangle
+					(start -10.16 27.94)
+					(end 10.16 -27.94)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin output line
+					(at 15.24 25.4 180)
+					(length 5.08)
+					(name "3V3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 15.24 -25.4 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 -12.7 0)
+					(length 5.08)
+					(name "D15"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 2.54 0)
+					(length 5.08)
+					(name "D2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 0 0)
+					(length 5.08)
+					(name "D4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 15.24 10.16 180)
+					(length 5.08)
+					(name "RX2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 15.24 7.62 180)
+					(length 5.08)
+					(name "TX2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 -2.54 0)
+					(length 5.08)
+					(name "D5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 -15.24 0)
+					(length 5.08)
+					(name "D18"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 -17.78 0)
+					(length 5.08)
+					(name "D19"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 -20.32 0)
+					(length 5.08)
+					(name "D21"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 15.24 17.78 180)
+					(length 5.08)
+					(name "RX0"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 15.24 15.24 180)
+					(length 5.08)
+					(name "TX0"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 2.54 180)
+					(length 5.08)
+					(name "D22"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 0 180)
+					(length 5.08)
+					(name "D23"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -15.24 22.86 0)
+					(length 5.08)
+					(name "EN"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 17.78 0)
+					(length 5.08)
+					(name "VP"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 15.24 0)
+					(length 5.08)
+					(name "VN"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -17.78 180)
+					(length 5.08)
+					(name "D34"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -15.24 180)
+					(length 5.08)
+					(name "D35"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -10.16 180)
+					(length 5.08)
+					(name "D32"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -12.7 180)
+					(length 5.08)
+					(name "D33"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -2.54 180)
+					(length 5.08)
+					(name "D25"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -5.08 180)
+					(length 5.08)
+					(name "D26"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -7.62 180)
+					(length 5.08)
+					(name "D27"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 -10.16 0)
+					(length 5.08)
+					(name "D14"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 -5.08 0)
+					(length 5.08)
+					(name "D12"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 -7.62 0)
+					(length 5.08)
+					(name "D13"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 15.24 -25.4 180)
+					(length 5.08)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "29"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -15.24 25.4 0)
+					(length 5.08)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "30"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(no_connect
+		(at 63.246 84.836)
+		(uuid "043817f4-423d-4404-a4a4-1a69d37a513e")
+	)
+	(no_connect
+		(at 63.246 77.216)
+		(uuid "05259e98-ea63-444d-8393-cd989c44ca20")
+	)
+	(no_connect
+		(at 93.726 82.296)
+		(uuid "1215f8d8-6faf-47d1-a3d6-1fba9d8e3a2e")
+	)
+	(no_connect
+		(at 63.246 92.456)
+		(uuid "1723714f-bcb9-40f5-b330-76a623052a68")
+	)
+	(no_connect
+		(at 93.726 89.916)
+		(uuid "2f0f23dc-8eed-492d-aefc-320e751daaa8")
+	)
+	(no_connect
+		(at 63.246 94.996)
+		(uuid "2f4f4799-37eb-487d-849b-86d51329049f")
+	)
+	(no_connect
+		(at 93.726 79.756)
+		(uuid "3e930e15-2786-45c6-8970-9120164d63a7")
+	)
+	(no_connect
+		(at 93.726 77.216)
+		(uuid "57d755df-4edc-4eb7-982e-81abe4e01b6b")
+	)
+	(no_connect
+		(at 63.246 61.976)
+		(uuid "7ffc228e-0530-4a6b-95a1-bea4b2763836")
+	)
+	(no_connect
+		(at 63.246 59.436)
+		(uuid "810c9878-46c8-49f6-89d6-930b1036bd55")
+	)
+	(no_connect
+		(at 63.246 82.296)
+		(uuid "83d34f6f-b5ff-49d8-9e1e-5c131c0ac923")
+	)
+	(no_connect
+		(at 93.726 94.996)
+		(uuid "b23b2f2e-f582-4e72-8fd4-3e7969b5fa06")
+	)
+	(no_connect
+		(at 93.726 92.456)
+		(uuid "c00dd3d1-4b0d-4298-b017-ced9e9276fda")
+	)
+	(no_connect
+		(at 63.246 79.756)
+		(uuid "c5221b6b-6c2e-49f6-8830-403a4a8b0553")
+	)
+	(no_connect
+		(at 63.246 89.916)
+		(uuid "c7850b81-13c0-44cb-b6ef-fda054047a4e")
+	)
+	(no_connect
+		(at 93.726 84.836)
+		(uuid "cff50353-6fd7-4999-9257-28d07086190c")
+	)
+	(no_connect
+		(at 63.246 87.376)
+		(uuid "e6ceb980-120a-463a-801e-25939b42e717")
+	)
+	(no_connect
+		(at 63.246 74.676)
+		(uuid "efdc0441-48be-49f5-854e-08488cb5ebfd")
+	)
+	(no_connect
+		(at 63.246 54.356)
+		(uuid "fc65f5b6-ec21-4b23-9a4a-5ae575128d9a")
+	)
+	(no_connect
+		(at 93.726 87.376)
+		(uuid "fe621713-9e64-46cd-bbc3-c88424956742")
+	)
+	(wire
+		(pts
+			(xy 186.182 102.87) (xy 196.342 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0373a24c-3389-473f-bc6a-718369f51647")
+	)
+	(wire
+		(pts
+			(xy 103.886 59.436) (xy 93.726 59.436)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04fe6981-a54c-471a-90ed-ea557b57e35c")
+	)
+	(wire
+		(pts
+			(xy 56.134 51.816) (xy 63.246 51.816)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f4b2305-d95e-41d7-85ff-62fe8bb27165")
+	)
+	(wire
+		(pts
+			(xy 196.088 62.23) (xy 186.182 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a541844-90dd-4726-ac23-d0c61c9ad781")
+	)
+	(wire
+		(pts
+			(xy 186.182 74.93) (xy 196.088 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fb1bacc-cada-4d95-8cc7-70b5751e5fb9")
+	)
+	(wire
+		(pts
+			(xy 148.59 52.07) (xy 155.702 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5af9dca1-0a2a-4608-83c9-ce313c06c9cc")
+	)
+	(wire
+		(pts
+			(xy 196.088 59.69) (xy 186.182 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71274208-2621-4184-af1f-ae7db711f71e")
+	)
+	(wire
+		(pts
+			(xy 93.726 51.816) (xy 103.632 51.816)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "812a853d-a41a-4a13-90fc-2298957a7483")
+	)
+	(wire
+		(pts
+			(xy 93.726 102.616) (xy 103.886 102.616)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a4eeda9-01ab-4b79-9ca3-1036b277e963")
+	)
+	(wire
+		(pts
+			(xy 103.886 61.976) (xy 93.726 61.976)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97a808b2-0723-49c2-a9e2-4369a333c713")
+	)
+	(wire
+		(pts
+			(xy 56.134 97.536) (xy 63.246 97.536)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a04d0afb-e577-447b-b1ca-26b985383da8")
+	)
+	(wire
+		(pts
+			(xy 93.726 74.676) (xy 103.886 74.676)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db99df75-94f7-4297-ad30-a9caa1fd46ad")
+	)
+	(wire
+		(pts
+			(xy 186.182 52.07) (xy 196.088 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0a66191-ac67-42cf-a0c0-20a9549b5703")
+	)
+	(global_label "I2C_SCL"
+		(shape input)
+		(at 56.134 97.536 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "046a2f73-ee2a-42d6-9a0a-2894f73fbb65")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 45.5893 97.536 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+3V3_ESP"
+		(shape input)
+		(at 196.088 52.07 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0c28c395-2a22-41c9-bc2e-d0359474a4e4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 208.7493 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "1_WIRE"
+		(shape input)
+		(at 196.088 74.93 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1f3484cd-fc38-4a9b-974a-2d414aea8f5a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 205.7255 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 103.886 102.616 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "34e951f3-b67e-41fc-8182-cf3cd2f5a0e9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 110.7417 102.616 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+5V"
+		(shape input)
+		(at 56.134 51.816 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "41a3fd37-135c-4474-893a-c0586e3f4429")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 49.2783 51.816 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+3V3_ESP"
+		(shape input)
+		(at 103.632 51.816 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4dc3c4c0-c6bb-4325-b0bc-5f33dd745f8e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 116.2933 51.816 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "RXP"
+		(shape input)
+		(at 196.088 62.23 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6b8fdad0-9e6a-4db6-855d-7dfab0313d3b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 202.8227 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "RXP"
+		(shape input)
+		(at 103.886 59.436 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "aa2b68a9-fd81-44fe-9303-8ce6e1d8a26c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 110.6207 59.436 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "TXP"
+		(shape input)
+		(at 196.088 59.69 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bbee3233-ed75-4b18-9b01-929fd5fde418")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 202.5203 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "I2C_SDA"
+		(shape input)
+		(at 103.886 74.676 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c2239391-261c-4ded-823d-a8268674eee5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 114.4912 74.676 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 196.342 102.87 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c4ee92ae-5a8c-4f9e-8f1a-874beca0a2f3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 203.1977 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+5V"
+		(shape input)
+		(at 148.59 52.07 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d23cd148-a462-4d37-b4ca-19d9689e9719")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 141.7343 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "TXP"
+		(shape input)
+		(at 103.886 61.976 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e047a37f-d0f1-446c-847f-894b67dc7ebb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 110.3183 61.976 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Kessler_Dyanmic_uC_Coil_Control:ESP32-DEVKIT-V1")
+		(at 170.942 77.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "799eeace-4542-4c4a-869a-c44f734cf009")
+		(property "Reference" "U9"
+			(at 170.942 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ESP32-DEVKIT-V1"
+			(at 170.942 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Kessler_Dynamic_uC_Coil_Control:MODULE_ESP32_DEVKIT_V1"
+			(at 170.688 46.228 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.942 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual core, Wi-Fi: 2.4 GHz up to 150 Mbits/s,BLE (Bluetooth Low Energy) and legacy Bluetooth, 32 bits, Up to 240 MHz"
+			(at 169.672 43.942 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "Do it"
+			(at 169.672 44.196 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "6.8 mm"
+			(at 170.18 43.942 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "None"
+			(at 170.18 43.688 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Price" "None"
+			(at 170.434 43.942 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Check_prices" "https://www.snapeda.com/parts/ESP32-DEVKIT-V1/Do+it/view-part/?ref=eda"
+			(at 169.672 43.942 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 171.704 43.942 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "N/A"
+			(at 170.688 43.942 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SnapEDA_Link" "https://www.snapeda.com/parts/ESP32-DEVKIT-V1/Do+it/view-part/?ref=snap"
+			(at 169.418 43.942 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MP" "ESP32-DEVKIT-V1"
+			(at 170.942 44.196 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Availability" "Not in stock"
+			(at 170.688 43.942 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "DOIT"
+			(at 170.18 43.942 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "18"
+			(uuid "3f9806b5-de27-4519-b3db-7756a2d12491")
+		)
+		(pin "2"
+			(uuid "a8978ccb-451b-4b06-b0de-d31c6a05379b")
+		)
+		(pin "11"
+			(uuid "384eefa3-91ad-478a-84db-21df9579ac71")
+		)
+		(pin "12"
+			(uuid "58aa919a-874e-45c7-a324-5c9a1e224d47")
+		)
+		(pin "8"
+			(uuid "cfdbab0d-1a3d-4fd7-a6e5-3c9479784c98")
+		)
+		(pin "16"
+			(uuid "f443b9ae-5f3a-40d9-947d-e969363b6f2b")
+		)
+		(pin "6"
+			(uuid "31973756-9a0d-4a42-9695-b6e690bb248d")
+		)
+		(pin "1"
+			(uuid "c826f654-bf52-412a-8c7d-5c24d1dfc08d")
+		)
+		(pin "5"
+			(uuid "9f0087bb-9063-4768-b2b4-3cbf7728570a")
+		)
+		(pin "4"
+			(uuid "2adc0f37-33bc-4249-ac0f-08e3c96d2b86")
+		)
+		(pin "9"
+			(uuid "22b36577-97da-412c-a105-46ac7186044a")
+		)
+		(pin "10"
+			(uuid "c7ca8be6-bfdb-4e2f-b2e1-277ef1e15814")
+		)
+		(pin "13"
+			(uuid "c267cc2c-f076-45f0-a908-feaadfab1509")
+		)
+		(pin "7"
+			(uuid "7386faba-4b0b-4c04-99ed-81cdcb73ce69")
+		)
+		(pin "3"
+			(uuid "34d99149-6a30-43cc-82a0-b9b774a7f865")
+		)
+		(pin "14"
+			(uuid "69621a66-0873-4961-9375-832c343d3e4d")
+		)
+		(pin "15"
+			(uuid "7ffd55d7-5276-4582-a869-99ec582dd849")
+		)
+		(pin "17"
+			(uuid "1ecf721c-9a95-42a1-b9db-6ce754639f69")
+		)
+		(pin "29"
+			(uuid "4a285d2b-0b27-484a-99d3-27c9124f0704")
+		)
+		(pin "27"
+			(uuid "3809cc96-0fa0-4fe1-88fe-44b5e843197d")
+		)
+		(pin "23"
+			(uuid "bcd7f8d2-9c0a-4b3a-bae7-48333c86f695")
+		)
+		(pin "25"
+			(uuid "28a28a2e-aa00-4248-b289-0bb329fbf324")
+		)
+		(pin "26"
+			(uuid "226fe1d5-b075-464e-a37d-871464b54990")
+		)
+		(pin "20"
+			(uuid "6ee984d2-2f9d-4118-a65d-45e99ff62aab")
+		)
+		(pin "28"
+			(uuid "e6bcf97b-00d6-45ca-9951-00061a31efc0")
+		)
+		(pin "22"
+			(uuid "3b256781-f119-45e6-8f11-981b40639583")
+		)
+		(pin "30"
+			(uuid "b2917c44-6f2a-4d6e-af7f-f7572a904465")
+		)
+		(pin "19"
+			(uuid "1f21f45b-5d10-4548-ad95-5e99c95c87bf")
+		)
+		(pin "21"
+			(uuid "97779a40-c71b-4a6d-b224-8548a766a79c")
+		)
+		(pin "24"
+			(uuid "172b10ba-4828-4a61-879b-1ec9c87b7a2c")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/e0198d00-869a-4616-b6bc-25c9680f975c"
+					(reference "U9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Kessler_Dyanmic_uC_Coil_Control:ESP32-DEVKIT-V1")
+		(at 78.486 77.216 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fc1af1c5-6c58-42e1-89ca-f81918f8efc5")
+		(property "Reference" "U1"
+			(at 78.486 44.196 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ESP32-DEVKIT-V1"
+			(at 78.486 46.736 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Kessler_Dynamic_uC_Coil_Control:MODULE_ESP32_DEVKIT_V1"
+			(at 78.232 45.974 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 78.486 77.216 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual core, Wi-Fi: 2.4 GHz up to 150 Mbits/s,BLE (Bluetooth Low Energy) and legacy Bluetooth, 32 bits, Up to 240 MHz"
+			(at 77.216 43.688 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "Do it"
+			(at 77.216 43.942 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "6.8 mm"
+			(at 77.724 43.688 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "None"
+			(at 77.724 43.434 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Price" "None"
+			(at 77.978 43.688 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Check_prices" "https://www.snapeda.com/parts/ESP32-DEVKIT-V1/Do+it/view-part/?ref=eda"
+			(at 77.216 43.688 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 79.248 43.688 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "N/A"
+			(at 78.232 43.688 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SnapEDA_Link" "https://www.snapeda.com/parts/ESP32-DEVKIT-V1/Do+it/view-part/?ref=snap"
+			(at 76.962 43.688 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MP" "ESP32-DEVKIT-V1"
+			(at 78.486 43.942 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Availability" "Not in stock"
+			(at 78.232 43.688 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "DOIT"
+			(at 77.724 43.688 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "18"
+			(uuid "3c6e75c5-3b49-405e-87d0-9b40c6c99037")
+		)
+		(pin "2"
+			(uuid "c43d59e1-4dfe-4def-9150-714d650635be")
+		)
+		(pin "11"
+			(uuid "5249c879-6fdf-4f85-977c-5a45645e9def")
+		)
+		(pin "12"
+			(uuid "e93ffdb0-acf9-4cb8-9d73-6a203734231f")
+		)
+		(pin "8"
+			(uuid "9ccda3cd-b37e-4bfd-8abe-b3bb838e7f03")
+		)
+		(pin "16"
+			(uuid "131b0f7c-4462-44fb-b5ac-9cad79c12ad5")
+		)
+		(pin "6"
+			(uuid "787803cb-11d1-471d-a98a-ed0e4af7f295")
+		)
+		(pin "1"
+			(uuid "686bf806-959d-4987-aad5-2402f6488482")
+		)
+		(pin "5"
+			(uuid "54ee87e1-7473-48ab-80af-3f20e6b69f77")
+		)
+		(pin "4"
+			(uuid "75499b1d-eda7-4789-8895-fae10b0de441")
+		)
+		(pin "9"
+			(uuid "651e66ed-1d78-4f68-b2d8-76a1d3b890c3")
+		)
+		(pin "10"
+			(uuid "15b63c3f-13a2-4f9e-89df-6fff49d954a7")
+		)
+		(pin "13"
+			(uuid "da605b92-5436-469b-9bb4-1f1874cce6b8")
+		)
+		(pin "7"
+			(uuid "df7475dd-de96-4fbb-b884-cc828f9f7887")
+		)
+		(pin "3"
+			(uuid "6738fee2-44ed-49ab-935e-4c53f903a670")
+		)
+		(pin "14"
+			(uuid "de2b4728-fce5-411e-b943-8a338c077fb6")
+		)
+		(pin "15"
+			(uuid "615b2829-a9b2-4fc9-9a2b-2f84c98cd092")
+		)
+		(pin "17"
+			(uuid "52fd3580-685f-4e55-bab0-705d7dde6a66")
+		)
+		(pin "29"
+			(uuid "d450f5f3-ecb0-4a4c-9157-d40c2dd22bd3")
+		)
+		(pin "27"
+			(uuid "9ae9f80b-f3c2-473d-afd0-fa855641316d")
+		)
+		(pin "23"
+			(uuid "945107ac-b95b-463e-9799-9fa176226801")
+		)
+		(pin "25"
+			(uuid "9adb9670-20fb-4eba-a681-4647e7155d9b")
+		)
+		(pin "26"
+			(uuid "d6fbf3d4-02c1-4456-8351-93e67b4cb532")
+		)
+		(pin "20"
+			(uuid "4bbbc571-ac78-42f7-9d02-3d8938708a70")
+		)
+		(pin "28"
+			(uuid "bcf98e22-1aea-463c-9d7f-d7eda8389ab7")
+		)
+		(pin "22"
+			(uuid "0c6ba5ac-c6be-448e-86b3-196397197560")
+		)
+		(pin "30"
+			(uuid "b8d62ffc-1df1-4001-83b0-1089167cc8ef")
+		)
+		(pin "19"
+			(uuid "7dd7e7ff-b728-4c15-b455-af20efe7eb20")
+		)
+		(pin "21"
+			(uuid "64960f1b-757b-427d-ba19-022479ce6bcd")
+		)
+		(pin "24"
+			(uuid "c1d6151a-7e5f-4eb3-b994-1445b9e4442e")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/e0198d00-869a-4616-b6bc-25c9680f975c"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+)

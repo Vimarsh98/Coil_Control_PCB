@@ -1,0 +1,7657 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "ed52ba63-2abd-425d-8a0b-db16d8718f88")
+	(paper "A4")
+	(lib_symbols
+		(symbol "Driver_LED:PCA9685PW"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -12.7 22.225 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "PCA9685PW"
+				(at 1.27 22.225 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_SO:TSSOP-28_4.4x9.7mm_P0.65mm"
+				(at 0.635 -24.765 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "http://www.nxp.com/docs/en/data-sheet/PCA9685.pdf"
+				(at -10.16 17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "16-channel 12-bit PWM Fm+ I2C-bus LED controller RGBA TSSOP"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "PWM LED driver I2C TSSOP"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TSSOP*4.4x9.7mm*P0.65mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PCA9685PW_0_1"
+				(rectangle
+					(start -12.7 20.32)
+					(end 12.7 -22.86)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "PCA9685PW_1_1"
+				(pin input line
+					(at -17.78 -5.08 0)
+					(length 5.08)
+					(name "A0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 -7.62 0)
+					(length 5.08)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 -10.16 0)
+					(length 5.08)
+					(name "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 -12.7 0)
+					(length 5.08)
+					(name "A3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 -15.24 0)
+					(length 5.08)
+					(name "A4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 17.78 180)
+					(length 5.08)
+					(name "LED0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 15.24 180)
+					(length 5.08)
+					(name "LED1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 12.7 180)
+					(length 5.08)
+					(name "LED2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 10.16 180)
+					(length 5.08)
+					(name "LED3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 7.62 180)
+					(length 5.08)
+					(name "LED4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 5.08 180)
+					(length 5.08)
+					(name "LED5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 2.54 180)
+					(length 5.08)
+					(name "LED6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 0 180)
+					(length 5.08)
+					(name "LED7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -27.94 90)
+					(length 5.08)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 -2.54 180)
+					(length 5.08)
+					(name "LED8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 -5.08 180)
+					(length 5.08)
+					(name "LED9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 -7.62 180)
+					(length 5.08)
+					(name "LED10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 -10.16 180)
+					(length 5.08)
+					(name "LED11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 -12.7 180)
+					(length 5.08)
+					(name "LED12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 -15.24 180)
+					(length 5.08)
+					(name "LED13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 -17.78 180)
+					(length 5.08)
+					(name "LED14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 -20.32 180)
+					(length 5.08)
+					(name "LED15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 10.16 0)
+					(length 5.08)
+					(name "~{OE}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 -17.78 0)
+					(length 5.08)
+					(name "A5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 12.7 0)
+					(length 5.08)
+					(name "EXTCLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 17.78 0)
+					(length 5.08)
+					(name "SCL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 15.24 0)
+					(length 5.08)
+					(name "SDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 25.4 270)
+					(length 5.08)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Jumper:SolderJumper_2_Open"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper_2_Open"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Solder Jumper, 2-pole, open"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "solder jumper SPST"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Open*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_0_1"
+				(polyline
+					(pts
+						(xy -0.254 1.016) (xy -0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 1.016) (xy 0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 26.924 94.996)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0512758d-d003-464d-83d0-fa9317b44ca3")
+	)
+	(junction
+		(at 38.862 94.996)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "051d4527-0fc6-44d2-b990-0ea5210d667f")
+	)
+	(junction
+		(at 33.02 94.996)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0b49540a-ddc0-47e5-a746-19186a98bb4c")
+	)
+	(junction
+		(at 59.944 182.372)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "18420fb2-9fb8-4974-9632-2a5c16a0ba90")
+	)
+	(junction
+		(at 48.006 182.372)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1a3bd15f-48bf-495b-bb3d-3e4a5a113814")
+	)
+	(junction
+		(at 170.688 58.928)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1b842889-f15b-4018-9ca5-ce1338be38b4")
+	)
+	(junction
+		(at 164.846 58.928)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "215ba551-6a3f-4149-a2c4-179954165636")
+	)
+	(junction
+		(at 42.164 156.718)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "21ed23ee-02ea-4e2f-a79e-db7a97d49898")
+	)
+	(junction
+		(at 21.082 69.342)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "22ce0bed-ad01-4f98-8dc8-5e989efe7779")
+	)
+	(junction
+		(at 54.102 161.798)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "28d5aba1-d12a-4f24-a5c5-94aeb4114217")
+	)
+	(junction
+		(at 42.164 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "376c034f-0aea-422a-be3c-0cb15a01adf3")
+	)
+	(junction
+		(at 26.924 57.404)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3a986b4e-4a10-4905-ba55-b3aefae776ea")
+	)
+	(junction
+		(at 45.212 57.404)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3b9324d8-9446-44b4-911d-180add277755")
+	)
+	(junction
+		(at 66.294 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3e9e7b72-e1c4-4597-b275-5f0232556388")
+	)
+	(junction
+		(at 33.02 57.404)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "46c10e6e-7c06-4fe3-865e-b9f4083e45d8")
+	)
+	(junction
+		(at 26.924 71.882)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4c811f0b-a8fb-48e6-aac5-c2a996bd107b")
+	)
+	(junction
+		(at 177.038 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5023e3e5-84ab-4bcd-8620-734da6dd7f4d")
+	)
+	(junction
+		(at 152.908 58.928)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "50f71d25-63c3-4160-b390-7fdde2e01ae8")
+	)
+	(junction
+		(at 59.944 164.338)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "545ebbea-98d7-4108-9a84-4920dea4ff58")
+	)
+	(junction
+		(at 21.082 94.996)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "55aecfd5-e2fd-47c3-bbb8-d9edc751479b")
+	)
+	(junction
+		(at 48.006 159.258)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5a8e3b1f-313a-4c29-93e0-3408973c2bb3")
+	)
+	(junction
+		(at 158.75 58.928)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6fb1ea62-f9ea-4191-ac6e-82af528eff48")
+	)
+	(junction
+		(at 164.846 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "78ae49eb-9918-4913-9ea8-063fe8561fa0")
+	)
+	(junction
+		(at 152.908 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "827a464e-9c76-40ed-9a60-4cd71d13af1a")
+	)
+	(junction
+		(at 45.212 94.996)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "83ca153c-9d50-45ee-92cc-a5552ad9468a")
+	)
+	(junction
+		(at 33.02 74.422)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "873cfb42-72f1-4713-b5d6-f27fffee2d57")
+	)
+	(junction
+		(at 158.75 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8ae108d9-268d-42b2-8cc5-eb87d8456318")
+	)
+	(junction
+		(at 59.944 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "911cb7a2-adf6-4583-964c-c0e04a1ed466")
+	)
+	(junction
+		(at 51.308 82.042)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "92dd3e73-de85-41ec-9847-807a2319324e")
+	)
+	(junction
+		(at 54.102 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9409bd3b-3582-496f-a4e9-bc99f5960b4a")
+	)
+	(junction
+		(at 38.862 76.962)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "979c17d5-71b0-42c1-a629-7c5ed9bc163c")
+	)
+	(junction
+		(at 54.102 182.372)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "98aab4e4-8e1c-4805-ae1f-b0c0bc8c2f62")
+	)
+	(junction
+		(at 177.038 58.928)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a10164fe-0cec-4f15-98ed-6f60b07c2750")
+	)
+	(junction
+		(at 66.294 166.878)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "abf2eac8-510a-4510-bd0f-f8a3565c4152")
+	)
+	(junction
+		(at 48.006 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ad99d171-b7b7-463d-9188-7e8dbf35c4d3")
+	)
+	(junction
+		(at 170.688 78.486)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "af944924-55c8-40c7-a56f-7dea51674dc7")
+	)
+	(junction
+		(at 183.134 83.566)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bbca0f7e-f690-4f7a-8047-221a1f63c3e6")
+	)
+	(junction
+		(at 21.082 57.404)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cd16caa0-92bb-4225-a51b-e3425b92c00d")
+	)
+	(junction
+		(at 42.164 182.372)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cffea23e-925e-43fe-b326-06bd21da2c26")
+	)
+	(junction
+		(at 158.75 73.406)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d1c9c22a-39c1-4691-84bd-dcdef07e6cf2")
+	)
+	(junction
+		(at 66.294 182.372)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d6bb5f73-d75e-429d-a67e-832e78f44cfb")
+	)
+	(junction
+		(at 170.688 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d9f464f9-f303-4552-84d4-343ec3141f74")
+	)
+	(junction
+		(at 72.39 169.418)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e472266a-089b-4225-a1c1-1eb00ea87bff")
+	)
+	(junction
+		(at 45.212 79.502)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e4a6d3ab-6684-43ed-821b-ce6a73dc8205")
+	)
+	(junction
+		(at 38.862 57.404)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ec84fc48-23d4-45c9-b44e-8a37d9368a95")
+	)
+	(junction
+		(at 152.908 70.866)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "eebbbaf1-db82-4a1a-bb3c-62eead0b8fb5")
+	)
+	(junction
+		(at 164.846 75.946)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f3b77c32-c092-42c8-b109-da0603942eec")
+	)
+	(junction
+		(at 177.038 81.026)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fe9ea272-4688-4936-9d74-8e32e7edfdd2")
+	)
+	(no_connect
+		(at 147.32 151.638)
+		(uuid "1b4df697-67e2-47ff-a28f-47a3c79b2068")
+	)
+	(no_connect
+		(at 147.32 149.098)
+		(uuid "429c0418-b22f-49e6-b2d2-741febdc3ed2")
+	)
+	(no_connect
+		(at 147.32 169.418)
+		(uuid "4e402deb-7d00-4a23-9093-dbb0f1e2a7e2")
+	)
+	(no_connect
+		(at 147.32 161.798)
+		(uuid "b978c31b-d6cc-4e19-b761-52a83ba25f22")
+	)
+	(no_connect
+		(at 147.32 154.178)
+		(uuid "ce295740-bf60-48ac-abf5-64d7408c83e0")
+	)
+	(no_connect
+		(at 147.32 171.958)
+		(uuid "cfee2a24-21c6-41fb-8cb2-7a2cd37905aa")
+	)
+	(no_connect
+		(at 147.32 156.718)
+		(uuid "efa96be5-33bd-4160-8d3f-62ae230b6e69")
+	)
+	(no_connect
+		(at 147.32 166.878)
+		(uuid "f13b62f1-9015-425d-8e0c-ecf173c488dc")
+	)
+	(no_connect
+		(at 147.32 159.258)
+		(uuid "f251f7cd-3184-4981-af21-546b47abaf20")
+	)
+	(no_connect
+		(at 147.32 164.338)
+		(uuid "fcf3c774-9166-411e-b0f0-a2b63fc8101f")
+	)
+	(wire
+		(pts
+			(xy 66.294 166.878) (xy 66.294 172.212)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "048cc5b2-b792-4751-a25f-8675aaa0c189")
+	)
+	(wire
+		(pts
+			(xy 258.064 53.086) (xy 241.3 53.086)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "061c8ed4-b0a2-4410-a728-3257ea9416b0")
+	)
+	(wire
+		(pts
+			(xy 68.072 49.022) (xy 73.914 49.022)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "075191e5-110b-4378-b8c8-659f950a665d")
+	)
+	(wire
+		(pts
+			(xy 91.694 38.862) (xy 91.694 25.908)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08495a55-2cd3-482b-a456-1fcda52bbe50")
+	)
+	(wire
+		(pts
+			(xy 148.336 96.52) (xy 152.908 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08e55728-652e-498d-88c5-77f31af0cf5b")
+	)
+	(wire
+		(pts
+			(xy 21.082 57.404) (xy 16.51 57.404)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c7fa296-13fe-484f-809e-e488ec6763b8")
+	)
+	(wire
+		(pts
+			(xy 147.32 161.798) (xy 130.556 161.798)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ea2da90-3590-469e-855f-505ce7ed838e")
+	)
+	(wire
+		(pts
+			(xy 37.592 182.372) (xy 37.592 186.436)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ee5abac-ca54-4de7-8fdf-ee8bde31ed49")
+	)
+	(wire
+		(pts
+			(xy 38.862 94.996) (xy 45.212 94.996)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f78c9a5-224f-438d-9443-79f24ca46576")
+	)
+	(wire
+		(pts
+			(xy 258.064 78.486) (xy 241.3 78.486)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f935928-f6da-477b-b196-43a9743374d2")
+	)
+	(wire
+		(pts
+			(xy 147.32 136.398) (xy 130.556 136.398)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10dcc462-6292-4380-9e18-e0542eba53d9")
+	)
+	(wire
+		(pts
+			(xy 164.846 58.928) (xy 158.75 58.928)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "111a5440-a34f-4159-a5af-bdce6b7f1ca5")
+	)
+	(wire
+		(pts
+			(xy 177.038 58.928) (xy 170.688 58.928)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "131c126f-fc85-499a-9a9d-ee979edbddf1")
+	)
+	(wire
+		(pts
+			(xy 158.75 73.406) (xy 205.74 73.406)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15eb7d51-9deb-4cfa-9788-669174e50144")
+	)
+	(wire
+		(pts
+			(xy 45.212 94.996) (xy 51.308 94.996)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "172d3826-f5d1-4ba9-b0c7-ac23d528642d")
+	)
+	(wire
+		(pts
+			(xy 223.52 93.726) (xy 223.52 98.806)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "177f6669-bf8c-4561-b26f-bd77dfd7ade6")
+	)
+	(wire
+		(pts
+			(xy 258.064 81.026) (xy 241.3 81.026)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "179298f1-6bc9-432e-9229-80b82d2cbfc2")
+	)
+	(wire
+		(pts
+			(xy 152.908 58.928) (xy 148.336 58.928)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a13aeba-4d9a-455b-8880-dfecc949f346")
+	)
+	(wire
+		(pts
+			(xy 126.238 84.582) (xy 109.474 84.582)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f8dba42-d5c8-4094-a12b-d1f8cbdd1dad")
+	)
+	(wire
+		(pts
+			(xy 164.846 75.946) (xy 164.846 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2194794f-2a26-4f2f-9191-36277a735f13")
+	)
+	(wire
+		(pts
+			(xy 59.944 164.338) (xy 59.944 172.212)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21e43235-a830-49a8-b1aa-d2dee24f8756")
+	)
+	(wire
+		(pts
+			(xy 54.102 182.372) (xy 59.944 182.372)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22976767-cb0b-437f-8ce6-e9036c5381f5")
+	)
+	(wire
+		(pts
+			(xy 148.336 56.896) (xy 148.336 58.928)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "241034c8-0553-4fb5-a05f-75d29e1459ae")
+	)
+	(wire
+		(pts
+			(xy 258.064 50.546) (xy 241.3 50.546)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "245dd00d-5ae9-40ca-82cd-d1f4c0b2d307")
+	)
+	(wire
+		(pts
+			(xy 147.32 164.338) (xy 130.556 164.338)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25013ae6-68c5-4696-8d4e-995f1dc139e4")
+	)
+	(wire
+		(pts
+			(xy 148.336 96.52) (xy 148.336 100.584)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "250a1fb9-9da5-4486-bab2-fa9a69df2450")
+	)
+	(wire
+		(pts
+			(xy 258.064 75.946) (xy 241.3 75.946)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27cbb8d6-a526-4f4d-bca2-45c66df25eee")
+	)
+	(wire
+		(pts
+			(xy 158.75 96.52) (xy 164.846 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27d076c9-c6a7-4a9a-894d-568262840c00")
+	)
+	(wire
+		(pts
+			(xy 158.75 69.088) (xy 158.75 73.406)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a8f2d2d-425b-46bc-9636-2d952d0d47dd")
+	)
+	(wire
+		(pts
+			(xy 42.164 154.94) (xy 42.164 156.718)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c8f1375-0987-4e01-9c75-72d34b492679")
+	)
+	(wire
+		(pts
+			(xy 54.102 154.94) (xy 54.102 161.798)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2cf5bfe6-ae40-4984-bd85-0f2ca31a72d2")
+	)
+	(wire
+		(pts
+			(xy 147.32 138.938) (xy 130.556 138.938)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d5ed9f5-c371-45d2-8a24-edab9185bb97")
+	)
+	(wire
+		(pts
+			(xy 126.238 61.722) (xy 109.474 61.722)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d8e9b59-472b-4221-bcd3-4ca3e38565b5")
+	)
+	(wire
+		(pts
+			(xy 26.924 71.882) (xy 26.924 84.836)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2fe8d29f-7efe-4b40-8536-b4573cde0611")
+	)
+	(wire
+		(pts
+			(xy 59.944 182.372) (xy 66.294 182.372)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "330f5643-b058-4e76-b6d9-0c5004757d7f")
+	)
+	(wire
+		(pts
+			(xy 147.32 159.258) (xy 130.556 159.258)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33745565-92d4-4082-a419-7cc6d2a4e15d")
+	)
+	(wire
+		(pts
+			(xy 147.32 149.098) (xy 130.556 149.098)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33bf9c5c-b198-4de2-a231-3b9fffe854eb")
+	)
+	(wire
+		(pts
+			(xy 45.212 57.404) (xy 51.308 57.404)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33c7775e-0295-4459-85d6-2fe50f16f036")
+	)
+	(wire
+		(pts
+			(xy 147.32 166.878) (xy 130.556 166.878)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "353e13d4-f60b-4841-9f3b-70aa428105a0")
+	)
+	(wire
+		(pts
+			(xy 42.164 144.78) (xy 37.592 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35a19a12-195d-4e45-b321-e9f731aedf6a")
+	)
+	(wire
+		(pts
+			(xy 126.238 82.042) (xy 109.474 82.042)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "365715b8-0988-46cc-9c10-c952a715680a")
+	)
+	(wire
+		(pts
+			(xy 38.862 76.962) (xy 73.914 76.962)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d1bbb5b-e554-4bb5-b83d-a5bcac83bbb0")
+	)
+	(wire
+		(pts
+			(xy 45.212 67.564) (xy 45.212 79.502)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3eaaf7ad-2176-4f5d-9f8a-8424b5191059")
+	)
+	(wire
+		(pts
+			(xy 152.908 70.866) (xy 152.908 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f06b6f5-419f-47c4-96b1-507db6b40437")
+	)
+	(wire
+		(pts
+			(xy 66.294 166.878) (xy 94.996 166.878)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f147776-b88b-4867-99d4-e9d9c7bf9918")
+	)
+	(wire
+		(pts
+			(xy 21.082 94.996) (xy 26.924 94.996)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41b37933-5e73-4fc6-92ae-b222a212050c")
+	)
+	(wire
+		(pts
+			(xy 66.294 144.78) (xy 72.39 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4515d38f-7c11-4ae9-986a-6eb4c4a835f0")
+	)
+	(wire
+		(pts
+			(xy 170.688 58.928) (xy 164.846 58.928)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46663529-9b24-4a6f-bf65-fb7b2c3da57d")
+	)
+	(wire
+		(pts
+			(xy 126.238 54.102) (xy 109.474 54.102)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48d1a082-1a92-42c5-ab79-a082a6dd140f")
+	)
+	(wire
+		(pts
+			(xy 147.32 169.418) (xy 130.556 169.418)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ce73c73-b66e-4e3e-9ef5-1597521f39e1")
+	)
+	(wire
+		(pts
+			(xy 112.776 179.578) (xy 112.776 184.658)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4de2978c-a5b6-4154-8364-791127b89089")
+	)
+	(wire
+		(pts
+			(xy 126.238 76.962) (xy 109.474 76.962)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4eb5b41c-db9f-4fe0-a22a-dd028e4f8f7f")
+	)
+	(wire
+		(pts
+			(xy 223.52 40.386) (xy 223.52 27.432)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50c47669-ee8a-48b1-a17d-dd857544a5a5")
+	)
+	(wire
+		(pts
+			(xy 126.238 59.182) (xy 109.474 59.182)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "512acb3e-c47a-40a6-955a-a310adfb3407")
+	)
+	(wire
+		(pts
+			(xy 68.072 54.102) (xy 73.914 54.102)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51c6400f-795b-411c-a6dd-96df97b2cffd")
+	)
+	(wire
+		(pts
+			(xy 66.294 144.78) (xy 59.944 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52fea05b-9a2c-4c69-9097-b501102fd735")
+	)
+	(wire
+		(pts
+			(xy 205.74 83.566) (xy 183.134 83.566)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55276291-9277-4aea-9b0b-46c17b89d9be")
+	)
+	(wire
+		(pts
+			(xy 93.98 113.284) (xy 112.776 113.284)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "558c0599-b4b7-44c6-863b-239fade5f6cd")
+	)
+	(wire
+		(pts
+			(xy 147.32 154.178) (xy 130.556 154.178)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59e3ea96-5ce6-476f-9c00-5a6889435671")
+	)
+	(wire
+		(pts
+			(xy 158.75 73.406) (xy 158.75 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ac9488a-2c13-4de5-b7f0-4abbacc2d00a")
+	)
+	(wire
+		(pts
+			(xy 177.038 96.52) (xy 183.134 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b7a0ed9-93b9-4d7f-838e-9287916cf010")
+	)
+	(wire
+		(pts
+			(xy 89.154 138.938) (xy 94.996 138.938)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c004427-0e9e-4575-9b34-63ea842b08df")
+	)
+	(wire
+		(pts
+			(xy 16.51 94.996) (xy 16.51 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e046e25-dc11-4eec-b134-0c1abf150c1e")
+	)
+	(wire
+		(pts
+			(xy 258.064 65.786) (xy 241.3 65.786)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ff855e4-cfb0-4fc7-9dbe-daf718cac80d")
+	)
+	(wire
+		(pts
+			(xy 54.102 161.798) (xy 54.102 172.212)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60479dac-d997-47eb-a16f-fd1e1fb167ae")
+	)
+	(wire
+		(pts
+			(xy 126.238 64.262) (xy 109.474 64.262)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "611fdfb6-5250-4199-bf54-374e973e2bad")
+	)
+	(wire
+		(pts
+			(xy 204.724 27.432) (xy 223.52 27.432)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "613775ef-59e5-4961-8d8f-404042dd164c")
+	)
+	(wire
+		(pts
+			(xy 164.846 69.088) (xy 164.846 75.946)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "653d12bd-80bd-4160-93eb-481945e626d6")
+	)
+	(wire
+		(pts
+			(xy 170.688 69.088) (xy 170.688 78.486)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67f321f9-de85-4a87-a590-1c378a8e6f37")
+	)
+	(wire
+		(pts
+			(xy 258.064 48.006) (xy 241.3 48.006)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "683853b5-c2a1-44b3-be2d-201d3a78cfec")
+	)
+	(wire
+		(pts
+			(xy 258.064 86.106) (xy 241.3 86.106)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69f8acd1-cb83-4fe0-99dc-897648d6264f")
+	)
+	(wire
+		(pts
+			(xy 73.914 82.042) (xy 51.308 82.042)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a1ad763-c5e9-4dfe-9569-d6640b84672b")
+	)
+	(wire
+		(pts
+			(xy 48.006 154.94) (xy 48.006 159.258)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6add8b73-14df-46f8-8d09-b96431fe2d3e")
+	)
+	(wire
+		(pts
+			(xy 38.862 57.404) (xy 33.02 57.404)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b417bf1-0a68-46a3-9e1d-63fa82809a44")
+	)
+	(wire
+		(pts
+			(xy 183.134 69.088) (xy 183.134 83.566)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c91e8dd-fc85-4f6f-97be-ac3093075c42")
+	)
+	(wire
+		(pts
+			(xy 126.238 56.642) (xy 109.474 56.642)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "724cfa96-90ca-4ba0-af0f-28b9661b46e7")
+	)
+	(wire
+		(pts
+			(xy 59.944 164.338) (xy 94.996 164.338)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72b1b2d4-a521-4305-befb-9da1ab2c622e")
+	)
+	(wire
+		(pts
+			(xy 126.238 49.022) (xy 109.474 49.022)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "736b2fc6-dff8-4b36-b1f3-cede90b30152")
+	)
+	(wire
+		(pts
+			(xy 54.102 161.798) (xy 94.996 161.798)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "737a910c-7015-4726-b964-b7d633b697ac")
+	)
+	(wire
+		(pts
+			(xy 91.694 92.202) (xy 91.694 97.282)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74c11cea-72a2-48fd-be05-8c38b9be7774")
+	)
+	(wire
+		(pts
+			(xy 94.996 156.718) (xy 42.164 156.718)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74e399bc-7449-49e8-9800-48e93882868c")
+	)
+	(wire
+		(pts
+			(xy 16.51 55.372) (xy 16.51 57.404)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "750fb07e-1b21-4e5f-b708-c2903a05024a")
+	)
+	(wire
+		(pts
+			(xy 170.688 96.52) (xy 177.038 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75807d6d-6349-4d19-b6de-6753b2d62468")
+	)
+	(wire
+		(pts
+			(xy 26.924 57.404) (xy 21.082 57.404)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77174ca9-2293-40d2-9958-8d52ed5ac460")
+	)
+	(wire
+		(pts
+			(xy 21.082 67.564) (xy 21.082 69.342)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ad0a007-7149-47a0-8d82-dc0d6716c111")
+	)
+	(wire
+		(pts
+			(xy 164.846 96.52) (xy 170.688 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d4f4461-8cf6-43b9-9b92-a75fb9dafdc1")
+	)
+	(wire
+		(pts
+			(xy 177.038 69.088) (xy 177.038 81.026)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e851bb6-cebc-46c2-a30d-ae66a55ff970")
+	)
+	(wire
+		(pts
+			(xy 48.006 159.258) (xy 48.006 172.212)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "821d1c87-21b7-4085-be88-6e04b81fcfab")
+	)
+	(wire
+		(pts
+			(xy 68.072 46.482) (xy 73.914 46.482)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83ed04f4-d7a6-4fd4-be42-22254e76c9d2")
+	)
+	(wire
+		(pts
+			(xy 16.51 94.996) (xy 21.082 94.996)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "851a284b-a894-468a-8168-10d9dceb737b")
+	)
+	(wire
+		(pts
+			(xy 183.134 83.566) (xy 183.134 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8605ecb3-061a-4d94-8981-afbf45c25cf3")
+	)
+	(wire
+		(pts
+			(xy 59.944 144.78) (xy 54.102 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88cbb3b8-25c3-40f6-80ca-3d073218672c")
+	)
+	(wire
+		(pts
+			(xy 26.924 94.996) (xy 33.02 94.996)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89e280db-f2e1-4c90-b733-2288cef0d7b9")
+	)
+	(wire
+		(pts
+			(xy 147.32 151.638) (xy 130.556 151.638)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ccbe9b9-4138-4de5-8331-4b5678cbe8ff")
+	)
+	(wire
+		(pts
+			(xy 33.02 94.996) (xy 38.862 94.996)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8cf8cc71-ba86-48a7-b900-a24f8dd407be")
+	)
+	(wire
+		(pts
+			(xy 126.238 74.422) (xy 109.474 74.422)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ede9ea1-ebf5-450a-8742-ba323ac17353")
+	)
+	(wire
+		(pts
+			(xy 73.914 69.342) (xy 21.082 69.342)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9191f46e-6d61-45e4-a629-edae56c3c48d")
+	)
+	(wire
+		(pts
+			(xy 42.164 156.718) (xy 42.164 172.212)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92dfbe35-579b-47ca-8a03-de933d8c6afe")
+	)
+	(wire
+		(pts
+			(xy 170.688 78.486) (xy 205.74 78.486)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95fe8e15-7dd1-4950-9fc0-7b5901b249a6")
+	)
+	(wire
+		(pts
+			(xy 37.592 142.748) (xy 37.592 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "972e785c-5b88-420a-aaa1-b91b96b13a2a")
+	)
+	(wire
+		(pts
+			(xy 66.294 182.372) (xy 72.39 182.372)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9804d9e5-f02c-4ed3-b625-46e550ae2419")
+	)
+	(wire
+		(pts
+			(xy 147.32 144.018) (xy 130.556 144.018)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b2e12ec-cebd-415f-b9e6-1a6fe34fb38a")
+	)
+	(wire
+		(pts
+			(xy 33.02 74.422) (xy 33.02 84.836)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a69b3b4c-62fd-452b-a6b1-98156aafcc89")
+	)
+	(wire
+		(pts
+			(xy 38.862 67.564) (xy 38.862 76.962)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a90ea58c-3a8f-472c-9c53-3b07f1db21bf")
+	)
+	(wire
+		(pts
+			(xy 147.32 156.718) (xy 130.556 156.718)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab64e9f7-3ac4-4b0d-afde-4fe62b04773a")
+	)
+	(wire
+		(pts
+			(xy 158.75 58.928) (xy 152.908 58.928)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abd79a20-3d78-4bdf-866b-4fa09c40f255")
+	)
+	(wire
+		(pts
+			(xy 72.39 169.418) (xy 72.39 172.212)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac0acfb0-e34c-4fed-9e40-000b7e4a1a25")
+	)
+	(wire
+		(pts
+			(xy 89.154 133.858) (xy 94.996 133.858)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afd5f1e5-70ac-414e-b6d0-6bf88b0cda71")
+	)
+	(wire
+		(pts
+			(xy 21.082 69.342) (xy 21.082 84.836)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afe48601-00bd-4cdb-be2c-0424a1d3b7b8")
+	)
+	(wire
+		(pts
+			(xy 258.064 73.406) (xy 241.3 73.406)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0008682-35a9-44d9-a829-3e055036df91")
+	)
+	(wire
+		(pts
+			(xy 33.02 74.422) (xy 73.914 74.422)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1693880-6c37-415b-80ee-3cb4aa8f8dd7")
+	)
+	(wire
+		(pts
+			(xy 37.592 182.372) (xy 42.164 182.372)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b19ce6aa-f150-42e4-b6c7-82b6809ed621")
+	)
+	(wire
+		(pts
+			(xy 152.908 69.088) (xy 152.908 70.866)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b24bed7b-10de-4040-a1c2-3bf6eeb78315")
+	)
+	(wire
+		(pts
+			(xy 42.164 182.372) (xy 48.006 182.372)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7598075-cb25-4f4a-acb0-27dfef4d53ea")
+	)
+	(wire
+		(pts
+			(xy 45.212 79.502) (xy 73.914 79.502)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7af63e7-6096-46b3-bb1e-57fa7d08b063")
+	)
+	(wire
+		(pts
+			(xy 258.064 68.326) (xy 241.3 68.326)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b846acd2-bb33-4781-a270-5be174883eb0")
+	)
+	(wire
+		(pts
+			(xy 66.294 154.94) (xy 66.294 166.878)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b971661c-28ec-4634-832d-58850701c272")
+	)
+	(wire
+		(pts
+			(xy 199.898 53.086) (xy 205.74 53.086)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba885b0f-d1a8-436a-8387-5661cc03d6ca")
+	)
+	(wire
+		(pts
+			(xy 94.996 169.418) (xy 72.39 169.418)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "beab2215-fae4-484c-aa0f-286ec5f2f8c2")
+	)
+	(wire
+		(pts
+			(xy 59.944 154.94) (xy 59.944 164.338)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf734904-5802-4338-8e1c-085685e011c2")
+	)
+	(wire
+		(pts
+			(xy 54.102 144.78) (xy 48.006 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf82527a-febd-4852-806e-41a2759be774")
+	)
+	(wire
+		(pts
+			(xy 170.688 78.486) (xy 170.688 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c083a189-e6ae-48ae-890d-d13197a94853")
+	)
+	(wire
+		(pts
+			(xy 258.064 63.246) (xy 241.3 63.246)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0e643f0-494f-454f-9f23-cb7c209408ee")
+	)
+	(wire
+		(pts
+			(xy 68.072 51.562) (xy 73.914 51.562)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c173f75e-b0e8-45ad-9ffd-a7b06004c83f")
+	)
+	(wire
+		(pts
+			(xy 45.212 79.502) (xy 45.212 84.836)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c398cc66-5405-493b-9a2c-738db43fbb1f")
+	)
+	(wire
+		(pts
+			(xy 199.898 50.546) (xy 205.74 50.546)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c59e9378-ac97-4942-9998-28d52e9cdff9")
+	)
+	(wire
+		(pts
+			(xy 126.238 69.342) (xy 109.474 69.342)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c994d4fd-927b-4a85-80b9-08d9e0740e5b")
+	)
+	(wire
+		(pts
+			(xy 205.74 70.866) (xy 152.908 70.866)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca20f38e-1041-4039-b294-b65256ba3ced")
+	)
+	(wire
+		(pts
+			(xy 147.32 141.478) (xy 130.556 141.478)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca727304-3bbc-4ec1-a3e0-abf62d244af4")
+	)
+	(wire
+		(pts
+			(xy 164.846 75.946) (xy 205.74 75.946)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc92a302-faaa-4278-a5d8-c065f38488c7")
+	)
+	(wire
+		(pts
+			(xy 147.32 146.558) (xy 130.556 146.558)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd64b372-ec88-4574-8cda-bedec0c77ed3")
+	)
+	(wire
+		(pts
+			(xy 199.898 55.626) (xy 205.74 55.626)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd819315-eac9-4dfb-a414-82d08db10dc7")
+	)
+	(wire
+		(pts
+			(xy 72.898 25.908) (xy 91.694 25.908)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce58d494-0482-43f4-ba80-35055734bc87")
+	)
+	(wire
+		(pts
+			(xy 48.006 144.78) (xy 42.164 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf3879ee-01c9-431b-8437-b648e2cd9cf6")
+	)
+	(wire
+		(pts
+			(xy 72.39 154.94) (xy 72.39 169.418)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfb3a1d4-3b59-44dc-83d5-df3d05af67f3")
+	)
+	(wire
+		(pts
+			(xy 126.238 51.562) (xy 109.474 51.562)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1d1a589-0d3d-435c-b086-9187fe915cba")
+	)
+	(wire
+		(pts
+			(xy 45.212 57.404) (xy 38.862 57.404)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2956da1-c0fa-4ecb-88ca-5c38489ac05d")
+	)
+	(wire
+		(pts
+			(xy 152.908 96.52) (xy 158.75 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d39881b5-9acb-4a78-a9c9-0dab93fd2232")
+	)
+	(wire
+		(pts
+			(xy 26.924 71.882) (xy 73.914 71.882)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3d6711a-6755-4cec-bdb5-be96e630c8c8")
+	)
+	(wire
+		(pts
+			(xy 51.308 82.042) (xy 51.308 84.836)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4d339b9-be2c-4437-9fe6-e785903d41f1")
+	)
+	(wire
+		(pts
+			(xy 33.02 57.404) (xy 26.924 57.404)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7a3e407-a0a6-493b-b849-f91e27041db8")
+	)
+	(wire
+		(pts
+			(xy 126.238 79.502) (xy 109.474 79.502)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7ecf41e-991f-44ef-93a2-5742d6292526")
+	)
+	(wire
+		(pts
+			(xy 33.02 67.564) (xy 33.02 74.422)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e043f424-047d-4b94-b3cf-5d4812990a29")
+	)
+	(wire
+		(pts
+			(xy 89.154 136.398) (xy 94.996 136.398)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e14ca967-4513-4312-9ede-d98f3823f09a")
+	)
+	(wire
+		(pts
+			(xy 177.038 81.026) (xy 205.74 81.026)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2c2dead-f820-4715-81e0-7ced9d150acd")
+	)
+	(wire
+		(pts
+			(xy 258.064 70.866) (xy 241.3 70.866)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2d2df3a-0bb4-4262-bce3-43176bab83b1")
+	)
+	(wire
+		(pts
+			(xy 258.064 55.626) (xy 241.3 55.626)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6d0f3c0-70c1-4991-8c05-b42af080a117")
+	)
+	(wire
+		(pts
+			(xy 147.32 171.958) (xy 130.556 171.958)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e90d7f83-d6ac-4798-99cf-a8b957b3ee25")
+	)
+	(wire
+		(pts
+			(xy 112.776 126.238) (xy 112.776 113.284)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec8efdd2-802a-48fe-82c7-44bd1bc69bb6")
+	)
+	(wire
+		(pts
+			(xy 126.238 66.802) (xy 109.474 66.802)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec90a7e7-ea6c-4a51-a66a-fc3442ff8294")
+	)
+	(wire
+		(pts
+			(xy 48.006 159.258) (xy 94.996 159.258)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecd6f181-292f-4e39-933b-d3aee866d4df")
+	)
+	(wire
+		(pts
+			(xy 177.038 58.928) (xy 183.134 58.928)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ece63cfa-4e8e-4a9f-ad70-bc1a50253f10")
+	)
+	(wire
+		(pts
+			(xy 258.064 58.166) (xy 241.3 58.166)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee63b5b5-d910-410c-b262-ffe9f0f9b846")
+	)
+	(wire
+		(pts
+			(xy 199.898 48.006) (xy 205.74 48.006)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef42a88d-f34b-4f4a-a337-0649b791f21d")
+	)
+	(wire
+		(pts
+			(xy 89.154 141.478) (xy 94.996 141.478)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef6d3949-b76f-4f09-b618-1b5e54c9dd32")
+	)
+	(wire
+		(pts
+			(xy 126.238 46.482) (xy 109.474 46.482)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1e48e21-6109-4407-82ab-a0e77aa85e35")
+	)
+	(wire
+		(pts
+			(xy 126.238 71.882) (xy 109.474 71.882)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3383a6a-3c8c-40f8-bbd9-ac7ed4385eb9")
+	)
+	(wire
+		(pts
+			(xy 38.862 76.962) (xy 38.862 84.836)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f360ed5c-45f1-4ca8-8620-f3538a1970ab")
+	)
+	(wire
+		(pts
+			(xy 26.924 67.564) (xy 26.924 71.882)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4715665-87cf-4e4a-808d-04bf7dda71e5")
+	)
+	(wire
+		(pts
+			(xy 177.038 81.026) (xy 177.038 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6b456e8-cbaa-44ef-9f12-4d259084c957")
+	)
+	(wire
+		(pts
+			(xy 258.064 60.706) (xy 241.3 60.706)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8056ca5-a343-463e-9767-5825e6736bde")
+	)
+	(wire
+		(pts
+			(xy 258.064 83.566) (xy 241.3 83.566)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8b825b5-667b-45ee-a743-b06f0202c959")
+	)
+	(wire
+		(pts
+			(xy 147.32 133.858) (xy 130.556 133.858)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc492418-46d1-495a-9499-e3f03ba90e08")
+	)
+	(wire
+		(pts
+			(xy 48.006 182.372) (xy 54.102 182.372)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd57871c-8e48-439c-8829-7b546db60c00")
+	)
+	(wire
+		(pts
+			(xy 51.308 67.564) (xy 51.308 82.042)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fddbe354-deb5-4f2b-824e-a8eac56e1b33")
+	)
+	(global_label "COIL_4_RPWM"
+		(shape input)
+		(at 126.238 61.722 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "02ca0866-cb13-4c27-a469-756dadaa6a22")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.0441 61.722 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_10_RPWM"
+		(shape input)
+		(at 258.064 53.086 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "098b5f6c-18a5-4ae2-9986-8a1990995497")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 275.0796 53.086 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_18_RPWM"
+		(shape input)
+		(at 147.32 138.938 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "19a94185-5c4a-4597-8a35-88ef8f0c80cf")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 164.3356 138.938 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_14_RPWM"
+		(shape input)
+		(at 258.064 73.406 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1a4a6723-c570-4db0-a13e-9344d537ac70")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 275.0796 73.406 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "PWM_EN1"
+		(shape input)
+		(at 68.072 54.102 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1b16fc61-138f-40da-b487-bb5b29b7437e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 56.2574 54.102 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COIL_17_LPWM"
+		(shape input)
+		(at 147.32 136.398 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1d868eff-b818-44a2-b987-3be82898ab80")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 164.0937 136.398 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SCL3"
+		(shape input)
+		(at 89.154 133.858 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "215a18e4-a198-44b3-8e66-baf9f07ac567")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 81.4517 133.858 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COIL_3_RPWM"
+		(shape input)
+		(at 126.238 56.642 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "22b9d65c-8d31-4c18-add2-1979beb04b4a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.0441 56.642 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_19_LPWM"
+		(shape input)
+		(at 147.32 146.558 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "23d2d65a-bdb5-48f1-8db9-fc3431c90ecd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 164.0937 146.558 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_7_LPWM"
+		(shape input)
+		(at 126.238 79.502 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "251fff24-2508-43b8-9902-a4ab958adb23")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 141.8022 79.502 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_4_LPWM"
+		(shape input)
+		(at 126.238 64.262 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2cdc3fd7-a2a8-4e14-8119-68049a641de9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 141.8022 64.262 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_11_RPWM"
+		(shape input)
+		(at 258.064 58.166 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3315bc75-b74c-45da-abdc-3573c4472cbf")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 275.0796 58.166 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 112.776 184.658 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "35874916-a731-4b26-9b31-58de6bf67b14")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 112.776 191.5137 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COIL_12_LPWM"
+		(shape input)
+		(at 258.064 65.786 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "37354e84-ea15-432f-b1ad-85a1d6786f59")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 274.8377 65.786 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SDA3"
+		(shape input)
+		(at 199.898 50.546 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "38b73965-4998-4b9e-b432-299471145528")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 192.1352 50.546 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+3V3"
+		(shape input)
+		(at 16.51 55.372 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4440025f-a16e-4a7e-b11c-17d25382e85a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 16.51 47.3068 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_1_LPWM"
+		(shape input)
+		(at 126.238 49.022 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4b188fd3-4c89-4461-a233-46744e9ca4ed")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 141.8022 49.022 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_2_RPWM"
+		(shape input)
+		(at 126.238 51.562 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4b41fa96-bf14-4773-8c3a-b43f093e6ba9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.0441 51.562 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 37.592 186.436 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4f0ab9b6-2133-43b4-b1d8-f7bb05b6c574")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 37.592 193.2917 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COIL_6_LPWM"
+		(shape input)
+		(at 126.238 74.422 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "54068e59-8fcd-48ed-95c6-ec78436670ae")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 141.8022 74.422 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_12_RPWM"
+		(shape input)
+		(at 258.064 63.246 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "547f2969-3406-4929-815c-5b14aa26daaa")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 275.0796 63.246 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_16_LPWM"
+		(shape input)
+		(at 258.064 86.106 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "56fb073a-fc47-4f54-a023-2ceeb2abfa23")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 274.8377 86.106 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_15_RPWM"
+		(shape input)
+		(at 258.064 78.486 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "594327ee-d5f3-47cb-aa66-f52022bb12a1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 275.0796 78.486 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_9_LPWM"
+		(shape input)
+		(at 258.064 50.546 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5a3dec17-034f-41a4-81ab-9d63a00c8a52")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 273.6282 50.546 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_13_RPWM"
+		(shape input)
+		(at 258.064 68.326 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "60bf57fe-01df-43b4-a16b-e3ec834d1912")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 275.0796 68.326 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_5_RPWM"
+		(shape input)
+		(at 126.238 66.802 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "68700426-45cf-419b-889a-adc903de27b1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.0441 66.802 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 16.51 99.06 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "68e8d46e-8f38-4c88-b28f-2b9bfb7292b5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 16.51 105.9157 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+3V3"
+		(shape input)
+		(at 148.336 56.896 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6b69e0a5-7d09-4b11-a460-e7a51bb41e37")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 148.336 48.8308 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 223.52 98.806 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "74882803-79b9-4afd-8b7d-c193d50ebbcb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 223.52 105.6617 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "EXT_CLK_PWM1"
+		(shape input)
+		(at 199.898 53.086 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8258dccf-2f69-4a93-b63d-6692db3930c1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 182.7011 53.086 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "EXT_CLK_PWM1"
+		(shape input)
+		(at 89.154 138.938 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8325fe35-8450-499f-a0c5-7da468ce8223")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 71.9571 138.938 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COIL_19_RPWM"
+		(shape input)
+		(at 147.32 144.018 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "85d57753-c929-4964-9b60-05436499dfc8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 164.3356 144.018 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_7_RPWM"
+		(shape input)
+		(at 126.238 76.962 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "88a8ce9f-9d03-4162-a85f-9693e4de98a7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.0441 76.962 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_17_RPWM"
+		(shape input)
+		(at 147.32 133.858 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "911fe3c6-a1ca-4fa1-b719-24afa829afc7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 164.3356 133.858 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_10_LPWM"
+		(shape input)
+		(at 258.064 55.626 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "91b5ca15-8adb-46c7-bbac-b65281377fef")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 274.8377 55.626 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SDA3"
+		(shape input)
+		(at 89.154 136.398 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "920cd393-0b0d-4b7b-a41d-7edfe4b4cb9e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 81.3912 136.398 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COIL_8_LPWM"
+		(shape input)
+		(at 126.238 84.582 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "961d2bd2-7941-469e-9f66-c22d5c594ec6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 141.8022 84.582 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_13_LPWM"
+		(shape input)
+		(at 258.064 70.866 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "98787ce0-a7db-47d7-8d47-b877d053b149")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 274.8377 70.866 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 148.336 100.584 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9f0d078e-7109-4221-b92c-2627c6bdf6a7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 148.336 107.4397 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+3V3"
+		(shape input)
+		(at 72.898 25.908 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a4cddb23-9cba-4cd0-8296-7f343f6f4705")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 64.8328 25.908 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 91.694 97.282 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a52ff091-297d-4adb-a916-748232b988c4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 91.694 104.1377 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+3V3"
+		(shape input)
+		(at 204.724 27.432 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ad5c9b3a-b191-4cfa-8557-ec9986b76de0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 196.6588 27.432 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "PWM_EN1"
+		(shape input)
+		(at 89.154 141.478 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ae22f06c-10af-4746-817e-2fa23f590bb6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 77.3394 141.478 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SCL3"
+		(shape input)
+		(at 68.072 46.482 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b65ee46a-4c54-4ced-93c3-9e2d01293b1e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 60.3697 46.482 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COIL_1_RPWM"
+		(shape input)
+		(at 126.238 46.482 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b68714b9-9cb0-441e-a1aa-ed08c251c103")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.0441 46.482 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_14_LPWM"
+		(shape input)
+		(at 258.064 75.946 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bbdaa711-140d-4576-a79b-935e22f464c5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 274.8377 75.946 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_11_LPWM"
+		(shape input)
+		(at 258.064 60.706 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c3fd57aa-0b1a-4651-8021-167e3641d0da")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 274.8377 60.706 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+3V3"
+		(shape input)
+		(at 93.98 113.284 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c70fb3e4-cdf7-4e3c-8991-04deb73e9814")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 85.9148 113.284 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+3V3"
+		(shape input)
+		(at 37.592 142.748 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ca04ecd1-c07b-49ce-9e42-593d80986596")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 37.592 134.6828 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_9_RPWM"
+		(shape input)
+		(at 258.064 48.006 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cae4d378-40d0-4151-aaaa-86b59b32b75d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 273.8701 48.006 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_6_RPWM"
+		(shape input)
+		(at 126.238 71.882 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d544f75e-d4b3-4ce7-9c52-585f207fe96b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.0441 71.882 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SDA3"
+		(shape input)
+		(at 68.072 49.022 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "df6e52a8-114c-460a-8085-f9e5c321dd88")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 60.3092 49.022 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "PWM_EN1"
+		(shape input)
+		(at 199.898 55.626 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e29eef7e-498a-4315-85ee-56228bb8b230")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 188.0834 55.626 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COIL_16_RPWM"
+		(shape input)
+		(at 258.064 83.566 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e4bf67ca-1266-48a0-999b-51c31addf5c3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 275.0796 83.566 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "EXT_CLK_PWM1"
+		(shape input)
+		(at 68.072 51.562 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "efa9670b-64de-4c9f-8634-e9572e9d4890")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 50.8751 51.562 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COIL_5_LPWM"
+		(shape input)
+		(at 126.238 69.342 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f12493e0-afe1-4f91-9d34-6304fcdc696a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 141.8022 69.342 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_8_RPWM"
+		(shape input)
+		(at 126.238 82.042 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f32360a6-b3f5-4ff9-9276-26af11ad931a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 142.0441 82.042 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_2_LPWM"
+		(shape input)
+		(at 126.238 54.102 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f3568f0a-9cab-4381-9691-3752defe9618")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 141.8022 54.102 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_15_LPWM"
+		(shape input)
+		(at 258.064 81.026 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f5e504df-a73a-486f-851d-9d05f40e7041")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 274.8377 81.026 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SCL3"
+		(shape input)
+		(at 199.898 48.006 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f7aa6c02-fe23-4554-9244-8636abc82cc8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 192.1957 48.006 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "COIL_18_LPWM"
+		(shape input)
+		(at 147.32 141.478 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f9c7d5f6-5da7-4aa2-8191-1745883d94bf")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 164.0937 141.478 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "COIL_3_LPWM"
+		(shape input)
+		(at 126.238 59.182 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fefbc79b-340f-4d16-b9ce-4e192e5bd6b3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 141.8022 59.182 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 158.75 64.008 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "038b9809-3a29-43eb-a668-5ab5a0d664b9")
+		(property "Reference" "JP16"
+			(at 156.718 61.976 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "I2C_JP"
+			(at 160.782 61.214 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 158.75 64.008 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 166.37 64.008 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 163.83 64.008 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "329ddd9e-4648-4a7a-b202-20f6f51e70c4")
+		)
+		(pin "2"
+			(uuid "80a1f2ec-91e7-4980-9244-5dc63c3182df")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "JP16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 66.294 149.86 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "159f550b-9636-40f2-9252-34972a557814")
+		(property "Reference" "JP34"
+			(at 64.262 147.828 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "I2C_JP"
+			(at 68.326 147.066 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 66.294 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.914 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 71.374 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "152c8505-b5a1-4948-a646-c5f35a31fc57")
+		)
+		(pin "2"
+			(uuid "449b2a03-19b8-45b0-a42d-4fa6c4154756")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "JP34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 152.908 91.44 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "23558a99-ede8-40d3-aa0a-df86d573b89c")
+		(property "Reference" "JP15"
+			(at 150.876 89.662 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "I2C_JP"
+			(at 154.94 88.646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 152.908 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.528 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 157.988 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2a659844-749e-4f51-be70-c5ac1cdc1013")
+		)
+		(pin "2"
+			(uuid "44eae336-1942-4ef8-abf8-9f634655840a")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "JP15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 42.164 177.292 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "23c55ab6-dce9-4576-9ab4-766f808e6019")
+		(property "Reference" "JP27"
+			(at 40.132 175.514 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "I2C_JP"
+			(at 44.196 174.498 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 42.164 177.292 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 49.784 177.292 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 47.244 177.292 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7dc7a33b-da67-412d-ab82-1973d4a8cef2")
+		)
+		(pin "2"
+			(uuid "1d77cd7e-3985-47d1-9777-d728fe16a90b")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "JP27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 33.02 89.916 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2c2a2382-770d-4a47-830b-c92aa1122e2d")
+		(property "Reference" "JP7"
+			(at 30.988 88.138 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "I2C_JP"
+			(at 35.052 87.122 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 33.02 89.916 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 89.916 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 38.1 89.916 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "74bab0c0-097a-4cb8-9871-2ec26471da15")
+		)
+		(pin "2"
+			(uuid "a4837438-0457-45cc-bc5c-6a3f97819ef8")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "JP7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 59.944 149.86 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2ffa3269-c9f9-4aba-9671-2603f9d7a042")
+		(property "Reference" "JP32"
+			(at 57.912 147.828 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "I2C_JP"
+			(at 61.976 147.066 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 59.944 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 67.564 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 65.024 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "db6b4e3b-74dc-4e86-bd7f-4b18f850a1ac")
+		)
+		(pin "2"
+			(uuid "133bbab8-9565-45bb-b4dd-8c578d21b6e4")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "JP32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 164.846 91.44 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "313aee2f-3794-4360-9ef3-6ec26ea4e18a")
+		(property "Reference" "JP19"
+			(at 162.814 89.662 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "I2C_JP"
+			(at 166.878 88.646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 164.846 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 172.466 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 169.926 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2039b843-3e01-4847-8e1f-0318b7288ae3")
+		)
+		(pin "2"
+			(uuid "f3a06162-e814-4dc0-aa1a-bddf496d996c")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "JP19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 48.006 149.86 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "32c92d87-64f0-4eb5-b3c3-2cf62640b9a6")
+		(property "Reference" "JP28"
+			(at 45.974 147.828 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "I2C_JP"
+			(at 50.038 147.066 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 48.006 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.626 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 53.086 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c4065a55-153a-44ba-a8f3-26a1cf6f2419")
+		)
+		(pin "2"
+			(uuid "3b1ab8bd-646b-48a7-8361-78ddf68e8fe3")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "JP28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 54.102 177.292 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4602056a-1cf7-41c3-9ef4-6216be55fbe0")
+		(property "Reference" "JP31"
+			(at 52.07 175.514 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "I2C_JP"
+			(at 56.134 174.498 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 54.102 177.292 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 61.722 177.292 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 59.182 177.292 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4a8dec79-9129-4f46-8ee0-13e4251e228d")
+		)
+		(pin "2"
+			(uuid "8ae9ec42-333d-4f0c-b05b-7e9c038b5a94")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "JP31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 38.862 89.916 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "46d04f49-9728-4b7a-b350-fe902ae8f330")
+		(property "Reference" "JP9"
+			(at 37.084 88.138 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "I2C_JP"
+			(at 40.894 87.122 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 38.862 89.916 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 46.482 89.916 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 43.942 89.916 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "92c294ba-f93c-4069-88cc-36c6a74f84fe")
+		)
+		(pin "2"
+			(uuid "9f2e6cd7-4ebc-4266-896a-d65a1a965057")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "JP9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 21.082 89.916 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4c901831-0086-46aa-ad9b-ad4ac65f002a")
+		(property "Reference" "JP3"
+			(at 19.05 88.138 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "I2C_JP"
+			(at 23.114 87.122 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 21.082 89.916 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 28.702 89.916 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 26.162 89.916 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9e1a8d24-a646-4f50-8e46-7dccbf9da1b5")
+		)
+		(pin "2"
+			(uuid "33c965cd-0b05-4a01-8c00-f5f37ed10935")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "JP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 54.102 149.86 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4f667038-303d-4e03-9699-0608a3a120b8")
+		(property "Reference" "JP30"
+			(at 52.07 148.082 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "I2C_JP"
+			(at 56.134 147.066 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 54.102 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 61.722 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 59.182 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b394c2c8-8ad4-47e5-a7a8-78fed87b73ee")
+		)
+		(pin "2"
+			(uuid "38ad8ab1-ffe7-415b-a4fb-d6576280a0fd")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "JP30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 26.924 62.484 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "537675a5-5a23-49ea-b7c0-df8cfbc700e6")
+		(property "Reference" "JP4"
+			(at 24.892 60.452 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "I2C_JP"
+			(at 28.956 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 26.924 62.484 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 34.544 62.484 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 32.004 62.484 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1c7f7afe-715b-4dc5-8507-00d6855366e3")
+		)
+		(pin "2"
+			(uuid "66709d4c-e56d-4a42-b04c-8e54d0513091")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "JP4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 152.908 64.008 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5672cffd-5566-4f0c-a6f4-747e445fdbfa")
+		(property "Reference" "JP14"
+			(at 150.876 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "I2C_JP"
+			(at 154.94 61.214 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 152.908 64.008 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.528 64.008 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 157.988 64.008 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5527c8d6-22e8-44ae-a34e-1d1bc50deba2")
+		)
+		(pin "2"
+			(uuid "176d8e4a-cff6-4db3-bbee-d5435ec2b6e9")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "JP14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Driver_LED:PCA9685PW")
+		(at 223.52 65.786 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6bc8a354-99e4-4653-a2ab-6dc4f53c7b93")
+		(property "Reference" "U7"
+			(at 225.6633 40.894 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PCA9685PW"
+			(at 225.6633 43.434 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:TSSOP-28_4.4x9.7mm_P0.65mm"
+			(at 224.155 90.551 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://www.nxp.com/docs/en/data-sheet/PCA9685.pdf"
+			(at 213.36 48.006 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "16-channel 12-bit PWM Fm+ I2C-bus LED controller RGBA TSSOP"
+			(at 223.52 65.786 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "973ca13f-15ff-4692-bc61-ec8fbd48271f")
+		)
+		(pin "4"
+			(uuid "060a6863-9567-4557-949d-2a92b65b4a81")
+		)
+		(pin "5"
+			(uuid "4f4a7db1-21df-4252-a19c-6aa5ecd0bcb2")
+		)
+		(pin "7"
+			(uuid "64950ec2-e7f0-451b-8e28-c9ca6faf348e")
+		)
+		(pin "8"
+			(uuid "80cf942e-52c8-49cb-9cf3-edecb600817e")
+		)
+		(pin "9"
+			(uuid "2a3b6a1c-17a6-4c43-8d6b-05f94fc00139")
+		)
+		(pin "12"
+			(uuid "cd072a23-4ea4-48f4-91d5-c86f4c616d13")
+		)
+		(pin "13"
+			(uuid "7ba2de2c-b942-4125-aa39-958f09dad2fa")
+		)
+		(pin "15"
+			(uuid "78595089-8660-4b4c-a6c5-4d11f45ba758")
+		)
+		(pin "3"
+			(uuid "37783cff-0821-4cad-affe-5aa985d8a7a9")
+		)
+		(pin "2"
+			(uuid "16b43d24-a008-403f-b3cb-e556bb5f3784")
+		)
+		(pin "6"
+			(uuid "7adefef2-072f-4c8c-b460-737ef1775be0")
+		)
+		(pin "10"
+			(uuid "a92a6edd-fe20-4325-922c-2d978b43b5e8")
+		)
+		(pin "11"
+			(uuid "79ef0895-3061-407e-896a-6e1f42edc66b")
+		)
+		(pin "14"
+			(uuid "6e5d5da3-9502-4ab2-ba9d-4f0a6be180f2")
+		)
+		(pin "23"
+			(uuid "5c516509-09af-4f38-9b99-17d17f2a5028")
+		)
+		(pin "20"
+			(uuid "bc080457-7739-42a6-88fc-8fdc055cf123")
+		)
+		(pin "27"
+			(uuid "82f3165e-b0ec-4aee-8ff1-afd3a22545f4")
+		)
+		(pin "16"
+			(uuid "bbcc8b42-e3a5-4979-aff4-433a37a7523f")
+		)
+		(pin "26"
+			(uuid "8d854f2e-e69e-447d-90d3-27f481cc02a3")
+		)
+		(pin "18"
+			(uuid "6c79b691-3331-4847-a7c9-a4c86d35e614")
+		)
+		(pin "21"
+			(uuid "4b7a7857-1d33-4c12-b7ae-5cc0ae607e66")
+		)
+		(pin "19"
+			(uuid "54f1f1f2-8219-4ed9-af10-973dfa061daf")
+		)
+		(pin "25"
+			(uuid "f513f491-4660-4671-aa86-65c614f327b0")
+		)
+		(pin "28"
+			(uuid "4f66531f-455e-431f-9292-65f2bc0b31b2")
+		)
+		(pin "17"
+			(uuid "112369a4-4bcc-42de-b676-66d400f4e3d1")
+		)
+		(pin "22"
+			(uuid "876abf18-db9a-437f-8286-dc2bbaf83126")
+		)
+		(pin "24"
+			(uuid "3ebfffbf-f69e-4caa-8c4e-04205fea210f")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "U7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 26.924 89.916 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6e5e06b1-e750-4907-9faf-c2188bd17496")
+		(property "Reference" "JP5"
+			(at 25.146 88.138 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "I2C_JP"
+			(at 28.956 87.122 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 26.924 89.916 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 34.544 89.916 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 32.004 89.916 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "61f21e11-c711-4753-af50-fbb1a49f7d28")
+		)
+		(pin "2"
+			(uuid "3c43042e-3701-4130-a842-a7f8fd64023b")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "JP5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 183.134 64.008 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6ea279d3-a633-45f4-8501-61931c465ddc")
+		(property "Reference" "JP24"
+			(at 181.102 61.976 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "I2C_JP"
+			(at 185.166 61.214 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 183.134 64.008 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.754 64.008 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 188.214 64.008 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "76f0e32b-8e92-4ae5-88cb-1a90b11661fd")
+		)
+		(pin "2"
+			(uuid "def14cb3-b454-4bf1-8d15-4dacb1fcf3e7")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "JP24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 66.294 177.292 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "72944260-013c-4737-9381-f4de42a7a6fc")
+		(property "Reference" "JP35"
+			(at 64.516 175.514 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "I2C_JP"
+			(at 68.326 174.498 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 66.294 177.292 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.914 177.292 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 71.374 177.292 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "266e3cf1-7333-4e99-905e-6be0e63c7b15")
+		)
+		(pin "2"
+			(uuid "90d76601-9d97-4ef5-8ff5-923f0dec68cd")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "JP35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 183.134 91.44 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "731bd032-b711-4621-88fb-0cb338f6bcda")
+		(property "Reference" "JP25"
+			(at 181.356 89.662 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "I2C_JP"
+			(at 185.166 88.646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 183.134 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.754 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 188.214 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2e757322-9f32-4bcd-9963-d7381a236806")
+		)
+		(pin "2"
+			(uuid "27ee41ea-63a6-4873-9673-fbd94c8b3488")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "JP25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 42.164 149.86 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "731f9f53-8928-46b8-95d7-0d0bc42be3d7")
+		(property "Reference" "JP26"
+			(at 40.132 148.082 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "I2C_JP"
+			(at 44.196 147.066 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 42.164 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 49.784 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 47.244 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a3133947-8678-4e49-b6db-d69e0d98898c")
+		)
+		(pin "2"
+			(uuid "5ac9718e-bbb2-416a-b872-7a2889c2d701")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "JP26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 170.688 91.44 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7bd21613-f7e6-4bd8-adc0-7acb720fcad9")
+		(property "Reference" "JP21"
+			(at 168.91 89.662 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "I2C_JP"
+			(at 172.72 88.646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 170.688 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 178.308 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 175.768 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "58e97275-87d4-40b0-8eff-0f993d986d29")
+		)
+		(pin "2"
+			(uuid "1d1f9e5d-78ae-4d5d-a7ac-31682401f8d1")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "JP21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 38.862 62.484 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8362ceb1-90e9-42ba-9dfe-511c75cb3636")
+		(property "Reference" "JP8"
+			(at 36.83 60.452 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "I2C_JP"
+			(at 40.894 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 38.862 62.484 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 46.482 62.484 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 43.942 62.484 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "16bc0695-9aeb-4670-8819-4190426c6f06")
+		)
+		(pin "2"
+			(uuid "8cc4b53f-8928-4fdf-9940-edfadb04bbbb")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "JP8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 45.212 89.916 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "85262c26-ff1f-41ec-ad18-b2c0d547b50b")
+		(property "Reference" "JP11"
+			(at 43.434 88.138 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "I2C_JP"
+			(at 47.244 87.122 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 45.212 89.916 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.832 89.916 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 50.292 89.916 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7b38ec88-2ee7-4ea3-8b97-79414a98ab75")
+		)
+		(pin "2"
+			(uuid "09609fbb-cf94-4311-b9d5-922d62f68ced")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "JP11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 51.308 89.916 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8bbe894c-79d7-465b-99d8-fad8ba8e47fc")
+		(property "Reference" "JP13"
+			(at 49.53 88.138 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "I2C_JP"
+			(at 53.34 87.122 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 51.308 89.916 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.928 89.916 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 56.388 89.916 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bc6cd231-355d-4676-b7ea-ddffeb0d5c1d")
+		)
+		(pin "2"
+			(uuid "bff7370c-165b-4f3b-9c6b-e6b3f4cfdc33")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "JP13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 59.944 177.292 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a7fb891f-57a5-4eae-a892-ff16bd106e29")
+		(property "Reference" "JP33"
+			(at 58.166 175.514 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "I2C_JP"
+			(at 61.976 174.498 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 59.944 177.292 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 67.564 177.292 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 65.024 177.292 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cc034cd8-ae83-48e1-9196-c34ba8ad52c7")
+		)
+		(pin "2"
+			(uuid "a48540e7-f54e-4080-8200-29905b41ae0d")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "JP33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 158.75 91.44 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ae0b4bdb-1e6b-44b4-b5b8-049dff5ca888")
+		(property "Reference" "JP17"
+			(at 156.972 89.662 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "I2C_JP"
+			(at 160.782 88.646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 158.75 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 166.37 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 163.83 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3f212545-4dcb-4059-a6cf-9f1fecb173b6")
+		)
+		(pin "2"
+			(uuid "c8355507-58aa-4048-91f0-9f4f5e6ac120")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "JP17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 48.006 177.292 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ae64725b-6c1a-4a90-8c38-89afc96009a5")
+		(property "Reference" "JP29"
+			(at 46.228 175.514 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "I2C_JP"
+			(at 50.038 174.498 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 48.006 177.292 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.626 177.292 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 53.086 177.292 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ca45c9c9-f74e-46ac-a400-1b11e511962f")
+		)
+		(pin "2"
+			(uuid "d8fa03bd-893d-4c4d-b32c-610ca11de75f")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "JP29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 33.02 62.484 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b866f5b5-f992-45b4-bcfa-a3f519bbd0ad")
+		(property "Reference" "JP6"
+			(at 30.988 60.706 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "I2C_JP"
+			(at 35.052 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 33.02 62.484 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 62.484 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 38.1 62.484 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "88d9b20e-b071-49bc-972f-d46122e3fbde")
+		)
+		(pin "2"
+			(uuid "e1b6ab6f-4a57-400c-82f0-a42d49ad3adb")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "JP6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 45.212 62.484 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b8de6676-1297-45d8-ac12-f0aa2d095bb7")
+		(property "Reference" "JP10"
+			(at 43.18 60.452 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "I2C_JP"
+			(at 47.244 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 45.212 62.484 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.832 62.484 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 50.292 62.484 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "468bf527-1891-47bc-acc0-500783715cd7")
+		)
+		(pin "2"
+			(uuid "6cbad73b-b2c2-4866-be63-b8da3a76d769")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "JP10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 72.39 149.86 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bc5dc135-7079-4de5-956f-7d6b6b1fc868")
+		(property "Reference" "JP36"
+			(at 70.358 147.828 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "I2C_JP"
+			(at 74.422 147.066 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 72.39 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 77.47 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0f4e1223-32bc-4d43-938a-6b4857b59b81")
+		)
+		(pin "2"
+			(uuid "0bc4f8ac-6cb6-4294-980c-6bea86f3e400")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "JP36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Driver_LED:PCA9685PW")
+		(at 91.694 64.262 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bf34bf33-2363-448a-a9ab-cbceca4939b6")
+		(property "Reference" "U2"
+			(at 93.8373 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PCA9685PW"
+			(at 93.8373 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:TSSOP-28_4.4x9.7mm_P0.65mm"
+			(at 92.329 89.027 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://www.nxp.com/docs/en/data-sheet/PCA9685.pdf"
+			(at 81.534 46.482 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "16-channel 12-bit PWM Fm+ I2C-bus LED controller RGBA TSSOP"
+			(at 91.694 64.262 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "550e0c23-7469-40af-a5e7-88c1fc4d591e")
+		)
+		(pin "4"
+			(uuid "9fc87d8d-174a-452e-a7ff-dd9a04f7fdd6")
+		)
+		(pin "5"
+			(uuid "41c68d9a-86cb-435b-a0fd-797085cda4d0")
+		)
+		(pin "7"
+			(uuid "7c009492-be0e-49f0-ba3f-e18ac5d2bf9a")
+		)
+		(pin "8"
+			(uuid "158e39d6-20fd-41b8-b95f-e111638735ff")
+		)
+		(pin "9"
+			(uuid "4409dc4e-98d2-43b8-9196-02716a0475e5")
+		)
+		(pin "12"
+			(uuid "6b63462a-39f3-48a4-8d2a-15d0f330f2d9")
+		)
+		(pin "13"
+			(uuid "4f063681-1625-4243-8bdd-933eaa22ff24")
+		)
+		(pin "15"
+			(uuid "509e07d7-2c8b-4996-bee7-484ef7a0cf42")
+		)
+		(pin "3"
+			(uuid "28578426-675f-4777-aeee-7d63f0b72a34")
+		)
+		(pin "2"
+			(uuid "8d87caa8-e658-4f51-b84e-bcee1331cc42")
+		)
+		(pin "6"
+			(uuid "40c52f84-f5c3-4a25-b842-ec1063afaeed")
+		)
+		(pin "10"
+			(uuid "94424bef-f732-4c0c-8d65-8996bb3e71d2")
+		)
+		(pin "11"
+			(uuid "f14a7af1-cdde-47fe-9507-a9e3a4f9de21")
+		)
+		(pin "14"
+			(uuid "5f866e9b-5837-4c0e-8f90-b2a03dd51341")
+		)
+		(pin "23"
+			(uuid "71216b72-3262-4983-a3f7-c96c93c487f2")
+		)
+		(pin "20"
+			(uuid "d5b591de-f6dc-4299-a1f5-bae26afddb65")
+		)
+		(pin "27"
+			(uuid "bdae63b2-a1e8-4157-859f-930575262dbe")
+		)
+		(pin "16"
+			(uuid "ce3914ec-35c7-48e2-8abd-8a3e04bcc98f")
+		)
+		(pin "26"
+			(uuid "94dd7ce7-a07c-43e8-83f8-9ea2f9356f2e")
+		)
+		(pin "18"
+			(uuid "29f2aa83-a9e2-429a-9ba7-027fdb96d908")
+		)
+		(pin "21"
+			(uuid "812d10ef-69ad-4edf-9c23-7906214f6327")
+		)
+		(pin "19"
+			(uuid "f6947bec-0abe-4c5d-9fde-7dac6b7ba23c")
+		)
+		(pin "25"
+			(uuid "d7c950d9-5b73-4be4-b7eb-e9b93acaeefe")
+		)
+		(pin "28"
+			(uuid "9467a642-65cd-4f30-b0e6-19e8a4a14614")
+		)
+		(pin "17"
+			(uuid "42b0d72a-dc82-48c6-926d-c9daf6d38306")
+		)
+		(pin "22"
+			(uuid "9604680f-8011-47b2-bd17-9ae6eefe6f81")
+		)
+		(pin "24"
+			(uuid "f6c11652-0935-4ea3-b309-88fc9dd51700")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Driver_LED:PCA9685PW")
+		(at 112.776 151.638 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d01da6fd-a93e-4b18-8a6a-7d7168c84b69")
+		(property "Reference" "U8"
+			(at 114.9193 126.746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PCA9685PW"
+			(at 114.9193 129.286 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:TSSOP-28_4.4x9.7mm_P0.65mm"
+			(at 113.411 176.403 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://www.nxp.com/docs/en/data-sheet/PCA9685.pdf"
+			(at 102.616 133.858 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "16-channel 12-bit PWM Fm+ I2C-bus LED controller RGBA TSSOP"
+			(at 112.776 151.638 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9123ca2f-58e2-4fb2-9f55-06e2e6680bf0")
+		)
+		(pin "4"
+			(uuid "aaab176f-99a9-45ed-aaae-89bb1eadf1a7")
+		)
+		(pin "5"
+			(uuid "951eb5b7-ebbe-43e5-a4e1-6400e994971c")
+		)
+		(pin "7"
+			(uuid "8c78990f-872e-4a12-85f3-bd712fdac143")
+		)
+		(pin "8"
+			(uuid "89d650e1-7f61-4e63-baca-cadd018fa69f")
+		)
+		(pin "9"
+			(uuid "7216ff85-21ca-4d65-b4e3-2230ea666185")
+		)
+		(pin "12"
+			(uuid "8cbb8bec-f28c-49e5-8aec-02dbd167879d")
+		)
+		(pin "13"
+			(uuid "6925d56f-2eb4-4314-953e-9e4d3ff3dce4")
+		)
+		(pin "15"
+			(uuid "5d022197-49d1-4d0e-aad3-f1c1b95f7aef")
+		)
+		(pin "3"
+			(uuid "bfdd3898-eece-4f2b-80f5-d07761f90fe3")
+		)
+		(pin "2"
+			(uuid "d21bb22e-381b-4067-9431-d5c3f85aeb61")
+		)
+		(pin "6"
+			(uuid "29c548b3-f859-42b5-a4c1-55f6ba8ee56e")
+		)
+		(pin "10"
+			(uuid "dc4735f5-bef4-49b0-a253-58b926074cc1")
+		)
+		(pin "11"
+			(uuid "f9ba4111-6796-412c-94f5-832098ada974")
+		)
+		(pin "14"
+			(uuid "e2862de6-87fe-4cd4-899a-d450f317d846")
+		)
+		(pin "23"
+			(uuid "67ed74b7-48fa-4ab2-85a4-65a9628515c7")
+		)
+		(pin "20"
+			(uuid "9fb41167-39f6-4315-961f-145bb64dd26a")
+		)
+		(pin "27"
+			(uuid "40f264ef-f13c-4c31-bc1d-30d4b678ff49")
+		)
+		(pin "16"
+			(uuid "33f164e6-64a5-4f2d-89a7-6f1aaf1cc297")
+		)
+		(pin "26"
+			(uuid "60d7cbba-03d8-4b1e-aa64-2135ce42a8e3")
+		)
+		(pin "18"
+			(uuid "918f6a44-0d82-40a6-b275-289843c89993")
+		)
+		(pin "21"
+			(uuid "dde403fc-f92f-4357-91e5-612cd16c10f8")
+		)
+		(pin "19"
+			(uuid "742dc8a8-0257-426e-bcb5-7585c2f64df3")
+		)
+		(pin "25"
+			(uuid "5b8465ef-295d-4f2f-991e-89237e377b33")
+		)
+		(pin "28"
+			(uuid "609fef49-4f22-44e4-bc68-a813ae915e4c")
+		)
+		(pin "17"
+			(uuid "3845c4a8-16b0-48c2-9ade-48c0bdfd7297")
+		)
+		(pin "22"
+			(uuid "1efe59cd-88e6-4ec1-ac15-31a70725ce01")
+		)
+		(pin "24"
+			(uuid "97c94f9c-e14e-4396-940c-dafc3f2abc00")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "U8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 72.39 177.292 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d38c97a4-0ade-4f18-b4fe-ae1c4da692b6")
+		(property "Reference" "JP37"
+			(at 70.612 175.514 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "I2C_JP"
+			(at 74.422 174.498 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 72.39 177.292 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 177.292 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 77.47 177.292 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "90626a71-9785-42dc-931e-363632c6093b")
+		)
+		(pin "2"
+			(uuid "ad2f765e-3f3a-41f2-90ef-7aad487f60e4")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "JP37")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 177.038 91.44 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d3e3f5c6-f7a9-4d9c-bc2b-769433956a9c")
+		(property "Reference" "JP23"
+			(at 175.26 89.662 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "I2C_JP"
+			(at 179.07 88.646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 177.038 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.658 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 182.118 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "09e74975-a684-4429-bff9-05644eb64cf9")
+		)
+		(pin "2"
+			(uuid "6ab42453-446d-4306-9a8c-54f780ac620e")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "JP23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 21.082 62.484 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dd07acb1-6415-4ccf-a416-79d2aeb979f9")
+		(property "Reference" "JP2"
+			(at 19.05 60.706 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "I2C_JP"
+			(at 23.114 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 21.082 62.484 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 28.702 62.484 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 26.162 62.484 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "936fec7f-39c3-4377-8b5c-a30dc0cdf321")
+		)
+		(pin "2"
+			(uuid "4cf7e4ab-a8af-4948-99a2-0a6e3a77adf5")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "JP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 170.688 64.008 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e8ec3278-9106-4631-a85f-32feff4984a5")
+		(property "Reference" "JP20"
+			(at 168.656 61.976 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "I2C_JP"
+			(at 172.72 61.214 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 170.688 64.008 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 178.308 64.008 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 175.768 64.008 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6c58b3f7-32cd-4843-8e87-9ffe21e70b26")
+		)
+		(pin "2"
+			(uuid "5254949e-7ede-443d-9d71-e68914e7f7ae")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "JP20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 164.846 64.008 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e91ee85a-7135-4d4d-aeb2-105c5b0187d1")
+		(property "Reference" "JP18"
+			(at 162.814 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "I2C_JP"
+			(at 166.878 61.214 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 164.846 64.008 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 172.466 64.008 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 169.926 64.008 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "372e2852-fb31-4a81-b4ab-5303c930d77d")
+		)
+		(pin "2"
+			(uuid "f66a5b88-5eab-4629-8904-9d7d9bd672cb")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "JP18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 51.308 62.484 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f099b67a-3bde-4922-81ee-d50d7cae094e")
+		(property "Reference" "JP12"
+			(at 49.276 60.452 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "I2C_JP"
+			(at 53.34 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 51.308 62.484 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.928 62.484 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 56.388 62.484 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7ff6b64b-0a6c-41f2-863c-d0215d5707aa")
+		)
+		(pin "2"
+			(uuid "aba4b3e4-426a-4ade-ac99-c3bc674683ec")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "JP12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 177.038 64.008 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fa085efe-139f-45ae-a796-af67cb3c6605")
+		(property "Reference" "JP22"
+			(at 175.006 61.976 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "I2C_JP"
+			(at 179.07 61.214 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 177.038 64.008 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.658 64.008 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 182.118 64.008 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "76bc28c0-ce8a-4561-af1a-f3bf1ba4e887")
+		)
+		(pin "2"
+			(uuid "45a5add3-746e-420c-bfc0-822e9b566f4e")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/b3a1e852-1612-4fe8-8685-c8b098e0e0a1"
+					(reference "JP22")
+					(unit 1)
+				)
+			)
+		)
+	)
+)

@@ -1,0 +1,7942 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "c7f867a8-d377-4e92-8d16-e74cab41efdb")
+	(paper "A4")
+	(title_block
+		(title "Coil_Control")
+		(date "2026-07-18")
+		(rev "v1.0")
+		(company "KESSLER_DYNAMIC")
+	)
+	(lib_symbols
+		(symbol "Connector:Screw_Terminal_01x01"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Screw_Terminal_01x01"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic screw terminal, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "screw terminal"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TerminalBlock*:*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Screw_Terminal_01x01_1_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.5334 0.3302) (xy 0.3302 -0.508)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.3556 0.508) (xy 0.508 -0.3302)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector:TestPoint_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint_Small"
+				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_Small_0_1"
+				(circle
+					(center 0 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_Small_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 0)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Kessler_Dynamic_Coil_Control:B2B-XH-A"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at -2.54 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "B2B-XH-A"
+				(at -2.54 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "Kessler_Dynamic_Coil_Control:JST_B2B-XH-A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Connector Header Through Hole 2 position 0.098 (2.50mm)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MF" "JST Sales"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MAXIMUM_PACKAGE_HEIGHT" "7 mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Package" "None"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Price" "None"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Check_prices" "https://www.snapeda.com/parts/B2B-XH-A/JST/view-part/?ref=eda"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "STANDARD" "Manufacturer Recommendations"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "PARTREV" "N/A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "SnapEDA_Link" "https://www.snapeda.com/parts/B2B-XH-A/JST/view-part/?ref=snap"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MP" "B2B-XH-A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Purchase-URL" "https://www.snapeda.com/api/url_track_click_mouser/?unipart_id=552747&manufacturer=JST Sales&part_name=B2B-XH-A&search_term=None"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Availability" "In Stock"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "JST Sales America Inc."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "B2B-XH-A_0_0"
+				(polyline
+					(pts
+						(xy -3.81 3.81) (xy -3.81 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 3.81) (xy -2.54 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 -1.27) (xy -2.54 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -3.175 2.2225)
+					(end -1.5875 2.8575)
+					(stroke
+						(width 0.1)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -3.175 -0.3175)
+					(end -1.5875 0.3175)
+					(stroke
+						(width 0.1)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -2.54) (xy 3.81 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 5.08) (xy -2.54 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 -2.54) (xy 3.81 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -7.62 2.54 0)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 0 0)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Kessler_Dynamic_Coil_Control:D_SUB_9PIN_PLUG_5788792-1"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 21.59 12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "D_SUB_9PIN_PLUG_5788792-1"
+				(at 21.59 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "Kessler_Dynamic_Coil_Control:D_SUB_9PIN_PLUG_57887921"
+				(at 21.59 -89.84 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=5788792&DocType=Customer%20Drawing&DocLang=English&DocFormat=pdf&PartCntxt=5788792-1"
+				(at 21.59 -189.84 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Description" "Plug, Board-to-Board, 9 Position, 2.28 mm [.089 in] Centerline, 2 Row, 1 Shell Size, Round, Standard Profile, Right Angle, PCB D-Sub Connectors"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Height" "12.93"
+				(at 21.59 -389.84 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Manufacturer_Name" "TE Connectivity"
+				(at 21.59 -489.84 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Manufacturer_Part_Number" "5788792-1"
+				(at 21.59 -589.84 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Mouser Part Number" "571-5788792-1"
+				(at 21.59 -689.84 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/TE-Connectivity/5788792-1?qs=3NVJH8%2FxV28u%252BRO240IFww%3D%3D"
+				(at 21.59 -789.84 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Arrow Part Number" "5788792-1"
+				(at 21.59 -889.84 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Arrow Price/Stock" "https://www.arrow.com/en/products/5788792-1_1/te-connectivity.html?utm_currency=USD&region=europe"
+				(at 21.59 -989.84 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(symbol "D_SUB_9PIN_PLUG_5788792-1_1_1"
+				(rectangle
+					(start 5.08 7.62)
+					(end 20.32 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 17.78 -12.7 90)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 -12.7 90)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 -12.7 90)
+					(length 5.08)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -12.7 90)
+					(length 5.08)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -12.7 90)
+					(length 5.08)
+					(name "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 12.7 270)
+					(length 5.08)
+					(name "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 12.7 270)
+					(length 5.08)
+					(name "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 12.7 270)
+					(length 5.08)
+					(name "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 12.7 270)
+					(length 5.08)
+					(name "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 0 180)
+					(length 5.08)
+					(name "MH1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 5.08)
+					(name "MH2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "Connector Pins: SXH-001T-P0.6N\nhttps://www.digikey.in/en/products/detail/jst-sales-america-inc/SXH-001T-P0-6N/26213092"
+		(exclude_from_sim no)
+		(at 63.754 50.546 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "271c8bd2-fc20-471b-8b49-daaa54ea463f")
+	)
+	(text "Mating Connector_Shell\nXHP-2"
+		(exclude_from_sim no)
+		(at 135.128 49.784 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b927a5dc-a412-4f5b-a2e1-9f45ee9537ba")
+	)
+	(text_box "Control_Input"
+		(exclude_from_sim no)
+		(at 12.954 103.886 0)
+		(size 129.794 43.434)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "313c3aa2-f64e-4333-8f37-a3dc6cdfe659")
+	)
+	(text_box "+12V_Input"
+		(exclude_from_sim no)
+		(at 12.954 147.32 0)
+		(size 129.794 50.038)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "c2e4de3d-0fbb-44ec-a235-a8e61bfc8244")
+	)
+	(text_box "+12V_FAN_input"
+		(exclude_from_sim no)
+		(at 13.208 13.208 0)
+		(size 156.464 40.64)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "f5fa61cd-c104-4b35-8241-c9c8ab3f7e5d")
+	)
+	(junction
+		(at 121.92 39.624)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "08a33985-9007-4531-b813-86588fbb6e30")
+	)
+	(junction
+		(at 99.822 34.544)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "09846b0f-cf51-494d-8ee6-da677ad21701")
+	)
+	(junction
+		(at 54.864 42.164)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "127dafb4-715b-4a46-8bd7-99957eb772ac")
+	)
+	(junction
+		(at 78.486 42.164)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "13506068-f8f7-4338-9511-7d9f0ef13ec8")
+	)
+	(junction
+		(at 99.822 39.624)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "14ce2037-21c6-4346-93c8-5c20f74bddcb")
+	)
+	(junction
+		(at 148.336 42.164)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "17ee0005-b172-48b9-be1d-2037267f0eca")
+	)
+	(junction
+		(at 63.754 39.624)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1f25d566-ab79-41a6-9ed4-9525dccc5086")
+	)
+	(junction
+		(at 53.34 179.578)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "21458483-10c6-4181-a431-b80481ac0004")
+	)
+	(junction
+		(at 78.486 34.544)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "294072a1-352c-4404-aa2b-1b84cf25bac3")
+	)
+	(junction
+		(at 102.362 34.544)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2a1fa665-9aa8-4112-afb5-3cd01f27b151")
+	)
+	(junction
+		(at 63.754 34.544)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "30542edc-d450-4c68-825f-08f9a8b4ac66")
+	)
+	(junction
+		(at 102.362 42.164)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "351d7eb3-07ca-4997-a2e4-573daf04401c")
+	)
+	(junction
+		(at 145.796 39.624)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "35a1312e-1a32-4fc8-b208-d73b730adb6b")
+	)
+	(junction
+		(at 66.294 34.544)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3756b212-e46c-4cbd-9e58-b43b1acb4f5c")
+	)
+	(junction
+		(at 52.324 34.544)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3f21788b-711b-4fab-81ae-1e0b759e3f8d")
+	)
+	(junction
+		(at 124.46 42.164)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "40251ae2-e90a-4f78-8db2-878509fd149f")
+	)
+	(junction
+		(at 136.398 34.544)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4445e608-12b8-4156-b091-f87263c942f6")
+	)
+	(junction
+		(at 90.424 42.164)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4e962315-c293-4084-8ee5-a503daab358f")
+	)
+	(junction
+		(at 52.324 39.624)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4e9b1954-94c1-4653-96fb-39a8c4c67236")
+	)
+	(junction
+		(at 105.664 179.578)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4fbb3c07-e1e4-4045-a074-62cc1074465e")
+	)
+	(junction
+		(at 30.988 42.164)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "52a6a93a-4746-4bf6-9e55-dac7ab82b4a1")
+	)
+	(junction
+		(at 28.448 34.544)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6ccb9dbc-cbc1-4409-b4f9-8fde80982ef5")
+	)
+	(junction
+		(at 99.06 179.578)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6e2d524a-9f85-4528-b91f-49149a8a22e8")
+	)
+	(junction
+		(at 148.336 34.544)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "72206268-3928-4e50-95dc-12a3422fff55")
+	)
+	(junction
+		(at 112.776 179.578)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "76f44289-9123-4f24-bc24-d723c5a6de27")
+	)
+	(junction
+		(at 113.792 34.544)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "78af66ff-eab9-4f7f-9efe-9e9e1b486ca7")
+	)
+	(junction
+		(at 159.766 34.544)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7c950e2c-baaf-45b2-8adf-4f3862d966a7")
+	)
+	(junction
+		(at 46.482 179.578)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7c9ba4de-3064-4bca-9615-8604d495e5df")
+	)
+	(junction
+		(at 136.398 42.164)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "803cd6c6-7813-4d11-9ca2-db73ee3f3934")
+	)
+	(junction
+		(at 28.448 39.624)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "80aba42f-00f7-4b82-87fd-92b762a70eee")
+	)
+	(junction
+		(at 113.792 42.164)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "82bdf032-8140-478d-8ae2-3756a5876a41")
+	)
+	(junction
+		(at 133.858 39.624)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "83a25f78-d49c-46d1-81ae-cde0a19c7a75")
+	)
+	(junction
+		(at 39.624 179.578)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "84ee70fe-6458-49ce-8b2d-21fcee8aa65c")
+	)
+	(junction
+		(at 111.252 34.544)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "887f8fe0-7e51-439e-a838-63297ff3ba20")
+	)
+	(junction
+		(at 66.294 42.164)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "93696cce-19e2-4b61-8151-c1cd86fd4e7a")
+	)
+	(junction
+		(at 121.92 34.544)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "964a62eb-512d-4b3a-98da-f50519fdb2ac")
+	)
+	(junction
+		(at 90.424 34.544)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "98d08439-2880-435a-8a9b-16a82b66639f")
+	)
+	(junction
+		(at 54.864 34.544)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9a6e3a18-52b7-477c-be0d-d657420e9bfd")
+	)
+	(junction
+		(at 87.884 39.624)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9cd0c66d-b83f-4854-9afb-b85fe6ad2ce4")
+	)
+	(junction
+		(at 124.46 34.544)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9d4c4173-9ee2-40a2-b248-87c95b740be6")
+	)
+	(junction
+		(at 40.386 34.544)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a012f0a7-3fa3-4deb-aefe-ddc2bf89dbda")
+	)
+	(junction
+		(at 75.946 34.544)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aca14e93-6222-490c-8ffe-25f7137d3782")
+	)
+	(junction
+		(at 133.858 34.544)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b1a108bd-818c-4056-b185-8a70f4b627d9")
+	)
+	(junction
+		(at 42.926 34.544)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b566cc6d-2071-4d45-b923-d0129d4f6f89")
+	)
+	(junction
+		(at 87.884 34.544)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bae8ba67-6ffd-496c-b5cc-9f69831425ab")
+	)
+	(junction
+		(at 40.386 39.624)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bb8d9158-2a04-4e4f-8d33-e71201762bd5")
+	)
+	(junction
+		(at 111.252 39.624)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c3f6214e-581b-4959-b238-d47120d81f74")
+	)
+	(junction
+		(at 75.946 39.624)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cb4ee8ed-a8c4-4c9a-bc23-45f973303e13")
+	)
+	(junction
+		(at 157.226 34.544)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d8d3e3f3-83cc-4d5f-9eed-4bcc9bb1e761")
+	)
+	(junction
+		(at 42.926 42.164)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e292a044-7506-4a81-9977-7c48525235cb")
+	)
+	(junction
+		(at 145.796 34.544)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e5f48202-3555-4ede-a4ca-06b2dc6df38c")
+	)
+	(junction
+		(at 30.988 34.544)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e670b939-9827-4eac-a5b6-02026052fc2b")
+	)
+	(no_connect
+		(at 91.948 126.238)
+		(uuid "8c1ad95c-0e76-45ac-953d-923667f82dfe")
+	)
+	(no_connect
+		(at 79.248 113.538)
+		(uuid "8f562911-9a94-47a5-89f0-92f1e32bd15b")
+	)
+	(no_connect
+		(at 66.548 126.238)
+		(uuid "d3fccfb0-fb43-41da-a5a2-822d2588a985")
+	)
+	(no_connect
+		(at 79.248 138.938)
+		(uuid "e0a6145e-0e5b-4d86-b38f-bf6c668eab4c")
+	)
+	(wire
+		(pts
+			(xy 111.252 32.512) (xy 111.252 39.624)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03570980-fd86-49f9-a488-5d34b906818c")
+	)
+	(wire
+		(pts
+			(xy 111.252 39.624) (xy 121.92 39.624)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04b2f7f3-2826-49bc-ac81-1d649631f62c")
+	)
+	(wire
+		(pts
+			(xy 27.686 42.164) (xy 30.988 42.164)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0803a3b5-5a52-41ea-838e-30e3e45eb2e7")
+	)
+	(wire
+		(pts
+			(xy 42.926 42.164) (xy 54.864 42.164)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08ee9570-f3fa-4ef4-966b-7e6c68bff620")
+	)
+	(wire
+		(pts
+			(xy 40.386 32.512) (xy 40.386 39.624)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ac3dabd-b6d1-4fe5-9228-849d199cadb5")
+	)
+	(wire
+		(pts
+			(xy 148.336 42.164) (xy 159.766 42.164)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c8af05b-5a72-4166-aeca-52c45c13ceb9")
+	)
+	(wire
+		(pts
+			(xy 133.858 32.512) (xy 133.858 39.624)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0dde7b4d-eb58-4543-a35d-cb6dc014a8d0")
+	)
+	(wire
+		(pts
+			(xy 66.294 42.164) (xy 78.486 42.164)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1700d730-78ff-4cfc-a090-429e012a319c")
+	)
+	(wire
+		(pts
+			(xy 52.324 39.624) (xy 63.754 39.624)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "194c99e1-7106-4ff3-b97d-7557d14b13d0")
+	)
+	(wire
+		(pts
+			(xy 84.836 186.944) (xy 84.836 179.578)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21865b67-26fb-498a-9ce6-f217b18c1aa5")
+	)
+	(wire
+		(pts
+			(xy 84.836 179.578) (xy 99.06 179.578)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2592ea61-92b1-4f37-b7d6-a48f41ca2660")
+	)
+	(wire
+		(pts
+			(xy 102.362 42.164) (xy 113.792 42.164)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2644ffae-6eb6-40d7-aad4-7879853a6712")
+	)
+	(wire
+		(pts
+			(xy 46.482 179.578) (xy 53.34 179.578)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3377f439-c12c-4f7c-9e1e-7fe4a1f9c853")
+	)
+	(wire
+		(pts
+			(xy 66.294 32.512) (xy 66.294 42.164)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "338ec243-cebd-4ef0-ada5-9fc42202d73e")
+	)
+	(wire
+		(pts
+			(xy 126.746 179.578) (xy 126.746 186.944)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3776c65c-fb21-4f02-a69f-9c4143403fe8")
+	)
+	(wire
+		(pts
+			(xy 78.486 32.512) (xy 78.486 42.164)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "378149e2-eb49-42a7-b2b4-582712066d04")
+	)
+	(wire
+		(pts
+			(xy 53.34 186.69) (xy 53.34 179.578)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3abe10d8-ef29-4571-b982-b52fa57d8620")
+	)
+	(wire
+		(pts
+			(xy 67.31 179.578) (xy 67.31 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3deff593-836e-463a-94b5-01b30f0589c6")
+	)
+	(wire
+		(pts
+			(xy 112.776 179.578) (xy 126.746 179.578)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4cdb3014-ead4-4363-9a27-d8b5bed4f9de")
+	)
+	(wire
+		(pts
+			(xy 30.988 32.512) (xy 30.988 42.164)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56885242-db4e-4e35-b3d1-1784574e5d51")
+	)
+	(wire
+		(pts
+			(xy 90.424 32.512) (xy 90.424 42.164)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57b5ceaa-ced2-48c5-9533-b2d9958cb12b")
+	)
+	(wire
+		(pts
+			(xy 112.776 179.578) (xy 112.776 186.944)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b7eeab2-8dc6-42ed-b6f3-0d9746917838")
+	)
+	(wire
+		(pts
+			(xy 102.362 32.512) (xy 102.362 42.164)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62a97121-80bd-4fbd-adea-aa3a8e3e1fab")
+	)
+	(wire
+		(pts
+			(xy 28.448 39.624) (xy 40.386 39.624)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65fb3a77-5da6-4530-9755-c2755e157780")
+	)
+	(wire
+		(pts
+			(xy 121.92 39.624) (xy 133.858 39.624)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6cc24882-c85e-4ab5-a99f-c63b89c334bb")
+	)
+	(wire
+		(pts
+			(xy 99.06 179.578) (xy 99.06 186.944)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ec40f7f-b0aa-4069-b382-4132b9822233")
+	)
+	(wire
+		(pts
+			(xy 113.792 32.512) (xy 113.792 42.164)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fd9cfaa-8aa6-4238-907c-db222b80c9f0")
+	)
+	(wire
+		(pts
+			(xy 124.46 32.512) (xy 124.46 42.164)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "774e99a4-d186-48f5-9493-371374ace062")
+	)
+	(wire
+		(pts
+			(xy 105.664 174.752) (xy 105.664 179.578)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79c78983-65db-4720-b8fa-b207c96c2955")
+	)
+	(wire
+		(pts
+			(xy 63.754 32.512) (xy 63.754 39.624)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a3fc6b3-d8a2-4d48-82c8-d367e945bf29")
+	)
+	(wire
+		(pts
+			(xy 91.948 121.158) (xy 99.568 121.158)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a4db02f-8f34-467d-8cd1-40205a38f63b")
+	)
+	(wire
+		(pts
+			(xy 52.324 32.512) (xy 52.324 39.624)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a4ec188-78bf-44d7-954e-26f6877e5f00")
+	)
+	(wire
+		(pts
+			(xy 61.214 121.158) (xy 66.548 121.158)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ddc94c2-536c-4241-b732-db4a516cf7f8")
+	)
+	(wire
+		(pts
+			(xy 63.754 39.624) (xy 75.946 39.624)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ebdcfe2-5798-416a-bd3c-f7397803577d")
+	)
+	(wire
+		(pts
+			(xy 27.686 39.624) (xy 28.448 39.624)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8113f627-6aff-408f-86e6-9272dcf3c6f3")
+	)
+	(wire
+		(pts
+			(xy 78.486 42.164) (xy 90.424 42.164)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8191702c-d936-4949-bc4d-d9234ede10ce")
+	)
+	(wire
+		(pts
+			(xy 159.766 32.512) (xy 159.766 42.164)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81ff6514-cc26-410a-8b00-a6be9d76161e")
+	)
+	(wire
+		(pts
+			(xy 28.448 34.544) (xy 28.448 39.624)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8504aa2d-bd5f-4045-b2b1-863f03a1a203")
+	)
+	(wire
+		(pts
+			(xy 54.864 32.512) (xy 54.864 42.164)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8753a525-746d-4d2e-9e81-d6c9fe68ed9a")
+	)
+	(wire
+		(pts
+			(xy 99.06 179.578) (xy 105.664 179.578)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "909b2c01-ce50-4e82-9310-4703d90d2976")
+	)
+	(wire
+		(pts
+			(xy 75.946 32.512) (xy 75.946 39.624)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a01004a5-b229-4ce2-ade8-495f9fb9afbb")
+	)
+	(wire
+		(pts
+			(xy 157.226 32.512) (xy 157.226 39.624)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a03bdd12-9110-4788-ae9b-6491608e4f38")
+	)
+	(wire
+		(pts
+			(xy 30.988 42.164) (xy 42.926 42.164)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a38ba5d3-c3f2-423d-80fa-ca7ba37a4560")
+	)
+	(wire
+		(pts
+			(xy 25.4 186.69) (xy 25.4 179.578)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a61afdc5-8f9c-49af-9771-05cc1cdf0311")
+	)
+	(wire
+		(pts
+			(xy 113.792 42.164) (xy 124.46 42.164)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad7c32cf-8aa9-4e10-ba4b-4df1ae48175a")
+	)
+	(wire
+		(pts
+			(xy 133.858 39.624) (xy 145.796 39.624)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae58a059-b92d-49d3-99a9-994210489912")
+	)
+	(wire
+		(pts
+			(xy 145.796 32.512) (xy 145.796 39.624)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af44fa71-f71a-4414-af30-627e38f57c37")
+	)
+	(wire
+		(pts
+			(xy 105.664 179.578) (xy 112.776 179.578)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b041520f-1508-4918-9e25-ede82dd702c2")
+	)
+	(wire
+		(pts
+			(xy 124.46 42.164) (xy 136.398 42.164)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1217925-16d9-4a50-8493-3eee000a6740")
+	)
+	(wire
+		(pts
+			(xy 99.822 32.512) (xy 99.822 39.624)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7e4e967-ab36-4f58-bb81-698dda3d23d2")
+	)
+	(wire
+		(pts
+			(xy 87.884 32.512) (xy 87.884 39.624)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb10e60e-31b4-4f72-9e49-a526ae096ee0")
+	)
+	(wire
+		(pts
+			(xy 136.398 32.512) (xy 136.398 42.164)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4e3e2dd-6a0a-4fbf-ad92-e3f1ccae5120")
+	)
+	(wire
+		(pts
+			(xy 75.946 39.624) (xy 87.884 39.624)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6de100a-2126-4af3-8cde-7d9a65631b8a")
+	)
+	(wire
+		(pts
+			(xy 54.864 42.164) (xy 66.294 42.164)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9b03e86-aa2f-4db4-88e8-ea7054a3d514")
+	)
+	(wire
+		(pts
+			(xy 39.624 179.578) (xy 46.482 179.578)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cba52ba1-bf95-4d3f-a675-b9f0483b38cc")
+	)
+	(wire
+		(pts
+			(xy 148.336 32.512) (xy 148.336 42.164)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd1ce432-8b21-4205-add3-d65bce5b09ec")
+	)
+	(wire
+		(pts
+			(xy 136.398 42.164) (xy 148.336 42.164)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce049a16-fc18-4383-9f8b-f963828e10e6")
+	)
+	(wire
+		(pts
+			(xy 99.822 39.624) (xy 111.252 39.624)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1bf7ce7-9971-4e30-92de-71a421d34db6")
+	)
+	(wire
+		(pts
+			(xy 25.4 179.578) (xy 39.624 179.578)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc1b7056-7eea-4871-ba51-23d0e2abd384")
+	)
+	(wire
+		(pts
+			(xy 61.214 123.698) (xy 66.548 123.698)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de8e57fa-84d1-481e-8860-71e4aed634f7")
+	)
+	(wire
+		(pts
+			(xy 46.482 163.322) (xy 46.482 179.578)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dea579a7-edda-49c8-a8e8-ceabf3f1edf6")
+	)
+	(wire
+		(pts
+			(xy 42.926 32.512) (xy 42.926 42.164)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e259fc43-d0e5-414e-9274-e2a4f9181352")
+	)
+	(wire
+		(pts
+			(xy 28.448 32.512) (xy 28.448 34.544)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e294af72-2a22-4ba2-9d26-d59894425741")
+	)
+	(wire
+		(pts
+			(xy 87.884 39.624) (xy 99.822 39.624)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3ea76e7-a6bd-40f8-a18c-2c4efc4cefff")
+	)
+	(wire
+		(pts
+			(xy 145.796 39.624) (xy 157.226 39.624)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4035d66-4fc2-4505-91c9-6ef6c3bc8ae1")
+	)
+	(wire
+		(pts
+			(xy 39.624 186.69) (xy 39.624 179.578)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec53144f-c94d-4b07-9edc-1893c168deb2")
+	)
+	(wire
+		(pts
+			(xy 90.424 42.164) (xy 102.362 42.164)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed97ebda-e810-4ec6-bb9d-0e9244df52ff")
+	)
+	(wire
+		(pts
+			(xy 121.92 32.512) (xy 121.92 39.624)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6094de5-448d-4354-bad4-5113ff159107")
+	)
+	(wire
+		(pts
+			(xy 53.34 179.578) (xy 67.31 179.578)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f98aacba-e818-4213-91d0-8d32a98f76b9")
+	)
+	(wire
+		(pts
+			(xy 99.568 123.698) (xy 91.948 123.698)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd5084e0-341e-421c-ad64-6288b236b581")
+	)
+	(wire
+		(pts
+			(xy 40.386 39.624) (xy 52.324 39.624)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffe857e4-db5d-4602-9df4-801dfa752ae6")
+	)
+	(global_label "+3V3"
+		(shape input)
+		(at 66.548 131.318 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "22e1b87a-9a37-4a70-bd8a-f4dca1dafbf7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 58.4828 131.318 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 99.568 123.698 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2f499f0e-43e0-4679-a82a-615b01c091ca")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 106.4237 123.698 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 27.686 42.164 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "31bd8e8d-7345-46bf-a8dc-8bff5641b178")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 20.8303 42.164 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 61.214 123.698 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3b458d58-52b4-4fcb-bca0-987802445902")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 54.3583 123.698 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "1_WIRE"
+		(shape input)
+		(at 66.548 128.778 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3b4eac41-3827-4c99-b187-029b1f91c312")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 56.9105 128.778 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+12V"
+		(shape input)
+		(at 61.214 121.158 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "43063c29-26ad-44b4-bef4-68f374eb117e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 53.1488 121.158 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+12V_COIL_OUT"
+		(shape input)
+		(at 105.664 174.752 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "54bd6789-b1f3-4cdd-8e54-0c7f4a81ea81")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 105.664 156.8896 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+12V"
+		(shape input)
+		(at 99.568 121.158 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5a3a0f94-47fc-41bc-8705-4acf87134385")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 107.6332 121.158 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+12V_COIL_IN"
+		(shape input)
+		(at 46.482 163.322 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "977c8f1b-26bd-4c07-8640-87ddc0cabb4e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 46.482 147.1529 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+12V"
+		(shape input)
+		(at 27.686 39.624 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b2ec7d8d-34d1-41d2-9c11-8c43f3c99449")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 19.6208 39.624 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 91.948 128.778 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e3366d15-17d6-47bc-8cef-b11dd04158cf")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 98.8037 128.778 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 40.386 34.544 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "083b04f0-1223-4f88-b83d-9eda2e525cd5")
+		(property "Reference" "TP10"
+			(at 38.354 35.052 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fan+"
+			(at 39.116 39.624 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
+			(at 45.466 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 45.466 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 40.386 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "74e840b4-3b44-4746-b849-c38dfb766b88")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "TP10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Kessler_Dynamic_Coil_Control:B2B-XH-A")
+		(at 30.988 24.892 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "13675127-fd91-41b4-9751-e925f02655a6")
+		(property "Reference" "J3"
+			(at 27.94 19.812 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "B2B-XH-A"
+			(at 24.638 21.082 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Kessler_Dynamic_Coil_Control:JST_B2B-XH-A"
+			(at 30.988 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eXH.pdf"
+			(at 30.988 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Connector Header Through Hole 2 position 0.098 (2.50mm)"
+			(at 30.988 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "JST Sales"
+			(at 30.988 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "7 mm"
+			(at 30.988 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "None"
+			(at 30.988 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Price" "None"
+			(at 30.988 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Check_prices" "https://www.snapeda.com/parts/B2B-XH-A/JST/view-part/?ref=eda"
+			(at 30.988 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 30.988 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "N/A"
+			(at 30.988 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SnapEDA_Link" "https://www.snapeda.com/parts/B2B-XH-A/JST/view-part/?ref=snap"
+			(at 30.988 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "B2B-XH-A"
+			(at 30.988 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Link" "https://www.digikey.in/en/products/detail/jst-sales-america-inc/B2B-XH-A/1651045"
+			(at 30.988 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "JST Sales America Inc."
+			(at 30.988 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "1"
+			(uuid "e6eaeb83-52e5-4129-beff-42aa10e01df1")
+		)
+		(pin "2"
+			(uuid "0c0bca02-3ac1-4593-8c75-f98ec42561f6")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 113.792 34.544 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "13e772dd-0533-4b57-b840-7b376cb716f1")
+		(property "Reference" "TP23"
+			(at 115.062 33.782 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fan-"
+			(at 115.062 39.624 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
+			(at 118.872 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 118.872 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 113.792 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ff8984e8-5222-40c9-886c-5cdd926401fd")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "TP23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Kessler_Dynamic_Coil_Control:B2B-XH-A")
+		(at 136.398 24.892 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "169fb6e8-5374-4a5f-8ae4-13d6298f73ca")
+		(property "Reference" "J20"
+			(at 133.35 19.812 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "B2B-XH-A"
+			(at 130.048 21.082 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Kessler_Dynamic_Coil_Control:JST_B2B-XH-A"
+			(at 136.398 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eXH.pdf"
+			(at 136.398 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Connector Header Through Hole 2 position 0.098 (2.50mm)"
+			(at 136.398 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "JST Sales"
+			(at 136.398 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "7 mm"
+			(at 136.398 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "None"
+			(at 136.398 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Price" "None"
+			(at 136.398 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Check_prices" "https://www.snapeda.com/parts/B2B-XH-A/JST/view-part/?ref=eda"
+			(at 136.398 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 136.398 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "N/A"
+			(at 136.398 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SnapEDA_Link" "https://www.snapeda.com/parts/B2B-XH-A/JST/view-part/?ref=snap"
+			(at 136.398 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "B2B-XH-A"
+			(at 136.398 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Link" "https://www.digikey.in/en/products/detail/jst-sales-america-inc/B2B-XH-A/1651045"
+			(at 136.398 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "JST Sales America Inc."
+			(at 136.398 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "1"
+			(uuid "904fd2c8-eb84-4cfd-aec6-91302151a179")
+		)
+		(pin "2"
+			(uuid "27bbc73a-ce7f-498c-9dc3-b7a081836d54")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "J20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 52.324 34.544 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1fe0ced3-1516-465a-96f5-fe3b2ce605d7")
+		(property "Reference" "TP12"
+			(at 50.292 35.052 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fan+"
+			(at 51.054 39.624 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
+			(at 57.404 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 57.404 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 52.324 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4297cf90-335c-46a0-a269-396dcbf19a81")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "TP12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Kessler_Dynamic_Coil_Control:B2B-XH-A")
+		(at 66.294 24.892 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "21f24e4c-41d0-4e4f-87d1-64cce386dd57")
+		(property "Reference" "J8"
+			(at 63.246 19.812 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "B2B-XH-A"
+			(at 59.944 21.082 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Kessler_Dynamic_Coil_Control:JST_B2B-XH-A"
+			(at 66.294 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eXH.pdf"
+			(at 66.294 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Connector Header Through Hole 2 position 0.098 (2.50mm)"
+			(at 66.294 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "JST Sales"
+			(at 66.294 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "7 mm"
+			(at 66.294 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "None"
+			(at 66.294 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Price" "None"
+			(at 66.294 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Check_prices" "https://www.snapeda.com/parts/B2B-XH-A/JST/view-part/?ref=eda"
+			(at 66.294 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 66.294 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "N/A"
+			(at 66.294 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SnapEDA_Link" "https://www.snapeda.com/parts/B2B-XH-A/JST/view-part/?ref=snap"
+			(at 66.294 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "B2B-XH-A"
+			(at 66.294 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Link" "https://www.digikey.in/en/products/detail/jst-sales-america-inc/B2B-XH-A/1651045"
+			(at 66.294 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "JST Sales America Inc."
+			(at 66.294 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "1"
+			(uuid "a5e001e4-8cd3-44cb-a758-4bc4fc2955ce")
+		)
+		(pin "2"
+			(uuid "31d58d33-ae3d-4936-9c80-7dd26c9297a1")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "J8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Kessler_Dynamic_Coil_Control:B2B-XH-A")
+		(at 102.362 24.892 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2262f85e-1e92-4bc5-840d-ccf7419780a3")
+		(property "Reference" "J15"
+			(at 99.314 19.812 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "B2B-XH-A"
+			(at 96.012 21.082 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Kessler_Dynamic_Coil_Control:JST_B2B-XH-A"
+			(at 102.362 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eXH.pdf"
+			(at 102.362 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Connector Header Through Hole 2 position 0.098 (2.50mm)"
+			(at 102.362 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "JST Sales"
+			(at 102.362 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "7 mm"
+			(at 102.362 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "None"
+			(at 102.362 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Price" "None"
+			(at 102.362 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Check_prices" "https://www.snapeda.com/parts/B2B-XH-A/JST/view-part/?ref=eda"
+			(at 102.362 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 102.362 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "N/A"
+			(at 102.362 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SnapEDA_Link" "https://www.snapeda.com/parts/B2B-XH-A/JST/view-part/?ref=snap"
+			(at 102.362 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "B2B-XH-A"
+			(at 102.362 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Link" "https://www.digikey.in/en/products/detail/jst-sales-america-inc/B2B-XH-A/1651045"
+			(at 102.362 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "JST Sales America Inc."
+			(at 102.362 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "1"
+			(uuid "02795b34-7173-41fa-9f53-e78a8ca0c24d")
+		)
+		(pin "2"
+			(uuid "689d111d-788c-41a5-9f19-a13490ca467b")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "J15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 28.448 34.544 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "236ec443-5ab0-4a90-8c48-531d506dd5dc")
+		(property "Reference" "TP8"
+			(at 26.67 35.56 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fan+"
+			(at 29.718 39.37 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
+			(at 33.528 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 33.528 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 28.448 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f0f0f3b0-34a2-400a-974a-0e9ee5c0199f")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "TP8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 145.796 34.544 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "375379f6-bbbd-430f-9bd3-c1db9f172ae0")
+		(property "Reference" "TP28"
+			(at 143.764 35.052 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fan+"
+			(at 144.526 39.624 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
+			(at 150.876 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 150.876 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 145.796 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a71c80bc-ecc0-456a-b335-1d8edebb5a05")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "TP28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Screw_Terminal_01x01")
+		(at 25.4 191.77 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "458d16ed-1df6-4afd-b0ab-c97eeb1a29dc")
+		(property "Reference" "J2"
+			(at 27.94 190.4999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "+12V_IN"
+			(at 27.94 193.0399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TerminalBlock_Wuerth:Wuerth_REDCUBE-THR_WP-THRBU_74650074_THR"
+			(at 25.4 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/74650074R.pdf"
+			(at 25.4 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic screw terminal, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 25.4 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74650074R"
+			(at 25.4 191.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Link" "https://www.digikey.in/en/products/detail/w%C3%BCrth-elektronik/74650074R/6643979?s=N4IgTCBcDaIOwBYBsBWADGxAlEBdAvkA"
+			(at 25.4 191.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price per piece" "390"
+			(at 25.4 191.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5e6db575-b1e5-4ac5-a169-b2ada0aef1cf")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Screw_Terminal_01x01")
+		(at 39.624 191.77 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4dd36b30-67d6-41ba-bd1d-b7377f30ecc9")
+		(property "Reference" "J4"
+			(at 42.164 190.4999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "+12V_IN"
+			(at 42.164 193.0399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TerminalBlock_Wuerth:Wuerth_REDCUBE-THR_WP-THRBU_74650074_THR"
+			(at 39.624 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/74650074R.pdf"
+			(at 39.624 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic screw terminal, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 39.624 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74650074R"
+			(at 39.624 191.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Link" "https://www.digikey.in/en/products/detail/w%C3%BCrth-elektronik/74650074R/6643979?s=N4IgTCBcDaIOwBYBsBWADGxAlEBdAvkA"
+			(at 39.624 191.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price per piece" "390"
+			(at 39.624 191.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cead88b3-98a9-475b-baad-4d608479891d")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Kessler_Dynamic_Coil_Control:B2B-XH-A")
+		(at 113.792 24.892 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5530e9e6-cad1-4c17-9a0e-95c9c4685d35")
+		(property "Reference" "J17"
+			(at 110.744 19.812 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "B2B-XH-A"
+			(at 107.442 21.082 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Kessler_Dynamic_Coil_Control:JST_B2B-XH-A"
+			(at 113.792 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eXH.pdf"
+			(at 113.792 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Connector Header Through Hole 2 position 0.098 (2.50mm)"
+			(at 113.792 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "JST Sales"
+			(at 113.792 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "7 mm"
+			(at 113.792 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "None"
+			(at 113.792 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Price" "None"
+			(at 113.792 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Check_prices" "https://www.snapeda.com/parts/B2B-XH-A/JST/view-part/?ref=eda"
+			(at 113.792 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 113.792 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "N/A"
+			(at 113.792 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SnapEDA_Link" "https://www.snapeda.com/parts/B2B-XH-A/JST/view-part/?ref=snap"
+			(at 113.792 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "B2B-XH-A"
+			(at 113.792 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Link" "https://www.digikey.in/en/products/detail/jst-sales-america-inc/B2B-XH-A/1651045"
+			(at 113.792 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "JST Sales America Inc."
+			(at 113.792 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "1"
+			(uuid "86c16e14-7be2-47f3-83f5-8a7147a4f627")
+		)
+		(pin "2"
+			(uuid "b0fc0ad2-58f2-4d46-8a0e-e279a04edd14")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "J17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Kessler_Dynamic_Coil_Control:B2B-XH-A")
+		(at 124.46 24.892 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5e6a8397-8c26-4897-87f1-3a5f47e9aba2")
+		(property "Reference" "J18"
+			(at 121.412 19.812 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "B2B-XH-A"
+			(at 118.11 21.082 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Kessler_Dynamic_Coil_Control:JST_B2B-XH-A"
+			(at 124.46 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eXH.pdf"
+			(at 124.46 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Connector Header Through Hole 2 position 0.098 (2.50mm)"
+			(at 124.46 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "JST Sales"
+			(at 124.46 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "7 mm"
+			(at 124.46 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "None"
+			(at 124.46 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Price" "None"
+			(at 124.46 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Check_prices" "https://www.snapeda.com/parts/B2B-XH-A/JST/view-part/?ref=eda"
+			(at 124.46 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 124.46 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "N/A"
+			(at 124.46 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SnapEDA_Link" "https://www.snapeda.com/parts/B2B-XH-A/JST/view-part/?ref=snap"
+			(at 124.46 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "B2B-XH-A"
+			(at 124.46 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Link" "https://www.digikey.in/en/products/detail/jst-sales-america-inc/B2B-XH-A/1651045"
+			(at 124.46 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "JST Sales America Inc."
+			(at 124.46 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "1"
+			(uuid "f19cd398-ee8a-4216-9785-520b919121ed")
+		)
+		(pin "2"
+			(uuid "c8406b1a-5839-451d-a89b-8ccbe0d3d084")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "J18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 54.864 34.544 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5ed36ac2-9f87-4e8a-8228-e995f3482c45")
+		(property "Reference" "TP13"
+			(at 56.134 33.782 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fan-"
+			(at 56.134 39.624 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
+			(at 59.944 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.944 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 54.864 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e96a1e77-9c7c-4888-b473-e46f66275035")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "TP13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Kessler_Dynamic_Coil_Control:B2B-XH-A")
+		(at 159.766 24.892 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5fdad1b2-31d6-48ea-8e5a-a048dafb846a")
+		(property "Reference" "J22"
+			(at 156.718 19.812 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "B2B-XH-A"
+			(at 153.416 21.082 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Kessler_Dynamic_Coil_Control:JST_B2B-XH-A"
+			(at 159.766 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eXH.pdf"
+			(at 159.766 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Connector Header Through Hole 2 position 0.098 (2.50mm)"
+			(at 159.766 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "JST Sales"
+			(at 159.766 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "7 mm"
+			(at 159.766 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "None"
+			(at 159.766 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Price" "None"
+			(at 159.766 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Check_prices" "https://www.snapeda.com/parts/B2B-XH-A/JST/view-part/?ref=eda"
+			(at 159.766 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 159.766 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "N/A"
+			(at 159.766 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SnapEDA_Link" "https://www.snapeda.com/parts/B2B-XH-A/JST/view-part/?ref=snap"
+			(at 159.766 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "B2B-XH-A"
+			(at 159.766 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Link" "https://www.digikey.in/en/products/detail/jst-sales-america-inc/B2B-XH-A/1651045"
+			(at 159.766 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "JST Sales America Inc."
+			(at 159.766 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "1"
+			(uuid "82e0cae6-20b6-4853-a6d0-36fd3f15dc69")
+		)
+		(pin "2"
+			(uuid "8775ea83-2f00-479a-a7ff-e55bf09c70ea")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "J22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Screw_Terminal_01x01")
+		(at 84.836 192.024 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "601aa6e8-6ba9-45a5-8eff-5ffa7372ab17")
+		(property "Reference" "J12"
+			(at 87.376 190.7539 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "+12V_OUT"
+			(at 87.376 193.2939 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TerminalBlock_Wuerth:Wuerth_REDCUBE-THR_WP-THRBU_74650074_THR"
+			(at 84.836 192.024 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/74650074R.pdf"
+			(at 84.836 192.024 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic screw terminal, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 84.836 192.024 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74650074R"
+			(at 84.836 192.024 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Link" "https://www.digikey.in/en/products/detail/w%C3%BCrth-elektronik/74650074R/6643979?s=N4IgTCBcDaIOwBYBsBWADGxAlEBdAvkA"
+			(at 84.836 192.024 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price per piece" "390"
+			(at 84.836 192.024 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "375af0fc-9aa6-4d2d-a08e-c427ce409a9b")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "J12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 102.362 34.544 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "61a261f3-09df-4390-ac24-9f273dd23579")
+		(property "Reference" "TP21"
+			(at 103.632 33.782 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fan-"
+			(at 103.632 39.624 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
+			(at 107.442 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 107.442 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 102.362 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a88d2a1a-253e-49ec-89f4-ff05e0701d77")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "TP21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 124.46 34.544 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6ebce5cd-fa1e-436a-9400-327160ea2ac8")
+		(property "Reference" "TP25"
+			(at 127.508 34.29 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fan-"
+			(at 125.73 39.624 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
+			(at 129.54 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 124.46 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "79c46484-b42e-4a55-b55c-fa0c228b588f")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "TP25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 136.398 34.544 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7086f05d-6bef-4a0e-a08a-1833bf5604d2")
+		(property "Reference" "TP27"
+			(at 139.192 34.29 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fan-"
+			(at 137.668 39.624 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
+			(at 141.478 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 141.478 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 136.398 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "02076929-e8c9-4096-a06d-500b1c688ab6")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "TP27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 78.486 34.544 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "70e6eeac-3e23-4a69-a005-a0ca17c23de5")
+		(property "Reference" "TP17"
+			(at 79.756 33.782 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fan-"
+			(at 79.756 39.624 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
+			(at 83.566 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.566 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 78.486 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "df33a6c8-6ce3-4709-ab3d-ec484e32f32c")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "TP17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 157.226 34.544 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7cc5ce35-a7d3-4deb-857a-379eee59e62b")
+		(property "Reference" "TP30"
+			(at 155.194 35.052 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fan+"
+			(at 155.956 39.624 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
+			(at 162.306 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 162.306 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 157.226 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "183bc65f-4582-4dff-a2ee-dd4286330696")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "TP30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 30.988 34.544 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7ff1b703-764d-46fa-8430-07d03547958e")
+		(property "Reference" "TP9"
+			(at 32.258 33.528 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fan-"
+			(at 32.004 39.624 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
+			(at 36.068 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 36.068 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 30.988 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0d43ea7f-d8c3-4833-a399-217e627c3fab")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "TP9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 121.92 34.544 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "89dcb16d-7da9-4e73-9d62-30a5e9ac014b")
+		(property "Reference" "TP24"
+			(at 119.888 35.052 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fan+"
+			(at 120.65 39.624 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
+			(at 127 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 121.92 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6b55c9a6-e670-465a-8941-5abba5df4ed7")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "TP24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Screw_Terminal_01x01")
+		(at 126.746 192.024 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "92387ca2-d5ff-4575-89ef-4aabadf8d082")
+		(property "Reference" "J19"
+			(at 129.286 190.7539 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "+12V_OUT"
+			(at 129.286 193.2939 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TerminalBlock_Wuerth:Wuerth_REDCUBE-THR_WP-THRBU_74650074_THR"
+			(at 126.746 192.024 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/74650074R.pdf"
+			(at 126.746 192.024 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic screw terminal, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 126.746 192.024 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74650074R"
+			(at 126.746 192.024 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Link" "https://www.digikey.in/en/products/detail/w%C3%BCrth-elektronik/74650074R/6643979?s=N4IgTCBcDaIOwBYBsBWADGxAlEBdAvkA"
+			(at 126.746 192.024 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price per piece" "390"
+			(at 126.746 192.024 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dcf0fd9f-06b6-4a10-822d-9d766c39030e")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "J19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 87.884 34.544 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "952d1c67-4a27-47c5-ad5d-75bd82ddc47f")
+		(property "Reference" "TP18"
+			(at 85.852 35.052 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fan+"
+			(at 86.614 39.624 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
+			(at 92.964 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 92.964 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 87.884 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b19a1eed-592c-4dcd-8a6a-56f8c817c782")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "TP18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 133.858 34.544 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "958f129a-5dfd-4ae1-ac9f-1f3421e9e73a")
+		(property "Reference" "TP26"
+			(at 131.826 35.052 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fan+"
+			(at 132.588 39.624 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
+			(at 138.938 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 138.938 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 133.858 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d108c326-6e52-4a5e-a583-21822bd6c1e1")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "TP26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Screw_Terminal_01x01")
+		(at 53.34 191.77 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "acb0f96a-68ad-44a4-b808-558682124cbd")
+		(property "Reference" "J6"
+			(at 55.88 190.4999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "+12V_IN"
+			(at 55.88 193.0399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TerminalBlock_Wuerth:Wuerth_REDCUBE-THR_WP-THRBU_74650074_THR"
+			(at 53.34 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/74650074R.pdf"
+			(at 53.34 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic screw terminal, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 53.34 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74650074R"
+			(at 53.34 191.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Link" "https://www.digikey.in/en/products/detail/w%C3%BCrth-elektronik/74650074R/6643979?s=N4IgTCBcDaIOwBYBsBWADGxAlEBdAvkA"
+			(at 53.34 191.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price per piece" "390"
+			(at 53.34 191.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d0657bb5-a4ab-4502-9e9b-db45d9ec550c")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "J6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Kessler_Dynamic_Coil_Control:D_SUB_9PIN_PLUG_5788792-1")
+		(at 79.248 113.538 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ad3870b1-b699-4cda-963f-bd9cb443d144")
+		(property "Reference" "J11"
+			(at 82.3661 113.284 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "9PIN_Control"
+			(at 82.3661 115.824 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Kessler_Dynamic_Coil_Control:D_SUB_9PIN_PLUG_57887921"
+			(at -10.592 135.128 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=5788792&DocType=Customer+Drawing&DocLang=English"
+			(at -110.592 135.128 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "Plug, Board-to-Board, 9 Position, 2.28 mm [.089 in] Centerline, 2 Row, 1 Shell Size, Round, Standard Profile, Right Angle, PCB D-Sub Connectors"
+			(at 79.248 113.538 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" "12.93"
+			(at -310.592 135.128 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Name" "TE Connectivity"
+			(at -410.592 135.128 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "MPN" "5788792-1"
+			(at -510.592 135.128 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Part Number" "571-5788792-1"
+			(at -610.592 135.128 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/TE-Connectivity/5788792-1?qs=3NVJH8%2FxV28u%252BRO240IFww%3D%3D"
+			(at -710.592 135.128 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Part Number" "5788792-1"
+			(at -810.592 135.128 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/5788792-1_1/te-connectivity.html?utm_currency=USD&region=europe"
+			(at -910.592 135.128 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Link" "https://www.digikey.in/en/products/detail/te-connectivity-amp-connectors/5788792-1/1279841?s=N4IgTCBcDaIKwHYAcSEE4wFoCMIC6AvkA"
+			(at 79.248 113.538 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price per piece" "500"
+			(at 79.248 113.538 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "05858f9c-129d-465a-ae73-7575c7f060f4")
+		)
+		(pin "2"
+			(uuid "2e2ef1cb-6546-4274-ab2d-093692862214")
+		)
+		(pin "8"
+			(uuid "5264e8d1-553d-4822-9bcc-845ad9a17267")
+		)
+		(pin "10"
+			(uuid "e7432c43-9c0b-439c-bbc1-7b08f872f152")
+		)
+		(pin "6"
+			(uuid "341bc7e8-bff3-4fdf-af56-24259a9c9d0a")
+		)
+		(pin "3"
+			(uuid "9690dd10-7dc8-43bd-bbaf-1951d09423f4")
+		)
+		(pin "7"
+			(uuid "510f7049-22cb-48b7-bcbb-dd233025cc91")
+		)
+		(pin "11"
+			(uuid "43d59cbc-67c6-441e-bee5-ba23912922cc")
+		)
+		(pin "9"
+			(uuid "594518b8-8b8e-483c-9545-498561cce7e6")
+		)
+		(pin "5"
+			(uuid "7c190e2d-62cc-495b-9cfe-c23fe91a47dc")
+		)
+		(pin "4"
+			(uuid "da01ab53-9b9d-4a0e-8b91-413094f09502")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "J11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Kessler_Dynamic_Coil_Control:B2B-XH-A")
+		(at 42.926 24.892 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b8505d0a-82c0-4514-a963-e8b6a554ef21")
+		(property "Reference" "J5"
+			(at 39.878 19.812 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "B2B-XH-A"
+			(at 36.576 21.082 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Kessler_Dynamic_Coil_Control:JST_B2B-XH-A"
+			(at 42.926 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eXH.pdf"
+			(at 42.926 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Connector Header Through Hole 2 position 0.098 (2.50mm)"
+			(at 42.926 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "JST Sales"
+			(at 42.926 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "7 mm"
+			(at 42.926 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "None"
+			(at 42.926 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Price" "None"
+			(at 42.926 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Check_prices" "https://www.snapeda.com/parts/B2B-XH-A/JST/view-part/?ref=eda"
+			(at 42.926 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 42.926 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "N/A"
+			(at 42.926 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SnapEDA_Link" "https://www.snapeda.com/parts/B2B-XH-A/JST/view-part/?ref=snap"
+			(at 42.926 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "B2B-XH-A"
+			(at 42.926 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Link" "https://www.digikey.in/en/products/detail/jst-sales-america-inc/B2B-XH-A/1651045"
+			(at 42.926 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "JST Sales America Inc."
+			(at 42.926 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "1"
+			(uuid "fd98d6f4-86c4-477e-8af1-19dea847d2b3")
+		)
+		(pin "2"
+			(uuid "3e03261d-c32a-423d-8ac8-6b402e14346d")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 42.926 34.544 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c00a4c57-1aa4-4542-bbd4-4481f786bdcb")
+		(property "Reference" "TP11"
+			(at 44.196 33.782 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fan-"
+			(at 44.196 39.624 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
+			(at 48.006 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.006 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 42.926 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e07e666c-6df0-4a82-98ae-9ca73b688f1e")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "TP11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Kessler_Dynamic_Coil_Control:B2B-XH-A")
+		(at 90.424 24.892 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c35a26cc-279f-460d-9781-e4a37559c756")
+		(property "Reference" "J13"
+			(at 87.376 19.812 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "B2B-XH-A"
+			(at 84.074 21.082 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Kessler_Dynamic_Coil_Control:JST_B2B-XH-A"
+			(at 90.424 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eXH.pdf"
+			(at 90.424 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Connector Header Through Hole 2 position 0.098 (2.50mm)"
+			(at 90.424 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "JST Sales"
+			(at 90.424 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "7 mm"
+			(at 90.424 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "None"
+			(at 90.424 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Price" "None"
+			(at 90.424 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Check_prices" "https://www.snapeda.com/parts/B2B-XH-A/JST/view-part/?ref=eda"
+			(at 90.424 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 90.424 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "N/A"
+			(at 90.424 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SnapEDA_Link" "https://www.snapeda.com/parts/B2B-XH-A/JST/view-part/?ref=snap"
+			(at 90.424 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "B2B-XH-A"
+			(at 90.424 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Link" "https://www.digikey.in/en/products/detail/jst-sales-america-inc/B2B-XH-A/1651045"
+			(at 90.424 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "JST Sales America Inc."
+			(at 90.424 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "1"
+			(uuid "5aec552c-27f8-4488-b507-1361cf334c0c")
+		)
+		(pin "2"
+			(uuid "9bc4cbc2-d8a5-4613-9aa5-a42418406e5a")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "J13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Screw_Terminal_01x01")
+		(at 112.776 192.024 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c6dab170-6043-4b47-9a0a-242a20428c24")
+		(property "Reference" "J16"
+			(at 115.316 190.7539 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "+12V_OUT"
+			(at 115.316 193.2939 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TerminalBlock_Wuerth:Wuerth_REDCUBE-THR_WP-THRBU_74650074_THR"
+			(at 112.776 192.024 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/74650074R.pdf"
+			(at 112.776 192.024 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic screw terminal, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 112.776 192.024 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74650074R"
+			(at 112.776 192.024 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Link" "https://www.digikey.in/en/products/detail/w%C3%BCrth-elektronik/74650074R/6643979?s=N4IgTCBcDaIOwBYBsBWADGxAlEBdAvkA"
+			(at 112.776 192.024 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price per piece" "390"
+			(at 112.776 192.024 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "547bc444-df05-47ba-84dc-f9559ef20f42")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "J16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Kessler_Dynamic_Coil_Control:B2B-XH-A")
+		(at 148.336 24.892 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d360532a-2a70-4906-83ef-cfc5fe7070dc")
+		(property "Reference" "J21"
+			(at 145.288 19.812 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "B2B-XH-A"
+			(at 141.986 21.082 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Kessler_Dynamic_Coil_Control:JST_B2B-XH-A"
+			(at 148.336 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eXH.pdf"
+			(at 148.336 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Connector Header Through Hole 2 position 0.098 (2.50mm)"
+			(at 148.336 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "JST Sales"
+			(at 148.336 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "7 mm"
+			(at 148.336 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "None"
+			(at 148.336 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Price" "None"
+			(at 148.336 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Check_prices" "https://www.snapeda.com/parts/B2B-XH-A/JST/view-part/?ref=eda"
+			(at 148.336 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 148.336 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "N/A"
+			(at 148.336 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SnapEDA_Link" "https://www.snapeda.com/parts/B2B-XH-A/JST/view-part/?ref=snap"
+			(at 148.336 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "B2B-XH-A"
+			(at 148.336 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Link" "https://www.digikey.in/en/products/detail/jst-sales-america-inc/B2B-XH-A/1651045"
+			(at 148.336 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "JST Sales America Inc."
+			(at 148.336 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "1"
+			(uuid "ca9e0829-5979-4fb4-af05-a9757d8d11c4")
+		)
+		(pin "2"
+			(uuid "e7e654f9-3368-405f-b40a-a6b0428c7e38")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "J21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 111.252 34.544 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d363cc9c-1ef0-4855-b42b-ec405321d345")
+		(property "Reference" "TP22"
+			(at 109.22 35.052 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fan+"
+			(at 109.982 39.624 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
+			(at 116.332 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.332 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 111.252 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0cf6a9a5-1904-4206-a2f6-dd992407ec8c")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "TP22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 63.754 34.544 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "da82f506-f129-4753-8eef-27850c20e008")
+		(property "Reference" "TP14"
+			(at 61.722 35.052 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fan+"
+			(at 62.484 39.624 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
+			(at 68.834 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.834 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 63.754 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "75f094f5-1d45-4618-ada1-43b44d74888c")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "TP14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Screw_Terminal_01x01")
+		(at 67.31 191.77 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "df7b8820-935a-40e3-b2c1-feb4fc616ff6")
+		(property "Reference" "J9"
+			(at 69.85 190.4999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "+12V_IN"
+			(at 69.85 193.0399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TerminalBlock_Wuerth:Wuerth_REDCUBE-THR_WP-THRBU_74650074_THR"
+			(at 67.31 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/74650074R.pdf"
+			(at 67.31 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic screw terminal, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 67.31 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74650074R"
+			(at 67.31 191.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Link" "https://www.digikey.in/en/products/detail/w%C3%BCrth-elektronik/74650074R/6643979?s=N4IgTCBcDaIOwBYBsBWADGxAlEBdAvkA"
+			(at 67.31 191.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price per piece" "390"
+			(at 67.31 191.77 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c7d48c2a-8cd5-41be-ac68-f25d5e6ee4ea")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "J9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 66.294 34.544 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e824ea8e-b2cd-4d49-aebe-be0494c8f9e0")
+		(property "Reference" "TP15"
+			(at 67.564 33.782 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fan-"
+			(at 67.564 39.624 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
+			(at 71.374 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.374 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 66.294 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b1870df4-c209-4177-8c08-9416e3d865da")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "TP15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 148.336 34.544 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "eea76c45-2b8e-411d-8c9d-a9dab7158967")
+		(property "Reference" "TP29"
+			(at 150.622 34.544 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fan-"
+			(at 149.606 39.624 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
+			(at 153.416 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.416 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 148.336 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1d3d4fa3-f71e-459e-937c-d64d8f8a1ef7")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "TP29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Kessler_Dynamic_Coil_Control:B2B-XH-A")
+		(at 78.486 24.892 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "efac84bf-1bd4-48ba-bb38-8fc7a5e4e612")
+		(property "Reference" "J10"
+			(at 75.438 19.812 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "B2B-XH-A"
+			(at 72.136 21.082 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Kessler_Dynamic_Coil_Control:JST_B2B-XH-A"
+			(at 78.486 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eXH.pdf"
+			(at 78.486 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Connector Header Through Hole 2 position 0.098 (2.50mm)"
+			(at 78.486 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "JST Sales"
+			(at 78.486 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "7 mm"
+			(at 78.486 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "None"
+			(at 78.486 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Price" "None"
+			(at 78.486 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Check_prices" "https://www.snapeda.com/parts/B2B-XH-A/JST/view-part/?ref=eda"
+			(at 78.486 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 78.486 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "N/A"
+			(at 78.486 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SnapEDA_Link" "https://www.snapeda.com/parts/B2B-XH-A/JST/view-part/?ref=snap"
+			(at 78.486 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "B2B-XH-A"
+			(at 78.486 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Link" "https://www.digikey.in/en/products/detail/jst-sales-america-inc/B2B-XH-A/1651045"
+			(at 78.486 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "JST Sales America Inc."
+			(at 78.486 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "1"
+			(uuid "bd8ef0d4-3321-4bf4-a7f2-d9cb3c62e285")
+		)
+		(pin "2"
+			(uuid "f5d506b5-f97d-418b-86fc-5987f1cd8c85")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "J10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Screw_Terminal_01x01")
+		(at 99.06 192.024 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f0ede03c-6afc-4e26-9cc2-7c3e3bf72b49")
+		(property "Reference" "J14"
+			(at 101.6 190.7539 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "+12V_OUT"
+			(at 101.6 193.2939 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TerminalBlock_Wuerth:Wuerth_REDCUBE-THR_WP-THRBU_74650074_THR"
+			(at 99.06 192.024 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/74650074R.pdf"
+			(at 99.06 192.024 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic screw terminal, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 99.06 192.024 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74650074R"
+			(at 99.06 192.024 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Link" "https://www.digikey.in/en/products/detail/w%C3%BCrth-elektronik/74650074R/6643979?s=N4IgTCBcDaIOwBYBsBWADGxAlEBdAvkA"
+			(at 99.06 192.024 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price per piece" "390"
+			(at 99.06 192.024 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a5e73993-8e36-4aa0-81a0-f2236abf1f42")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "J14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 99.822 34.544 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f3abc95a-63fc-4ca0-8ad3-9d99332adfaa")
+		(property "Reference" "TP20"
+			(at 97.79 35.052 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fan+"
+			(at 98.552 39.624 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
+			(at 104.902 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.902 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 99.822 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "521e3ca1-5564-4453-b7f9-62e28d0d949a")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "TP20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 75.946 34.544 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f57dbdaf-f361-42ae-aec4-ec135eb746f0")
+		(property "Reference" "TP16"
+			(at 73.914 35.052 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fan+"
+			(at 74.676 39.624 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
+			(at 81.026 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 81.026 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 75.946 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7f63011f-865b-404b-a7ed-c43ed03d560c")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "TP16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 90.424 34.544 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f6596203-e373-4c5f-87fd-1a1224239e87")
+		(property "Reference" "TP19"
+			(at 91.694 33.782 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fan-"
+			(at 91.694 39.624 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
+			(at 95.504 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 95.504 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 90.424 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "88a402b2-0e62-4658-80de-4fe3a0805c0a")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "TP19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Kessler_Dynamic_Coil_Control:B2B-XH-A")
+		(at 54.864 24.892 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fdf6255e-359d-4766-a4df-674845ba8bba")
+		(property "Reference" "J7"
+			(at 51.816 19.812 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "B2B-XH-A"
+			(at 48.514 21.082 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Kessler_Dynamic_Coil_Control:JST_B2B-XH-A"
+			(at 54.864 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eXH.pdf"
+			(at 54.864 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Connector Header Through Hole 2 position 0.098 (2.50mm)"
+			(at 54.864 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "JST Sales"
+			(at 54.864 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "7 mm"
+			(at 54.864 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "None"
+			(at 54.864 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Price" "None"
+			(at 54.864 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Check_prices" "https://www.snapeda.com/parts/B2B-XH-A/JST/view-part/?ref=eda"
+			(at 54.864 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 54.864 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "N/A"
+			(at 54.864 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SnapEDA_Link" "https://www.snapeda.com/parts/B2B-XH-A/JST/view-part/?ref=snap"
+			(at 54.864 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "B2B-XH-A"
+			(at 54.864 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Link" "https://www.digikey.in/en/products/detail/jst-sales-america-inc/B2B-XH-A/1651045"
+			(at 54.864 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "JST Sales America Inc."
+			(at 54.864 24.892 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "1"
+			(uuid "a80f683b-865a-4d64-af64-38f901f77399")
+		)
+		(pin "2"
+			(uuid "10b6863a-69c0-4fa3-9744-289e42d23e5e")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "J7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 159.766 34.544 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fedddd47-0269-4636-bb32-3a3f5e7d4749")
+		(property "Reference" "TP31"
+			(at 162.814 34.544 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fan-"
+			(at 161.036 39.624 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
+			(at 164.846 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 164.846 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 159.766 34.544 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "853c5b59-0b6a-44a3-bcfc-0c043c7fae9f")
+		)
+		(instances
+			(project "Coil_Control"
+				(path "/bef4bb8f-129a-4c07-a96b-889543ae3bfe/4f894f1a-1a4a-43dc-9087-16b2f46fc9d0"
+					(reference "TP31")
+					(unit 1)
+				)
+			)
+		)
+	)
+)

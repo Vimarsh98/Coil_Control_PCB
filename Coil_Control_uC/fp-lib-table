@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Kessler_Dynamic_uC_Coil_Control") (type "KiCad") (uri "D:/Personal Project/Freelancing/Ishan Patel/19_Coil_Model/Coil_Control_PCB/Coil_Control/lib/Kessler_Dynamic_Coil_Control.pretty") (options "") (descr ""))
+)

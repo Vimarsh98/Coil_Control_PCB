@@ -1,0 +1,13 @@
+Developement_Checklist
+
+
+19 Coil_Control_logic
+
+Current Sense using INA228.
+Current Sense from BTS7960.
+12 Fan interface of 12 V.
+PWM_Control for each coils.
+Temperature Sensor for sensing Coil and Driver Temperature: Total 38 (1_Wire) Sensor using DS18B20.
++12V to +5 V Converter.
++5V to +3.3V Converter.
+Two inputs in PCB for +12 V PSU and +12 V SMPS with step of 83 A.

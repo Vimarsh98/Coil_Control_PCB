@@ -1,0 +1,5203 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "380752ab-fa14-4c04-bfae-2296a6621849")
+	(paper "A4")
+	(lib_symbols
+		(symbol "Device:C_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.254 1.778 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Small"
+				(at 0.254 -2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor, small symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "capacitor cap"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Small_0_1"
+				(polyline
+					(pts
+						(xy -1.524 0.508) (xy 1.524 0.508)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -0.508) (xy 1.524 -0.508)
+					)
+					(stroke
+						(width 0.3302)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_Small_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(property "Value" "R_Small"
+				(at 1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor, small symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_Small_0_1"
+				(rectangle
+					(start -0.762 1.778)
+					(end 0.762 -1.778)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_Small_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 0.762)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 0.762)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Harness_Control_Card:NTS0102DP-Q100H"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -10.1843 10.6935 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "NTS0102DP-Q100H"
+				(at -10.1841 -12.7301 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "harness_control:SOP8P65_300X400X110L40X30N"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Voltage Level Translator Bidirectional 1 Circuit 2 Channel 50Mbps 8-TSSOP"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MF" "NXP USA"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Package" "TSSOP8-8 Nexperia USA Inc."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Price" "None"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Check_prices" "https://www.snapeda.com/parts/NTS0102DP-Q100H/NXP+Semiconductors/view-part/?ref=eda"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "SnapEDA_Link" "https://www.snapeda.com/parts/NTS0102DP-Q100H/NXP+Semiconductors/view-part/?ref=snap"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MP" "NTS0102DP-Q100H"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Availability" "In Stock"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "NXP SEMICONDUCTORS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "NTS0102DP-Q100H_0_0"
+				(rectangle
+					(start -10.16 -10.16)
+					(end 10.16 10.16)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 -2.54 180)
+					(length 2.54)
+					(name "B2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 12.7 -7.62 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 12.7 7.62 180)
+					(length 2.54)
+					(name "VCC(A)"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 -2.54 0)
+					(length 2.54)
+					(name "A2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 2.54 0)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -12.7 7.62 0)
+					(length 2.54)
+					(name "OE"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 12.7 5.08 180)
+					(length 2.54)
+					(name "VCC(B)"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 0 180)
+					(length 2.54)
+					(name "B1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text_box "I2C_Buffer_1"
+		(exclude_from_sim no)
+		(at 12.7 12.7 0)
+		(size 127.254 66.294)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "2ce9768a-ee53-43d2-967a-4f3726de2852")
+	)
+	(text_box "I2C_Buffer_2"
+		(exclude_from_sim no)
+		(at 139.954 12.7 0)
+		(size 133.35 66.294)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "49e2e7c8-1808-43a2-91ae-49bc364a6441")
+	)
+	(text_box "I2C_Buffer_3"
+		(exclude_from_sim no)
+		(at 12.7 78.994 0)
+		(size 127.254 66.04)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "97043f6f-c4e2-48de-8e13-ac50855f0e04")
+	)
+	(text_box "I2C_Buffer_3"
+		(exclude_from_sim no)
+		(at 139.954 78.994 0)
+		(size 133.35 66.04)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "c4138dc5-eb8a-4948-8e43-69c4dd9a0c3a")
+	)
+	(junction
+		(at 238.252 40.894)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "067891f9-f16a-4658-95f9-a0128bd140c9")
+	)
+	(junction
+		(at 230.886 115.316)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0ab3b308-7fb0-4ab6-9df0-bf55ae519bc1")
+	)
+	(junction
+		(at 82.55 106.426)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "15bc3ca3-1ea1-47b9-b967-d36d3d730b99")
+	)
+	(junction
+		(at 82.296 37.084)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "254c1397-4a92-4b97-83ca-5a283ae210f3")
+	)
+	(junction
+		(at 237.998 106.172)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "33c6c7c2-6274-407e-920e-ded5d712d127")
+	)
+	(junction
+		(at 233.426 37.338)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "36ea0b7e-770b-43fe-8abe-1697d1202365")
+	)
+	(junction
+		(at 87.376 106.426)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3efdc29f-23b8-4d1b-b8ef-b26473fabb39")
+	)
+	(junction
+		(at 233.172 102.616)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4839724c-18be-4d39-8b3a-b56b7c6f3237")
+	)
+	(junction
+		(at 238.252 47.498)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4e23e73c-4da7-4eab-a4f5-2ebf4b7a9266")
+	)
+	(junction
+		(at 237.998 112.776)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5b3fa342-7687-4b47-b67f-887bc8acf9cd")
+	)
+	(junction
+		(at 78.994 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "62ba3074-ee3f-45b7-9f34-bee8bda2e698")
+	)
+	(junction
+		(at 233.426 40.894)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "933654a0-4470-4388-bb37-b36586e142aa")
+	)
+	(junction
+		(at 87.376 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9e2f593f-2bd7-465b-b84c-b12f47d397dd")
+	)
+	(junction
+		(at 82.296 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a598e551-3070-491f-b5ba-c9e294878908")
+	)
+	(junction
+		(at 80.264 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "af0d29fa-1dde-4a60-b788-7f631447247f")
+	)
+	(junction
+		(at 233.172 106.172)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b3d8be80-be55-45d7-a76a-e6230a882e37")
+	)
+	(junction
+		(at 231.14 50.038)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b4787b28-76a9-44fc-9225-76abb602e1b5")
+	)
+	(junction
+		(at 230.124 40.894)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "beaa0098-33bf-4f82-b4bf-6d700409207a")
+	)
+	(junction
+		(at 80.01 49.784)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c8279436-67fe-4d66-a855-faef8acce1c3")
+	)
+	(junction
+		(at 231.14 40.894)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ccc9c6f7-5bcd-49d1-81ae-8795a2faf899")
+	)
+	(junction
+		(at 230.886 106.172)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d2668968-958e-4054-9621-a80732a5a059")
+	)
+	(junction
+		(at 87.122 47.244)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d7542188-4651-4a1e-aeee-22ef62f49f8a")
+	)
+	(junction
+		(at 80.01 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d9158132-5fd0-4002-9bbd-307a0662c1d2")
+	)
+	(junction
+		(at 79.248 106.426)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e0092415-11f6-476f-a22c-65f75894d06b")
+	)
+	(junction
+		(at 87.122 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e07d6495-df04-48e8-9373-170f362de647")
+	)
+	(junction
+		(at 80.264 106.426)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e4f6bbc1-5260-4440-9400-6058f135400d")
+	)
+	(junction
+		(at 229.87 106.172)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f4442fa5-7932-4727-923e-72a80ee998c7")
+	)
+	(junction
+		(at 82.55 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fca2ece9-561c-4190-b615-7e6761f4cceb")
+	)
+	(wire
+		(pts
+			(xy 230.124 42.418) (xy 226.568 42.418)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0066f789-e5f5-4789-ae86-4a8ab5164c3b")
+	)
+	(wire
+		(pts
+			(xy 237.998 112.014) (xy 237.998 112.776)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00bd8db5-d811-4c78-b1f6-b3a5357f4236")
+	)
+	(wire
+		(pts
+			(xy 238.252 98.806) (xy 242.062 98.806)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00d09571-fdb0-45e7-beab-456fb8a3e071")
+	)
+	(wire
+		(pts
+			(xy 82.55 102.87) (xy 82.55 106.426)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02ba31d4-8f73-4e24-9ed8-94039ed589fd")
+	)
+	(wire
+		(pts
+			(xy 231.14 46.736) (xy 231.14 50.038)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06619db2-88d2-47e3-9021-4c2693d13719")
+	)
+	(wire
+		(pts
+			(xy 87.376 113.03) (xy 91.44 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "073f9067-5f76-4195-ba69-67c6b147bccc")
+	)
+	(wire
+		(pts
+			(xy 231.14 40.894) (xy 233.426 40.894)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "098bf642-dfb5-44bf-bee1-c8300643f446")
+	)
+	(wire
+		(pts
+			(xy 80.01 49.784) (xy 91.186 49.784)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09d8df93-07de-402f-84d2-24e5b95583e8")
+	)
+	(wire
+		(pts
+			(xy 36.576 44.704) (xy 50.038 44.704)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09e1d66b-02d9-4ef1-a61b-a0f082b22a18")
+	)
+	(wire
+		(pts
+			(xy 36.83 105.41) (xy 50.292 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c88dd2b-30b7-4906-99b2-887fbff82bfb")
+	)
+	(wire
+		(pts
+			(xy 230.886 106.172) (xy 230.886 106.934)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1584b886-193c-4bc2-8738-516c38068da2")
+	)
+	(wire
+		(pts
+			(xy 229.87 106.172) (xy 230.886 106.172)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e3da319-2751-4e9d-81cf-ff1b088174b4")
+	)
+	(wire
+		(pts
+			(xy 226.314 112.776) (xy 237.998 112.776)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f2ed7fa-7450-49c3-9673-a16ad6d099d7")
+	)
+	(wire
+		(pts
+			(xy 229.87 105.156) (xy 226.314 105.156)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "264c337f-dfd5-4155-a99d-615f9ad7224b")
+	)
+	(wire
+		(pts
+			(xy 79.248 106.426) (xy 79.248 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27991a50-119c-4008-9f7d-6ee189ce57bc")
+	)
+	(wire
+		(pts
+			(xy 79.248 107.95) (xy 75.692 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d19885b-a424-4523-9dbb-a56d245a6c25")
+	)
+	(wire
+		(pts
+			(xy 75.692 115.57) (xy 80.264 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d90ebb3-fe20-4669-aee5-99a627bc2111")
+	)
+	(wire
+		(pts
+			(xy 80.264 106.426) (xy 82.55 106.426)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e27b5d1-43c0-4bea-a9a8-d32ee4260729")
+	)
+	(wire
+		(pts
+			(xy 229.87 106.172) (xy 229.87 107.696)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f8a2780-cfb1-4050-8c2c-b50d73013e7b")
+	)
+	(wire
+		(pts
+			(xy 87.122 40.64) (xy 87.122 41.402)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "303b372d-f458-4265-970d-ed57daeddcb6")
+	)
+	(wire
+		(pts
+			(xy 187.706 50.038) (xy 201.168 50.038)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30a6ceae-ce5f-43e4-933e-6de24a415534")
+	)
+	(wire
+		(pts
+			(xy 230.886 106.172) (xy 233.172 106.172)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35340a52-3b1a-4195-b5b3-58555c1f473d")
+	)
+	(wire
+		(pts
+			(xy 78.994 40.64) (xy 78.994 42.164)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3629d51a-3168-4086-bfe7-44e3586b62b8")
+	)
+	(wire
+		(pts
+			(xy 87.122 40.64) (xy 91.186 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3639c143-b349-4a4d-9271-baa51898b1d4")
+	)
+	(wire
+		(pts
+			(xy 79.248 106.426) (xy 79.248 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36cda36d-1644-4ba6-b64b-f790524036bc")
+	)
+	(wire
+		(pts
+			(xy 242.062 98.806) (xy 242.062 102.616)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3be8498c-72a7-438d-967d-df789f68f4b6")
+	)
+	(wire
+		(pts
+			(xy 75.438 49.784) (xy 80.01 49.784)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3dbff898-6a77-42bf-87e2-928b69bd183f")
+	)
+	(wire
+		(pts
+			(xy 233.172 106.172) (xy 237.998 106.172)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "401d9978-1492-4e63-9a4e-4dfa941b92af")
+	)
+	(wire
+		(pts
+			(xy 80.01 40.64) (xy 80.01 41.402)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40240c0a-e082-404a-99fe-f9ffbcdf7922")
+	)
+	(wire
+		(pts
+			(xy 36.83 110.49) (xy 50.292 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "418aaf05-299d-41d1-b301-e06c0934f71a")
+	)
+	(wire
+		(pts
+			(xy 238.252 40.894) (xy 238.252 41.656)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "461979e9-5d69-4259-88fd-ab600a5acc25")
+	)
+	(wire
+		(pts
+			(xy 78.994 40.64) (xy 80.01 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46f54994-45e5-46a1-8db9-3102c5d6a118")
+	)
+	(wire
+		(pts
+			(xy 82.55 106.426) (xy 87.376 106.426)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "494f653b-8c0f-4a5f-9fc2-d944fddf0723")
+	)
+	(wire
+		(pts
+			(xy 238.252 40.894) (xy 242.316 40.894)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d7c3242-08ea-47f4-85b0-69866eff1e2f")
+	)
+	(wire
+		(pts
+			(xy 79.248 105.41) (xy 75.692 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "517cc0aa-768f-4cac-861f-6adcf25d5f4e")
+	)
+	(wire
+		(pts
+			(xy 230.124 40.894) (xy 230.124 42.418)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52c7f2e4-cbf4-41e9-94c8-ed0214a6c445")
+	)
+	(wire
+		(pts
+			(xy 36.576 49.784) (xy 50.038 49.784)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5959f19b-4b8c-4ae4-bda2-fef5744ac0e9")
+	)
+	(wire
+		(pts
+			(xy 226.568 50.038) (xy 231.14 50.038)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66a03761-535c-4aa4-b6fd-9fbad76fb07c")
+	)
+	(wire
+		(pts
+			(xy 87.376 37.084) (xy 91.186 37.084)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b37c5fc-948e-42eb-a43a-a3a038450677")
+	)
+	(wire
+		(pts
+			(xy 230.124 39.878) (xy 226.568 39.878)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c54361a-28b3-4f18-8524-27f1cf518e56")
+	)
+	(wire
+		(pts
+			(xy 87.376 112.268) (xy 87.376 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71cad824-a60d-4a05-9b06-ee6277bd4b4a")
+	)
+	(wire
+		(pts
+			(xy 230.124 40.894) (xy 230.124 39.878)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "747ad1f2-2afa-448b-aa48-b3833c4870ee")
+	)
+	(wire
+		(pts
+			(xy 226.314 115.316) (xy 230.886 115.316)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a29d3e1-825e-45cd-b45b-093275f6ff8d")
+	)
+	(wire
+		(pts
+			(xy 237.998 106.172) (xy 242.062 106.172)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7cd57dde-b354-4329-9e6a-7d46ca187914")
+	)
+	(wire
+		(pts
+			(xy 36.576 39.624) (xy 50.038 39.624)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8283b8dc-efe2-42fc-b2c9-be994e87bdba")
+	)
+	(wire
+		(pts
+			(xy 80.01 46.482) (xy 80.01 49.784)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84721878-8a76-4c87-bd8d-00af6dde1d2f")
+	)
+	(wire
+		(pts
+			(xy 233.172 98.806) (xy 233.172 102.616)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8853cdb2-98b8-4e3f-94a4-7632d0a6cbc1")
+	)
+	(wire
+		(pts
+			(xy 82.55 99.06) (xy 82.55 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a9729fb-bb81-438d-b154-757a1314f409")
+	)
+	(wire
+		(pts
+			(xy 80.264 112.268) (xy 80.264 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91e650e8-772b-43ab-8473-e310c72f06ab")
+	)
+	(wire
+		(pts
+			(xy 187.706 39.878) (xy 201.168 39.878)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9405419c-bfa3-4dc5-85bc-7a8941992533")
+	)
+	(wire
+		(pts
+			(xy 238.252 102.616) (xy 242.062 102.616)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96d8fa1c-5854-4445-b2b2-b6ad7602c8ee")
+	)
+	(wire
+		(pts
+			(xy 237.998 106.172) (xy 237.998 106.934)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99b8f8ea-974a-4f26-9321-b6e63a053c08")
+	)
+	(wire
+		(pts
+			(xy 80.01 40.64) (xy 82.296 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ae86227-e529-4a16-b188-aef8ed05b1ff")
+	)
+	(wire
+		(pts
+			(xy 187.452 105.156) (xy 200.914 105.156)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c5989fe-cd1e-453b-b8cd-b67cb5021dd6")
+	)
+	(wire
+		(pts
+			(xy 238.252 46.736) (xy 238.252 47.498)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9efd5afa-524b-4e2b-8b92-65472477689b")
+	)
+	(wire
+		(pts
+			(xy 87.122 47.244) (xy 91.186 47.244)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fed40c3-a76a-4e3b-88ee-119637203342")
+	)
+	(wire
+		(pts
+			(xy 226.568 47.498) (xy 238.252 47.498)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a082f2b8-0af4-49a7-9d38-3603e158bd99")
+	)
+	(wire
+		(pts
+			(xy 237.998 112.776) (xy 242.062 112.776)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a26cdc6f-bc21-41e8-b8d3-5ebbf063a31e")
+	)
+	(wire
+		(pts
+			(xy 78.994 42.164) (xy 75.438 42.164)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b188ce6f-b1e3-4d27-9065-22e4aa8ba1d0")
+	)
+	(wire
+		(pts
+			(xy 75.438 47.244) (xy 87.122 47.244)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b63003df-dd8c-411d-a15a-69d6da2a2639")
+	)
+	(wire
+		(pts
+			(xy 187.706 44.958) (xy 201.168 44.958)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2d869bb-e142-4242-bfdf-faab2b165a51")
+	)
+	(wire
+		(pts
+			(xy 91.186 33.274) (xy 91.186 37.084)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3452f89-3950-4b20-825f-75790aca5d9c")
+	)
+	(wire
+		(pts
+			(xy 87.122 46.482) (xy 87.122 47.244)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c39dc934-16fa-4626-991d-f982a6dabf77")
+	)
+	(wire
+		(pts
+			(xy 87.63 99.06) (xy 91.44 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c43935e1-c57e-446c-8451-a22113043e35")
+	)
+	(wire
+		(pts
+			(xy 82.296 33.274) (xy 82.296 37.084)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4800066-0d0f-4ade-aaa1-9b0b80a2e521")
+	)
+	(wire
+		(pts
+			(xy 187.452 115.316) (xy 200.914 115.316)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4a770b8-f445-4e81-ae0c-1f16d0ca1f20")
+	)
+	(wire
+		(pts
+			(xy 87.376 33.274) (xy 91.186 33.274)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4f95a17-61bf-44dd-acc4-f0a01980d35e")
+	)
+	(wire
+		(pts
+			(xy 187.452 110.236) (xy 200.914 110.236)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5aadffb-fe69-4eeb-b6ef-3b779cf5d4e7")
+	)
+	(wire
+		(pts
+			(xy 233.426 37.338) (xy 233.426 40.894)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5d171dc-a61b-4922-a7c1-865f213167dc")
+	)
+	(wire
+		(pts
+			(xy 80.264 106.426) (xy 80.264 107.188)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c97e0f4b-2607-4813-9ab4-41fffdb358fc")
+	)
+	(wire
+		(pts
+			(xy 91.44 99.06) (xy 91.44 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9cf5fd7-ca84-4698-8327-cddfa4d4c8eb")
+	)
+	(wire
+		(pts
+			(xy 82.296 37.084) (xy 82.296 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb0c3cf3-0372-4543-8863-17c72bd6980e")
+	)
+	(wire
+		(pts
+			(xy 80.264 115.57) (xy 91.44 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb5ef26b-3344-481e-9c3e-975648628a7a")
+	)
+	(wire
+		(pts
+			(xy 233.172 102.616) (xy 233.172 106.172)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb9fb514-d08b-46c2-9a10-e6a2242bbe23")
+	)
+	(wire
+		(pts
+			(xy 79.248 106.426) (xy 80.264 106.426)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbb053e3-0b77-427a-bb1d-b3e38e6acfbf")
+	)
+	(wire
+		(pts
+			(xy 233.426 33.528) (xy 233.426 37.338)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf5dce13-932e-4f44-a633-7dc5876cfe21")
+	)
+	(wire
+		(pts
+			(xy 78.994 39.624) (xy 75.438 39.624)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d20f74b4-1675-4b6a-9469-b09de9be7a71")
+	)
+	(wire
+		(pts
+			(xy 75.692 113.03) (xy 87.376 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2a683aa-71ca-4a82-9d8a-c689d438fd4f")
+	)
+	(wire
+		(pts
+			(xy 229.87 106.172) (xy 229.87 105.156)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d315abcb-9aec-44ff-b16f-0d3f47dca52c")
+	)
+	(wire
+		(pts
+			(xy 242.316 33.528) (xy 242.316 37.338)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d46ebd87-902c-4849-a152-cceb3e2673c5")
+	)
+	(wire
+		(pts
+			(xy 231.14 40.894) (xy 231.14 41.656)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8ae8f79-403f-4b43-ae32-2d14265f8c9f")
+	)
+	(wire
+		(pts
+			(xy 233.426 40.894) (xy 238.252 40.894)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd91189e-c1d8-40c1-b70e-6496629752f0")
+	)
+	(wire
+		(pts
+			(xy 230.886 112.014) (xy 230.886 115.316)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfe91797-ab2b-42d5-ba57-f3236d9ff40b")
+	)
+	(wire
+		(pts
+			(xy 82.296 40.64) (xy 87.122 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e23ea1c5-f4ea-4ef4-a076-535daf45fff3")
+	)
+	(wire
+		(pts
+			(xy 36.83 115.57) (xy 50.292 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e645ec0c-de4f-4258-b56e-d5b9f81b8b08")
+	)
+	(wire
+		(pts
+			(xy 87.63 102.87) (xy 91.44 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea9d18a5-a553-4d67-a829-7131204e04e4")
+	)
+	(wire
+		(pts
+			(xy 78.994 40.64) (xy 78.994 39.624)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f12d012c-c0ed-407a-aada-204532ae46ed")
+	)
+	(wire
+		(pts
+			(xy 238.506 33.528) (xy 242.316 33.528)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1c93f1a-43a9-4f89-b3c0-0e3c1df755d7")
+	)
+	(wire
+		(pts
+			(xy 230.886 115.316) (xy 242.062 115.316)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f475ac77-1d2b-47cd-8ae4-8618f74dbc96")
+	)
+	(wire
+		(pts
+			(xy 230.124 40.894) (xy 231.14 40.894)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5995569-3dad-486c-81d6-dd9d8ad8fdfd")
+	)
+	(wire
+		(pts
+			(xy 231.14 50.038) (xy 242.316 50.038)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6b28a86-c7a4-484a-b011-cccfa6243d3e")
+	)
+	(wire
+		(pts
+			(xy 87.376 106.426) (xy 87.376 107.188)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6fdbd38-c785-491c-b7e6-742cc77c565b")
+	)
+	(wire
+		(pts
+			(xy 229.87 107.696) (xy 226.314 107.696)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7ba4528-4178-4c08-8a5c-27211aef0d81")
+	)
+	(wire
+		(pts
+			(xy 238.252 47.498) (xy 242.316 47.498)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8534887-4c09-44dc-8c46-c8f43a24e50f")
+	)
+	(wire
+		(pts
+			(xy 87.376 106.426) (xy 91.44 106.426)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa0245cb-fcde-4314-9fc3-711a1cc25ece")
+	)
+	(wire
+		(pts
+			(xy 238.506 37.338) (xy 242.316 37.338)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff5879ac-f3a0-4a80-8ce9-aab7f054eec9")
+	)
+	(global_label "GND"
+		(shape input)
+		(at 226.314 120.396 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "01a142e3-7805-4401-997e-4c9f3efdc30e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 233.1697 120.396 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "I2C_SCL"
+		(shape input)
+		(at 36.83 110.49 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "099562a3-f194-4db2-b4f3-199c1b27b508")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 26.2853 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SDA1"
+		(shape input)
+		(at 242.316 50.038 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0af1a009-f0f3-4a22-9b55-4b72eb833342")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 250.0788 50.038 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 75.438 54.864 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0b473555-c6ad-4a38-996d-f9687eb97347")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 82.2937 54.864 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 226.568 55.118 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1329fc7d-ec3e-45b1-b696-c61d0d396305")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 233.4237 55.118 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "I2C_SDA"
+		(shape input)
+		(at 187.706 50.038 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1a2b4427-327a-4361-a858-00ee2070d349")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 177.1008 50.038 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SCL"
+		(shape input)
+		(at 91.186 47.244 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1baff2f8-9a58-44b4-a61a-e1f10c5a1901")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 97.6788 47.244 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SCL2"
+		(shape input)
+		(at 91.44 113.03 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "309c7945-b3f1-457d-adde-cb88b8e5663d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 99.1423 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "I2C_SDA"
+		(shape input)
+		(at 36.83 115.57 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "484188b3-424b-4644-b877-0cc765578557")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 26.2248 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 242.316 35.56 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5367285d-d3eb-404a-b0a0-ef1b57183397")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 249.1717 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SCL3"
+		(shape input)
+		(at 242.062 112.776 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "55ee2fbd-c12d-4db0-b4ef-354948f90826")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 249.7643 112.776 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SDA"
+		(shape input)
+		(at 91.186 49.784 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6b561a35-b9ec-4aa3-83c9-909301cceae2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 97.7393 49.784 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "I2C_SDA"
+		(shape input)
+		(at 36.576 49.784 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6c4a6beb-aa25-4622-8f9f-1d72d6bfa803")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 25.9708 49.784 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SCL1"
+		(shape input)
+		(at 242.316 47.498 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "725c2289-595b-42b5-aa98-dabd4ad5906b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 250.0183 47.498 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 242.062 100.838 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7d633b9c-4412-47aa-b787-c9d4121aa7e9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 248.9177 100.838 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 91.186 35.306 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "858b41c4-b5ce-4f3f-8bcc-7789108ccddc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 98.0417 35.306 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 75.692 120.65 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "88aaa9c2-42ea-42a6-82ec-1ec0381e4d88")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 82.5477 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "I2C_SCL"
+		(shape input)
+		(at 187.706 44.958 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8bcd09cc-9840-47db-a332-5a50c81bf45f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 177.1613 44.958 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SDA2"
+		(shape input)
+		(at 91.44 115.57 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8df49980-44c6-441f-93c5-9a29e8861a81")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 99.2028 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SDA3"
+		(shape input)
+		(at 242.062 115.316 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "935dc82d-5471-4ac7-9542-46557ad7ca4c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 249.8248 115.316 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "I2C_BUFF_EN2"
+		(shape input)
+		(at 187.452 105.156 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "995e7d02-d196-467c-b8db-d6a9bbf32d93")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 170.9806 105.156 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+3V3"
+		(shape input)
+		(at 242.316 40.894 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9a7c3e20-cbf3-4ddc-8a14-92158aad8a37")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 250.3812 40.894 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 91.44 101.092 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a3a857d0-2176-4a1c-9884-172ff48d0111")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 98.2957 101.092 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "I2C_SCL"
+		(shape input)
+		(at 187.452 110.236 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ad69ff2b-33b2-4c7d-8d05-222ff6eda726")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 176.9073 110.236 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "I2C_SCL"
+		(shape input)
+		(at 36.576 44.704 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bc68275b-c30f-4a06-b60c-e89a5be4adc2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 26.0313 44.704 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "I2C_SDA"
+		(shape input)
+		(at 187.452 115.316 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ccfedff7-ee86-4394-9f1d-27dc5c82fce4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 176.8468 115.316 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+3V3"
+		(shape input)
+		(at 242.062 106.172 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cd9e99fb-291a-404e-a2fc-30ea5ed4bbbf")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 250.1272 106.172 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+3V3"
+		(shape input)
+		(at 91.44 106.426 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cdac0e72-ae16-4038-ac08-f427f36fd677")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 99.5052 106.426 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "I2C_BUFF_EN2"
+		(shape input)
+		(at 187.706 39.878 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e24ce900-730f-422d-8253-4c0e8cfb12da")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 171.2346 39.878 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+3V3"
+		(shape input)
+		(at 91.186 40.64 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ed94e400-c69f-4753-8b84-a3661ba4a545")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 99.2512 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "I2C_BUFF_EN1"
+		(shape input)
+		(at 36.576 39.624 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "eea8903d-fbee-415b-823a-cfe7695eff63")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 20.1046 39.624 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "I2C_BUFF_EN2"
+		(shape input)
+		(at 36.83 105.41 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fb3a29c5-9cf3-474b-a084-fb15717dac29")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 20.3586 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Harness_Control_Card:NTS0102DP-Q100H")
+		(at 213.868 47.498 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "02ad9342-68a9-487d-87ac-7571618a5158")
+		(property "Reference" "U4"
+			(at 213.868 32.258 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "NTS0102DP-Q100H"
+			(at 213.868 34.798 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "harness_control:SOP8P65_300X400X110L40X30N"
+			(at 213.868 47.498 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 213.868 47.498 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Voltage Level Translator Bidirectional 1 Circuit 2 Channel 50Mbps 8-TSSOP"
+			(at 213.868 47.498 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "NXP USA"
+			(at 213.868 47.498 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "TSSOP8-8 Nexperia USA Inc."
+			(at 213.868 47.498 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Price" "None"
+			(at 213.868 47.498 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Check_prices" "https://www.snapeda.com/parts/NTS0102DP-Q100H/NXP+Semiconductors/view-part/?ref=eda"
+			(at 213.868 47.498 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SnapEDA_Link" "https://www.snapeda.com/parts/NTS0102DP-Q100H/NXP+Semiconductors/view-part/?ref=snap"
+			(at 213.868 47.498 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MP" "NTS0102DP-Q100H"
+			(at 213.868 47.498 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Availability" "In Stock"
+			(at 213.868 47.498 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "NXP SEMICONDUCTORS"
+			(at 213.868 47.498 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "1"
+			(uuid "1131cca4-0a90-4be7-aece-b275db74a6d9")
+		)
+		(pin "2"
+			(uuid "72d23239-1c2c-40db-9a6c-9c6bbe7c6eab")
+		)
+		(pin "4"
+			(uuid "1ddb4ce9-6ceb-4128-8571-9bf913823629")
+		)
+		(pin "5"
+			(uuid "63ae08a3-7dc6-4095-993e-64f45aa2e69b")
+		)
+		(pin "3"
+			(uuid "ea1650ac-bad4-43c9-b439-e3db48dab448")
+		)
+		(pin "7"
+			(uuid "9f514161-36f4-4986-ad60-2aaf177f961a")
+		)
+		(pin "6"
+			(uuid "05e4f0e6-ce12-4eb2-8c0c-07fe20146e2f")
+		)
+		(pin "8"
+			(uuid "65296f43-0f14-4e77-b282-8216ecdf87e8")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/15aff5bc-f586-4edd-a66a-f18411253b72"
+					(reference "U4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 230.886 109.474 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1288039e-5368-4ca3-84f5-949822e36849")
+		(property "Reference" "R7"
+			(at 231.648 108.712 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.2K@0.1%@R0603"
+			(at 228.6 112.014 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6 0.6)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 230.886 109.474 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 230.886 109.474 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RES 2.2K OHM 0.1% 1/10W 0603"
+			(at 230.886 109.474 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RN73H1JTTD2201B25"
+			(at 230.886 109.474 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Link" "https://www.digikey.in/en/products/detail/koa-speer-electronics-inc/RN73H1JTTD2201B25/10679548"
+			(at 230.886 109.474 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price per piece" "10"
+			(at 230.886 109.474 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d9743a00-3340-44b2-bb4a-ad2ed7085ed0")
+		)
+		(pin "2"
+			(uuid "ce7e09d5-a277-4acf-a08c-87b7654cc2c6")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/15aff5bc-f586-4edd-a66a-f18411253b72"
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 85.09 99.06 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "31754a6d-8c65-4d35-a65a-a586a507d318")
+		(property "Reference" "C11"
+			(at 83.058 97.79 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF@50V"
+			(at 91.694 97.79 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 85.09 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 85.09 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 85.09 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Link" "https://www.digikey.in/en/products/detail/kemet/C0603C104K5RACTU/1465594"
+			(at 85.09 99.06 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price per piece" "10"
+			(at 85.09 99.06 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C0603C104K5RACTU"
+			(at 85.09 99.06 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fd1f952e-ab91-410a-ab51-eef4f6410597")
+		)
+		(pin "2"
+			(uuid "48c1e3e5-d628-4406-9e7a-ee914fcaaeac")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/15aff5bc-f586-4edd-a66a-f18411253b72"
+					(reference "C11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 231.14 44.196 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "365e3d3d-874e-4c34-86c2-816ba2f2329f")
+		(property "Reference" "R3"
+			(at 231.902 43.434 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.2K@0.1%@R0603"
+			(at 228.854 46.736 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6 0.6)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 231.14 44.196 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 231.14 44.196 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RES 2.2K OHM 0.1% 1/10W 0603"
+			(at 231.14 44.196 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RN73H1JTTD2201B25"
+			(at 231.14 44.196 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Link" "https://www.digikey.in/en/products/detail/koa-speer-electronics-inc/RN73H1JTTD2201B25/10679548"
+			(at 231.14 44.196 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price per piece" "10"
+			(at 231.14 44.196 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "aeceb7ee-fe71-4879-bf10-a12bc61df36a")
+		)
+		(pin "2"
+			(uuid "284b392c-f961-4d12-ac31-0e79cfaecff3")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/15aff5bc-f586-4edd-a66a-f18411253b72"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 235.966 33.528 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "47e66427-645e-4d2a-9185-e46bd92d8d63")
+		(property "Reference" "C9"
+			(at 233.934 32.258 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF@50V"
+			(at 242.57 32.258 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 235.966 33.528 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 235.966 33.528 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 235.966 33.528 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Link" "https://www.digikey.in/en/products/detail/kemet/C0603C104K5RACTU/1465594"
+			(at 235.966 33.528 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price per piece" "10"
+			(at 235.966 33.528 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C0603C104K5RACTU"
+			(at 235.966 33.528 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "df8d4467-6358-47a5-bbd9-a4c384c420a3")
+		)
+		(pin "2"
+			(uuid "b3053622-5ebe-4748-8ea6-f2b57254d4b6")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/15aff5bc-f586-4edd-a66a-f18411253b72"
+					(reference "C9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 87.376 109.728 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "668af139-97c6-4fb8-b902-92f2604feb64")
+		(property "Reference" "R6"
+			(at 88.138 108.966 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.2K@0.1%@R0603"
+			(at 88.392 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6 0.6)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 87.376 109.728 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 87.376 109.728 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RES 2.2K OHM 0.1% 1/10W 0603"
+			(at 87.376 109.728 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RN73H1JTTD2201B25"
+			(at 87.376 109.728 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Link" "https://www.digikey.in/en/products/detail/koa-speer-electronics-inc/RN73H1JTTD2201B25/10679548"
+			(at 87.376 109.728 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price per piece" "10"
+			(at 87.376 109.728 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e7f08b5b-22e0-49fe-a0ae-efe826c07384")
+		)
+		(pin "2"
+			(uuid "eb8bbf00-f488-4b1d-ad37-f7bb2591b769")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/15aff5bc-f586-4edd-a66a-f18411253b72"
+					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 80.01 43.942 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "74cb2e64-c2b8-4aa8-a2d1-96f820fe23ea")
+		(property "Reference" "R1"
+			(at 80.772 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.2K@0.1%@R0603"
+			(at 77.724 46.482 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6 0.6)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 80.01 43.942 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 43.942 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RES 2.2K OHM 0.1% 1/10W 0603"
+			(at 80.01 43.942 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RN73H1JTTD2201B25"
+			(at 80.01 43.942 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Link" "https://www.digikey.in/en/products/detail/koa-speer-electronics-inc/RN73H1JTTD2201B25/10679548"
+			(at 80.01 43.942 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price per piece" "10"
+			(at 80.01 43.942 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1508fdbc-1f50-480c-90e9-436747045a74")
+		)
+		(pin "2"
+			(uuid "cd52b2c4-5955-42eb-b4f7-5ddc19bf65b6")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/15aff5bc-f586-4edd-a66a-f18411253b72"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 235.712 102.616 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "83c775d9-5818-4b52-b1b2-c1701123050c")
+		(property "Reference" "C14"
+			(at 234.95 101.346 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF@50V"
+			(at 241.808 103.378 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6 0.6)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 235.712 102.616 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 235.712 102.616 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 235.712 102.616 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Link" "https://www.digikey.in/en/products/detail/kemet/C0603C104K5RACTU/1465594"
+			(at 235.712 102.616 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price per piece" "10"
+			(at 235.712 102.616 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C0603C104K5RACTU"
+			(at 235.712 102.616 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "04ec97c4-2f29-48de-aff1-f880f38be34f")
+		)
+		(pin "2"
+			(uuid "26e6b5ba-7868-4213-bab9-6940864df095")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/15aff5bc-f586-4edd-a66a-f18411253b72"
+					(reference "C14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Harness_Control_Card:NTS0102DP-Q100H")
+		(at 62.992 113.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "90d203b6-d11d-4a1d-a83c-0feebe29e03a")
+		(property "Reference" "U5"
+			(at 62.992 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "NTS0102DP-Q100H"
+			(at 62.992 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "harness_control:SOP8P65_300X400X110L40X30N"
+			(at 62.992 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.992 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Voltage Level Translator Bidirectional 1 Circuit 2 Channel 50Mbps 8-TSSOP"
+			(at 62.992 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "NXP USA"
+			(at 62.992 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "TSSOP8-8 Nexperia USA Inc."
+			(at 62.992 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Price" "None"
+			(at 62.992 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Check_prices" "https://www.snapeda.com/parts/NTS0102DP-Q100H/NXP+Semiconductors/view-part/?ref=eda"
+			(at 62.992 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SnapEDA_Link" "https://www.snapeda.com/parts/NTS0102DP-Q100H/NXP+Semiconductors/view-part/?ref=snap"
+			(at 62.992 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MP" "NTS0102DP-Q100H"
+			(at 62.992 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Availability" "In Stock"
+			(at 62.992 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "NXP SEMICONDUCTORS"
+			(at 62.992 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "1"
+			(uuid "fec2e09f-efa2-473f-b2f6-37c82f0d11aa")
+		)
+		(pin "2"
+			(uuid "2050edd5-1250-4ce7-b8df-3d31c62ab2a7")
+		)
+		(pin "4"
+			(uuid "fe6ce765-b627-4644-aa7b-16e47540d623")
+		)
+		(pin "5"
+			(uuid "b9f71724-2b62-415a-b3fa-320bf63ab852")
+		)
+		(pin "3"
+			(uuid "c11fd318-6dbf-4e9f-8578-d854eb49f385")
+		)
+		(pin "7"
+			(uuid "229dd624-950e-4907-bcb2-cb5cfc91c669")
+		)
+		(pin "6"
+			(uuid "f237d620-7c70-4272-93de-25499221ec56")
+		)
+		(pin "8"
+			(uuid "d449116a-da8b-437b-8e91-198e2e7f5f74")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/15aff5bc-f586-4edd-a66a-f18411253b72"
+					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 235.712 98.806 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "93f38f1e-3746-4638-9284-0513a92434d5")
+		(property "Reference" "C13"
+			(at 233.172 97.536 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF@50V"
+			(at 239.014 98.044 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6 0.6)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 235.712 98.806 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 235.712 98.806 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 235.712 98.806 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Link" "https://www.digikey.in/en/products/detail/kemet/C0603C104K5RACTU/1465594"
+			(at 235.712 98.806 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price per piece" "10"
+			(at 235.712 98.806 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C0603C104K5RACTU"
+			(at 235.712 98.806 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3a0b4121-f7da-417d-9acc-6943e853e1de")
+		)
+		(pin "2"
+			(uuid "b45bf58c-5a8d-4af2-b9b8-cf6440693b1a")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/15aff5bc-f586-4edd-a66a-f18411253b72"
+					(reference "C13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Harness_Control_Card:NTS0102DP-Q100H")
+		(at 213.614 112.776 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "983bf0a0-982b-477c-b208-6ab79b84d9c6")
+		(property "Reference" "U6"
+			(at 213.614 97.536 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "NTS0102DP-Q100H"
+			(at 213.614 100.076 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "harness_control:SOP8P65_300X400X110L40X30N"
+			(at 213.614 112.776 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 213.614 112.776 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Voltage Level Translator Bidirectional 1 Circuit 2 Channel 50Mbps 8-TSSOP"
+			(at 213.614 112.776 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "NXP USA"
+			(at 213.614 112.776 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "TSSOP8-8 Nexperia USA Inc."
+			(at 213.614 112.776 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Price" "None"
+			(at 213.614 112.776 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Check_prices" "https://www.snapeda.com/parts/NTS0102DP-Q100H/NXP+Semiconductors/view-part/?ref=eda"
+			(at 213.614 112.776 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SnapEDA_Link" "https://www.snapeda.com/parts/NTS0102DP-Q100H/NXP+Semiconductors/view-part/?ref=snap"
+			(at 213.614 112.776 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MP" "NTS0102DP-Q100H"
+			(at 213.614 112.776 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Availability" "In Stock"
+			(at 213.614 112.776 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "NXP SEMICONDUCTORS"
+			(at 213.614 112.776 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "1"
+			(uuid "4e1c3169-9a2c-4ecc-ac78-fc21aa6e37ca")
+		)
+		(pin "2"
+			(uuid "2cbc8d24-54a7-4086-8a8e-c1894b8286c6")
+		)
+		(pin "4"
+			(uuid "141fd0e3-235f-495c-8ccb-0f2e0500b4e6")
+		)
+		(pin "5"
+			(uuid "fe39091f-2e60-48b4-b4ff-701978aec116")
+		)
+		(pin "3"
+			(uuid "c470ee4d-fab3-4880-846b-febf8d85cd3e")
+		)
+		(pin "7"
+			(uuid "947169b8-eadb-4090-a6e0-104a6ad4cbe2")
+		)
+		(pin "6"
+			(uuid "9f9c70d0-dd86-419e-bb20-43f1fabbecb1")
+		)
+		(pin "8"
+			(uuid "148e08fb-838d-4067-bf14-6f0b1101cca1")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/15aff5bc-f586-4edd-a66a-f18411253b72"
+					(reference "U6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Harness_Control_Card:NTS0102DP-Q100H")
+		(at 62.738 47.244 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a71a28f7-4806-4081-a8cc-ba542f2233f3")
+		(property "Reference" "U3"
+			(at 62.738 32.004 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "NTS0102DP-Q100H"
+			(at 62.738 34.544 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "harness_control:SOP8P65_300X400X110L40X30N"
+			(at 62.738 47.244 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.738 47.244 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Voltage Level Translator Bidirectional 1 Circuit 2 Channel 50Mbps 8-TSSOP"
+			(at 62.738 47.244 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "NXP USA"
+			(at 62.738 47.244 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "TSSOP8-8 Nexperia USA Inc."
+			(at 62.738 47.244 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Price" "None"
+			(at 62.738 47.244 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Check_prices" "https://www.snapeda.com/parts/NTS0102DP-Q100H/NXP+Semiconductors/view-part/?ref=eda"
+			(at 62.738 47.244 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SnapEDA_Link" "https://www.snapeda.com/parts/NTS0102DP-Q100H/NXP+Semiconductors/view-part/?ref=snap"
+			(at 62.738 47.244 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MP" "NTS0102DP-Q100H"
+			(at 62.738 47.244 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Availability" "In Stock"
+			(at 62.738 47.244 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "NXP SEMICONDUCTORS"
+			(at 62.738 47.244 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "1"
+			(uuid "a2516042-4ec0-4ae2-8e9a-6c291f166222")
+		)
+		(pin "2"
+			(uuid "e934a1ae-63fa-4464-93f4-0eb8e271529f")
+		)
+		(pin "4"
+			(uuid "5428247b-8d5d-4dfb-87a4-75e093a771d5")
+		)
+		(pin "5"
+			(uuid "0bf2c5a5-10dc-4fd1-9845-f33c018bd54f")
+		)
+		(pin "3"
+			(uuid "2943961b-fed6-4362-b5a7-4b5387e09751")
+		)
+		(pin "7"
+			(uuid "8d943b0d-dfaa-4ab1-9869-2652527a1608")
+		)
+		(pin "6"
+			(uuid "8aedfc49-add2-4d42-badb-242e695d791e")
+		)
+		(pin "8"
+			(uuid "6e4eb51d-3ce2-452f-be90-01dd8660f8af")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/15aff5bc-f586-4edd-a66a-f18411253b72"
+					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 87.122 43.942 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c794747d-79e6-47e9-a325-ec2c0f76984b")
+		(property "Reference" "R2"
+			(at 87.884 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.2K@0.1%@R0603"
+			(at 88.138 44.704 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6 0.6)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 87.122 43.942 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 87.122 43.942 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RES 2.2K OHM 0.1% 1/10W 0603"
+			(at 87.122 43.942 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RN73H1JTTD2201B25"
+			(at 87.122 43.942 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Link" "https://www.digikey.in/en/products/detail/koa-speer-electronics-inc/RN73H1JTTD2201B25/10679548"
+			(at 87.122 43.942 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price per piece" "10"
+			(at 87.122 43.942 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2ea789e3-7e3d-42be-a0bb-5aba2fecb3ab")
+		)
+		(pin "2"
+			(uuid "5e95c93e-55bc-4cd5-8add-093240dee37a")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/15aff5bc-f586-4edd-a66a-f18411253b72"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 85.09 102.87 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "df4358cd-33f4-4870-b4a4-9e581e312ee3")
+		(property "Reference" "C12"
+			(at 88.392 101.854 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF@50V"
+			(at 91.186 105.41 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 85.09 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 85.09 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 85.09 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Link" "https://www.digikey.in/en/products/detail/kemet/C0603C104K5RACTU/1465594"
+			(at 85.09 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price per piece" "10"
+			(at 85.09 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C0603C104K5RACTU"
+			(at 85.09 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "afd560c6-89b0-47a3-a59f-bd1adbe02fa1")
+		)
+		(pin "2"
+			(uuid "b124995e-767a-4c01-911f-2320b51f1a0c")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/15aff5bc-f586-4edd-a66a-f18411253b72"
+					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 84.836 37.084 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e5ba03d4-9636-4917-8e0d-1ad151ab38b6")
+		(property "Reference" "C7"
+			(at 88.138 36.068 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF@50V"
+			(at 90.932 39.624 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 84.836 37.084 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 84.836 37.084 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 84.836 37.084 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Link" "https://www.digikey.in/en/products/detail/kemet/C0603C104K5RACTU/1465594"
+			(at 84.836 37.084 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price per piece" "10"
+			(at 84.836 37.084 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C0603C104K5RACTU"
+			(at 84.836 37.084 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f4cdf28a-f483-42f9-839d-90dc04f19de6")
+		)
+		(pin "2"
+			(uuid "ab645916-6f6b-43e0-ba13-1a09557b6370")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/15aff5bc-f586-4edd-a66a-f18411253b72"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 237.998 109.474 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e5cf2a8e-d848-4db0-9577-5383715c558f")
+		(property "Reference" "R8"
+			(at 238.76 108.712 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.2K@0.1%@R0603"
+			(at 239.014 110.236 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6 0.6)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 237.998 109.474 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 237.998 109.474 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RES 2.2K OHM 0.1% 1/10W 0603"
+			(at 237.998 109.474 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RN73H1JTTD2201B25"
+			(at 237.998 109.474 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Link" "https://www.digikey.in/en/products/detail/koa-speer-electronics-inc/RN73H1JTTD2201B25/10679548"
+			(at 237.998 109.474 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price per piece" "10"
+			(at 237.998 109.474 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "78f5d2cf-20e1-4791-a985-577591cf428d")
+		)
+		(pin "2"
+			(uuid "9ca57b8b-82f2-4133-8453-985bd6dbacaa")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/15aff5bc-f586-4edd-a66a-f18411253b72"
+					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 238.252 44.196 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "eb908a7a-2c8c-467e-a99a-f108a8948dd8")
+		(property "Reference" "R4"
+			(at 239.014 43.434 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.2K@0.1%@R0603"
+			(at 239.268 44.958 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6 0.6)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 238.252 44.196 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 238.252 44.196 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RES 2.2K OHM 0.1% 1/10W 0603"
+			(at 238.252 44.196 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RN73H1JTTD2201B25"
+			(at 238.252 44.196 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Link" "https://www.digikey.in/en/products/detail/koa-speer-electronics-inc/RN73H1JTTD2201B25/10679548"
+			(at 238.252 44.196 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price per piece" "10"
+			(at 238.252 44.196 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bdf7ba0d-41ee-485e-8a39-2f36c8003c74")
+		)
+		(pin "2"
+			(uuid "d76cac24-f532-4029-a76d-0fb9a33c8f3c")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/15aff5bc-f586-4edd-a66a-f18411253b72"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 235.966 37.338 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f2af324a-901c-4fa4-8eb4-ea7979add9ed")
+		(property "Reference" "C10"
+			(at 239.268 36.322 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF@50V"
+			(at 242.062 39.878 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 235.966 37.338 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 235.966 37.338 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 235.966 37.338 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Link" "https://www.digikey.in/en/products/detail/kemet/C0603C104K5RACTU/1465594"
+			(at 235.966 37.338 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price per piece" "10"
+			(at 235.966 37.338 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C0603C104K5RACTU"
+			(at 235.966 37.338 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fe72e03e-a66b-4ddb-854b-14ae2728fbbf")
+		)
+		(pin "2"
+			(uuid "998630c0-1565-40d1-947c-cb6f68b25c4b")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/15aff5bc-f586-4edd-a66a-f18411253b72"
+					(reference "C10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 84.836 33.274 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f3e2122b-c980-4288-87f2-b2ea5e6e0278")
+		(property "Reference" "C8"
+			(at 82.804 32.004 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF@50V"
+			(at 91.44 32.004 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 84.836 33.274 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 84.836 33.274 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 84.836 33.274 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Link" "https://www.digikey.in/en/products/detail/kemet/C0603C104K5RACTU/1465594"
+			(at 84.836 33.274 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price per piece" "10"
+			(at 84.836 33.274 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C0603C104K5RACTU"
+			(at 84.836 33.274 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "884763a2-d14f-42cb-b477-5a59ef204497")
+		)
+		(pin "2"
+			(uuid "3f4d8ccb-674f-4fdf-80d6-5a3f3f381944")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/15aff5bc-f586-4edd-a66a-f18411253b72"
+					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 80.264 109.728 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f689b928-2006-49ed-99c1-0b70eb50b409")
+		(property "Reference" "R5"
+			(at 81.026 108.966 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.2K@0.1%@R0603"
+			(at 77.978 112.268 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6 0.6)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 80.264 109.728 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.264 109.728 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RES 2.2K OHM 0.1% 1/10W 0603"
+			(at 80.264 109.728 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RN73H1JTTD2201B25"
+			(at 80.264 109.728 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Link" "https://www.digikey.in/en/products/detail/koa-speer-electronics-inc/RN73H1JTTD2201B25/10679548"
+			(at 80.264 109.728 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price per piece" "10"
+			(at 80.264 109.728 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "10fd402d-a372-4662-a6d3-e72cdc7ab28c")
+		)
+		(pin "2"
+			(uuid "c41a05ea-2305-4863-a06d-2b85d3759f4e")
+		)
+		(instances
+			(project "Coil_Control_uC"
+				(path "/d082de7c-ed3d-4bdd-a0ec-91a0c787ee60/15aff5bc-f586-4edd-a66a-f18411253b72"
+					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+)
