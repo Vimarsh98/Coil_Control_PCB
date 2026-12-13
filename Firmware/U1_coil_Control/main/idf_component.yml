@@ -1,0 +1,7 @@
+# ESP-IDF Component Manager manifest.
+# No external managed components needed -- PCA9685/INA228/ADS7828 are all
+# plain I2C register devices, driven here with hand-rolled drivers on top of
+# ESP-IDF's core i2c_master API (driver/i2c_master.h), same as onewire_project
+# hand-rolls its DS18B20 commands on top of the onewire_bus component.
+dependencies:
+  idf: ">=5.2"

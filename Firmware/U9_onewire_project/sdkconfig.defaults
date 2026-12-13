@@ -1,0 +1,25 @@
+# Reasonable starting defaults for this project. Run `idf.py menuconfig` to
+# review/change anything -- this file only seeds the initial sdkconfig.
+
+# Target
+CONFIG_IDF_TARGET="esp32"
+
+# Main task needs a bit more stack since app_main() sets up several modules
+# before handing off to the FreeRTOS tasks.
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=4096
+
+# Keep the log level readable during bring-up; drop to WARN once stable.
+CONFIG_LOG_DEFAULT_LEVEL_INFO=y
+
+# RMT driver backs the onewire_bus component.
+CONFIG_SOC_RMT_SUPPORT_RX_PINGPONG=y
+
+# esp32-arduino (components/arduino) requires a 1000Hz FreeRTOS tick;
+# see cores/esp32/esp32-hal-misc.c delay().
+CONFIG_FREERTOS_HZ=1000
+
+# esp32-arduino's NetworkClientSecure (ssl_client.cpp) emits a #warning --
+# promoted to a hard error by this project's -Werror -- unless PSK
+# ciphersuite support is enabled, even though we don't use TLS/WiFi here.
+CONFIG_MBEDTLS_PSK_MODES=y
+CONFIG_MBEDTLS_KEY_EXCHANGE_PSK=y

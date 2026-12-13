@@ -1,0 +1,17 @@
+# Reasonable starting defaults for this project. Run `idf.py menuconfig` to
+# review/change anything -- this file only seeds the initial sdkconfig.
+
+# Target -- U1 is the same ESP32-DEVKIT-V1 module as U9 (see uC_ESP32_Devkit_V1.kicad_sch)
+CONFIG_IDF_TARGET="esp32"
+
+# Main task needs headroom: app_main() brings up I2C, three coil-control
+# tasks worth of state, and NVS before handing off to FreeRTOS tasks.
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=4096
+
+# Keep the log level readable during bring-up; drop to WARN once stable.
+CONFIG_LOG_DEFAULT_LEVEL_INFO=y
+
+# esp32-arduino is NOT used here (no Wi-Fi/BLE/TLS needed for this board) --
+# this project only depends on core ESP-IDF (i2c_master, nvs_flash, uart,
+# gpio, freertos), unlike onewire_project which vendors components/arduino.
+CONFIG_FREERTOS_HZ=1000

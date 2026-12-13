@@ -1,0 +1,11 @@
+# ESP-IDF Component Manager manifest.
+# On first `idf.py build`, this pulls Espressif's official RMT-based 1-Wire
+# bus driver from the Component Registry (https://components.espressif.com).
+# We talk to the DS18B20s with hand-rolled ROM/scratchpad commands on top of
+# this bus driver (see onewire_ds18b20.c) rather than the higher-level
+# `espressif/ds18b20` wrapper component, because the wrapper issues Convert T
+# per device (38 x conversion time = far too slow for a shared telemetry
+# interval) instead of a single broadcast Skip-ROM conversion.
+dependencies:
+  espressif/onewire_bus: "^1.0.0"
+  idf: ">=5.1"
